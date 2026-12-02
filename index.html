@@ -82,6 +82,8 @@
 
 html{scroll-behavior:smooth}
 [hidden]{display:none!important}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 [id]{scroll-margin-top:96px}
 body{
   background:var(--bg);
@@ -722,13 +724,13 @@ footer{
 
 <!-- ARTICLE MODAL -->
 <div class="modal-overlay" id="articleModal" onclick="closeModalOnOverlay(event)">
-  <div class="modal-box">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
     <div class="modal-header">
       <div class="modal-top">
         <div class="modal-meta" id="modalMeta"></div>
-        <button class="modal-close" onclick="closeModal()">✕</button>
+        <button class="modal-close" onclick="closeModal()" aria-label="Close article">✕</button>
       </div>
-      <div class="modal-title" id="modalTitle"></div>
+      <h2 class="modal-title" id="modalTitle"></h2>
     </div>
     <div class="modal-body" id="modalBody"></div>
     <div class="modal-footer">
@@ -814,7 +816,7 @@ footer{
 </div>
 
 <!-- MAIN -->
-<main class="page" id="today">
+<main class="page" id="today" tabindex="-1">
 
   <!-- EXPLAINER STRIP -->
   <div class="explainer-strip">
@@ -991,13 +993,30 @@ function openModal(story){
   // fullContent is sanitized server-side in update_content.py
   const perma=/^story\/[\w-]+\/[\w-]+\.html$/.test(story.permalink||'')?`<div class="modal-source">Link to this story: <a href="${esc(story.permalink)}">${esc(location.origin+location.pathname.replace(/[^/]*$/,'')+story.permalink)}</a></div>`:'';
   $('modalBody').innerHTML=(story.fullContent||`<p>${esc(story.summary)}</p>`)+sourceLine(story.source,'modal-source')+perma;
+  lastFocus=document.activeElement;
   $('articleModal').classList.add('open');
   document.body.style.overflow='hidden';
+  const close=document.querySelector('#articleModal .modal-close');
+  if(close)close.focus();
 }
+let lastFocus=null;
 function closeModal(){
-  $('articleModal').classList.remove('open');
+  const m=$('articleModal');
+  if(!m.classList.contains('open'))return;
+  m.classList.remove('open');
   document.body.style.overflow='';
+  if(lastFocus&&lastFocus.focus)lastFocus.focus(); // return keyboard users to the card they opened
 }
+// Focus trap: Tab cycles inside the open article instead of escaping behind it.
+document.addEventListener('keydown',e=>{
+  const m=$('articleModal');
+  if(e.key!=='Tab'||!m.classList.contains('open'))return;
+  const f=[...m.querySelectorAll('a[href],button:not([disabled]),[tabindex]:not([tabindex="-1"])')].filter(el=>el.offsetParent!==null);
+  if(!f.length)return;
+  const first=f[0],last=f[f.length-1];
+  if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+  else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+});
 function closeModalOnOverlay(e){
   if(e.target===$('articleModal'))closeModal();
 }
@@ -1068,15 +1087,17 @@ function answerQuiz(btn,i){
 }
 
 // ── MARKETS (Tier A: daily snapshot from content.json) ──────────────────────
-// The badge can only say "Live" if the data really is under 2 minutes old.
-// A once-a-day snapshot never is, so it shows its true "as of" time instead.
+// The badge can only say "Live" if (a) the data comes from a live feed (m.live,
+// set only by the future Tier B poller, never by the daily snapshot) AND (b) it is
+// under 2 minutes old. Fetch time alone isn't enough: a snapshot taken at 5:30am
+// holds yesterday's closing prices, so it must never be called live.
 const LIVE_MAX_AGE_SEC=120;
 function renderBadge(m){
   const b=$('mktBadge'); if(!b)return;
   const t=m&&Date.parse(m.as_of);
   if(!t){b.className='live-badge off';b.textContent='No data';return;}
   const age=(Date.now()-t)/1000;
-  if(age>=0&&age<=LIVE_MAX_AGE_SEC){b.className='live-badge';b.textContent='Live';}
+  if(m.live===true&&age>=0&&age<=LIVE_MAX_AGE_SEC){b.className='live-badge';b.textContent='Live';}
   else{b.className='live-badge off';b.textContent='As of '+fmtDateTime(m.as_of);}
 }
 const GRID_ORDER=['SPY','QQQ','DIA','BTC','ETH','GLD'];
