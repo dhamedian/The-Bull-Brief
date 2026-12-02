@@ -1,0 +1,13 @@
+{
+  "_about": "Edit this list. Research runs weekly-ish (python growth/research.py); drafts daily (python growth/daily_queue.py). Nothing is ever posted automatically to these communities.",
+  "owner_description": "a high school student who built The Bull Brief, a free daily finance newsletter for high schoolers, as a personal project",
+  "site": "https://dhamedian.github.io/The-Bull-Brief/",
+  "subreddits": [
+    {"name": "SideProject", "why": "explicitly for sharing things you built"},
+    {"name": "InternetIsBeautiful", "why": "free, useful websites; strict rules, check the brief"},
+    {"name": "teenagers", "why": "core audience; usually bans self-promotion, research will say"},
+    {"name": "personalfinance", "why": "big audience; bans self-promotion, best for genuinely helpful comments only"},
+    {"name": "FinancialLiteracy", "why": "on-topic education community"}
+  ],
+  "drafts_per_day": 3
+}

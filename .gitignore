@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 *.tmp
 .claude/settings.local.json
+growth/research/
+growth/queue/
