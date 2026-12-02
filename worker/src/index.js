@@ -16,7 +16,19 @@
  *   DOI_REDIRECT_URL       (var, optional) where the confirm link lands
  *   BREVO_UTM_ATTRIBUTES   (var, optional) "true" once the UTM_SOURCE / UTM_MEDIUM /
  *                          UTM_CAMPAIGN / UTM_CONTENT contact attributes exist in Brevo
+ *   DAILY_EMAIL            (var, optional) "off" stops the daily send below
+ *   WELCOME_EMAIL          (var, optional) "off" stops the welcome email
+ *
+ * Also, on a schedule (cron triggers, weekday mornings UTC), the Worker emails the day's
+ * brief to list 2 as a Brevo campaign. It reuses the same Brevo key, so no extra secret.
+ * Safety, same rules as scripts/send_email.py:
+ *   - only sends a brief dated today (Pacific time); never stale news
+ *   - never sends twice: skips if a campaign named "Bull Brief YYYY-MM-DD" already exists
+ *     (so it also can't double up with the GitHub Actions sender if that's ever turned on)
+ * GET /email-status shows what it would do right now, without sending anything.
  */
+
+const SITE = "https://dhamedian.github.io/The-Bull-Brief/";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -37,20 +49,101 @@ function json(body, status, headers) {
   });
 }
 
-async function brevo(env, path, payload) {
+async function brevo(env, path, payload, method = "POST") {
   return fetch(`https://api.brevo.com/v3${path}`, {
-    method: "POST",
+    method,
     headers: {
       "api-key": env.BREVO_API_KEY,
       "Content-Type": "application/json",
       Accept: "application/json",
     },
-    body: JSON.stringify(payload),
+    body: payload === undefined ? undefined : JSON.stringify(payload),
   });
 }
 
+const todayPT = () =>
+  new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(new Date());
+
+const clean = (t) => String(t || "").replace(/[<>&"]/g, "");
+
+async function sender(env) {
+  const r = await brevo(env, "/senders", undefined, "GET");
+  if (!r.ok) return null;
+  const list = (await r.json()).senders || [];
+  const s = list.find((x) => x.active) || null;
+  return s && { name: "The Bull Brief", email: s.email };
+}
+
+// Decide whether today's brief should be emailed. With send=true, actually send it.
+async function dailyEmail(env, send) {
+  if (!env.BREVO_API_KEY) return { send: false, reason: "no Brevo key" };
+  if ((env.DAILY_EMAIL || "").toLowerCase() === "off") return { send: false, reason: "DAILY_EMAIL is off" };
+  const today = todayPT();
+  const r = await fetch(`${SITE}content.json?t=${Date.now()}`, { cf: { cacheTtl: 0 } });
+  if (!r.ok) return { send: false, reason: `content.json HTTP ${r.status}` };
+  const data = await r.json();
+  if (data.date_iso !== today) return { send: false, reason: `brief is dated ${data.date_iso}, today is ${today}` };
+  const email = data.email || {};
+  if (!email.html || !email.subject) return { send: false, reason: "brief has no email.html/subject" };
+  const name = `Bull Brief ${today}`;
+  const lr = await brevo(env, "/emailCampaigns?limit=50&sort=desc", undefined, "GET");
+  if (!lr.ok) return { send: false, reason: `Brevo campaign list HTTP ${lr.status}` };
+  if (((await lr.json()).campaigns || []).some((c) => c.name === name)) {
+    return { send: false, reason: `'${name}' already exists (already sent)` };
+  }
+  const from = await sender(env);
+  if (!from) return { send: false, reason: "no active verified sender in Brevo" };
+  if (!send) return { send: true, reason: "ready (dry run, nothing sent)", subject: email.subject };
+  const listId = parseInt(env.BREVO_LIST_ID || "2", 10);
+  const cr = await brevo(env, "/emailCampaigns", {
+    name, subject: email.subject, previewText: email.preheader || "", sender: from,
+    recipients: { listIds: [listId] }, htmlContent: email.html,
+  });
+  if (cr.status !== 201) return { send: false, reason: `create failed HTTP ${cr.status}: ${await cr.text()}` };
+  const { id } = await cr.json();
+  const sr = await brevo(env, `/emailCampaigns/${id}/sendNow`, undefined);
+  if (sr.status !== 204) return { send: false, reason: `campaign ${id} created, send failed HTTP ${sr.status}` };
+  return { send: true, reason: `sent campaign ${id}`, subject: email.subject };
+}
+
+// C5: a short welcome email right after someone subscribes, so they don't hear nothing
+// until the next weekday morning.
+async function welcome(env, to) {
+  if ((env.WELCOME_EMAIL || "").toLowerCase() === "off") return;
+  const from = await sender(env);
+  if (!from) return;
+  let lead = "";
+  try {
+    const d = await (await fetch(`${SITE}content.json`)).json();
+    const s = (d.market_stories || [])[0];
+    if (s && s.permalink) {
+      lead = `<p style="margin:0 0 16px">A taste of the latest edition: <a href="${SITE}${clean(s.permalink)}" style="color:#00a37a">${clean(s.title)}</a></p>`;
+    }
+  } catch {}
+  const html = `<div style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;color:#111;line-height:1.6">
+<h1 style="font-size:22px;margin:0 0 12px">Welcome to The Bull Brief</h1>
+<p style="margin:0 0 16px">You're in. Every weekday morning, before first period, you'll get a five-minute email with the
+financial news that matters, explained in plain English, plus a word of the day and a quick quiz.</p>
+${lead}
+<p style="margin:0 0 16px">Every story links to the real article it's based on, so you can always check the source.</p>
+<p style="margin:0 0 24px"><a href="${SITE}?utm_source=brevo&utm_medium=email&utm_campaign=welcome" style="background:#00e5a0;color:#001a0e;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold">Read today's brief</a></p>
+<p style="font-size:13px;color:#666;margin:0">Tip: if this landed in Promotions or Spam, move it to your inbox so tomorrow's brief finds you.
+Didn't sign up? Just ignore this email. Every daily brief has a one-click unsubscribe link at the bottom. Not financial advice.</p></div>`;
+  const text = `Welcome to The Bull Brief!\n\nEvery weekday morning, before first period, you'll get a five-minute email with the financial news that matters, explained in plain English.\n\nRead today's brief: ${SITE}\n\nDidn't sign up? Just ignore this email. Every daily brief has an unsubscribe link. Not financial advice.`;
+  const r = await brevo(env, "/smtp/email", {
+    sender: from, to: [{ email: to }], subject: "Welcome to The Bull Brief",
+    htmlContent: html, textContent: text, tags: ["welcome"],
+  });
+  if (!r.ok) console.log(`Welcome email failed ${r.status}: ${await r.text()}`);
+}
+
 export default {
-  async fetch(request, env) {
+  async scheduled(event, env, ctx) {
+    const result = await dailyEmail(env, true);
+    console.log(`Daily email (${event.cron}): ${JSON.stringify(result)}`);
+  },
+
+  async fetch(request, env, ctx) {
     const allowed = (env.ALLOWED_ORIGINS || "https://dhamedian.github.io")
       .split(",").map((s) => s.trim()).filter(Boolean);
     const origin = request.headers.get("Origin") || "";
@@ -59,6 +152,9 @@ export default {
 
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
     if (pathname === "/health") return json({ ok: true }, 200, cors);
+    if (pathname === "/email-status" && request.method === "GET") {
+      return json(await dailyEmail(env, false), 200, cors);
+    }
     if (pathname !== "/subscribe" || request.method !== "POST") {
       return json({ ok: false, error: "not_found" }, 404, cors);
     }
@@ -106,6 +202,7 @@ export default {
       res = await brevo(env, "/contacts", { email, listIds: [listId], updateEnabled: true, ...extra });
     }
 
+    if (res.status === 201 && !doiTemplate) ctx.waitUntil(welcome(env, email)); // brand-new subscriber only
     if (res.status === 201 || res.status === 204) {
       return json({ ok: true, confirm: Boolean(doiTemplate) }, 200, cors);
     }

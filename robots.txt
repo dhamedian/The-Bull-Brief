@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dhamedian.github.io/The-Bull-Brief/sitemap.xml

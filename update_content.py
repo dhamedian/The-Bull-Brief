@@ -270,7 +270,8 @@ Rules:
 - Write at an 8th-10th grade reading level and explain every financial term the first time.
 - Sound like a smart older student, not a corporate newsletter.
 - fullContent is real article HTML using only <p>, <h4>, <strong>, <em>, <ul>, <li>, and
-  <div class='highlight'>. No placeholder text.
+  <div class='highlight'>. No placeholder text. Any steps or list go in <ol><li>...</li></ol>
+  (or <ul>), never as "1. ... 2. ..." inside a <p>.
 """
 
 

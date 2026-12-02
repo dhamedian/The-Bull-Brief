@@ -26,8 +26,11 @@ function fmtPct(m){
 }
 // Most recent weekday in Pacific time, as YYYY-MM-DD.
 function latestWeekdayPT(){
-  const parts=new Intl.DateTimeFormat('en-CA',{...tz,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-  const d=new Date(parts+'T12:00:00Z');
+  // The newest edition that SHOULD exist by now. The daily run starts 10:30 UTC on weekdays;
+  // allow until 12:30 UTC for GitHub's cron delay + Pages deploy, so readers don't see a
+  // false "old brief" warning every night before the run.
+  const d=new Date(Date.now()-12.5*3600e3);
+  d.setUTCHours(12,0,0,0);
   while(d.getUTCDay()===0||d.getUTCDay()===6)d.setUTCDate(d.getUTCDate()-1);
   return d.toISOString().slice(0,10);
 }
@@ -44,8 +47,18 @@ function openModal(story){
   $('modalTime').textContent=[story.time,story.mins].filter(Boolean).join(' · ');
   $('modalMeta').innerHTML=`<span class="card-cat sec-tag ${esc(story.catClass)}">${esc(story.cat)}</span>`;
   // fullContent is sanitized server-side in update_content.py
-  const perma=/^story\/[\w-]+\/[\w-]+\.html$/.test(story.permalink||'')?`<div class="modal-source">Link to this story: <a href="${esc(story.permalink)}">${esc(location.origin+location.pathname.replace(/[^/]*$/,'')+story.permalink)}</a></div>`:'';
-  $('modalBody').innerHTML=(story.fullContent||`<p>${esc(story.summary)}</p>`)+sourceLine(story.source,'modal-source')+perma;
+  $('modalBody').innerHTML=(story.fullContent||`<p>${esc(story.summary)}</p>`)+sourceLine(story.source,'modal-source');
+  // Share actions: every story has its own page (B2), so make it one tap to send to a friend.
+  const ok=/^story\/[\w-]+\/[\w-]+\.html$/.test(story.permalink||'');
+  const url=ok?location.origin+location.pathname.replace(/[^/]*$/,'')+story.permalink:'';
+  $('modalActions').innerHTML=ok?`<button type="button" class="modal-btn" id="shareBtn">${navigator.share?'Share':'Copy link'}</button><a class="modal-btn ghost" href="${esc(story.permalink)}">Open page ↗</a>`:'';
+  const sb=$('shareBtn');
+  if(sb)sb.onclick=async()=>{
+    try{
+      if(navigator.share){await navigator.share({title:story.title,url});return;}
+      await navigator.clipboard.writeText(url);sb.textContent='Link copied ✓';
+    }catch(e){if(e&&e.name!=='AbortError'){sb.textContent='Copy failed';}}
+  };
   lastFocus=document.activeElement;
   $('articleModal').classList.add('open');
   document.body.style.overflow='hidden';
@@ -109,10 +122,7 @@ function buildStories(elId,stories){
       ${sourceLine(s.source,'card-source')}
       <div class="card-footer">
         <span class="card-read">Read more →</span>
-        <div style="display:flex;align-items:center;gap:8px">
-          <span class="ai-tag">AI Written</span>
-          <span class="card-mins">${esc(s.mins)}</span>
-        </div>
+        <span class="card-mins">${esc(s.mins)}</span>
       </div>
     </div>`).join('');
 }

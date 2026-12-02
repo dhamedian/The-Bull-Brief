@@ -64,6 +64,7 @@ def page(title, description, url, body, depth, og_type="website"):
 <meta property="og:url" content="{esc(url)}"/><meta property="og:image" content="{SITE}og-image.png"/>
 <meta name="twitter:card" content="summary_large_image"/><meta name="twitter:image" content="{SITE}og-image.png"/>
 <link rel="stylesheet" href="{up}assets/pages.css"/>
+<script defer src="{up}assets/pages.js"></script>
 </head><body>
 <header><a class="logo" href="{up}">The <span>Bull</span> Brief</a>
 <nav><a href="{up}#today">Today</a><a href="{up}archive/">Archive</a><a href="{up}glossary.html">Glossary</a><a href="{up}strategy-lab.html">Strategy Lab</a><a class="cta" href="{up}#subscribe">Subscribe Free</a></nav></header>
@@ -82,6 +83,33 @@ def nice_date(iso):
 
 # ── B2: STORY PAGES ──────────────────────────────────────────────────────────
 
+def subscribe_box():
+    """Story pages are what people share, so each one ends with a way to subscribe."""
+    return """<aside class="sub-box" aria-labelledby="sub-h">
+<h2 id="sub-h">Get The Bull Brief before school</h2>
+<p>Five minutes of real financial news, explained for high schoolers. Free, every weekday morning.</p>
+<form class="sub-form" novalidate>
+<label class="sr" for="sub-email">Email address</label>
+<input id="sub-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required/>
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"/>
+<button type="submit">Subscribe free</button>
+</form>
+<p class="sub-msg" role="status" aria-live="polite"></p>
+</aside>"""
+
+
+def more_from(data, current):
+    others = [s for sec in SECTIONS for s in data.get(sec) or []
+              if s.get("permalink") and s is not current][:4]
+    if not others:
+        return ""
+    items = "".join(f'<li><a href="../../{esc(o["permalink"])}"><span>{esc(o.get("cat"))}</span>{esc(o["title"])}</a></li>'
+                    for o in others)
+    return (f'<nav class="more-list" aria-label="More from this brief"><h2>More from the '
+            f'{esc(nice_date(data["date_iso"]))} brief</h2><ul>{items}</ul>'
+            f'<p class="more"><a href="../../">Read the full brief →</a></p></nav>')
+
+
 def build_story_pages(data):
     for section in SECTIONS:
         for s in data.get(section) or []:
@@ -91,13 +119,14 @@ def build_story_pages(data):
             src_html = (f'<p class="source">Source: <a href="{esc(src["url"])}" rel="noopener">{esc(src.get("source"))}: '
                         f'{esc(src.get("title"))}</a></p>') if src.get("url") else ""
             body = f"""<article>
-<p class="meta"><span class="tag">{esc(s.get("cat"))}</span> {esc(nice_date(data["date_iso"]))} · {esc(s.get("mins"))} · AI written</p>
+<p class="meta"><span class="tag">{esc(s.get("cat"))}</span> {esc(nice_date(data["date_iso"]))} · {esc(s.get("mins"))}</p>
 <h1>{esc(s.get("title"))}</h1>
 <p class="lede">{esc(s.get("summary"))}</p>
 {s.get("fullContent", "")}
 {src_html}
-<p class="more"><a href="../../">Read the rest of the {esc(nice_date(data["date_iso"]))} brief →</a></p>
-</article>"""
+</article>
+{subscribe_box()}
+{more_from(data, s)}"""
             write(s["permalink"], page(f'{s.get("title")} | The Bull Brief', s.get("summary", ""),
                                        SITE + s["permalink"], body, depth=2, og_type="article"))
 
@@ -194,6 +223,25 @@ def build_feed(days):
 """)
 
 
+# ── B4: SITEMAP ──────────────────────────────────────────────────────────────
+
+def build_sitemap(days):
+    """sitemap.xml: home, fixed pages, and every story permalink ever published."""
+    urls = [(SITE, None), (SITE + "strategy-lab.html", None), (SITE + "glossary.html", None),
+            (SITE + "archive/", None)]
+    for d in days:
+        for sec in SECTIONS:
+            for st in d.get(sec) or []:
+                if st.get("permalink"):
+                    urls.append((SITE + st["permalink"], d.get("date_iso")))
+    if days and days[0].get("date_iso"):
+        urls[0] = (SITE, days[0]["date_iso"])
+    rows = "".join(f"<url><loc>{esc(u)}</loc>" + (f"<lastmod>{esc(m)}</lastmod>" if m else "") + "</url>"
+                   for u, m in urls)
+    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>'
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + rows + "</urlset>")
+
+
 def build_all(today=None):
     days = load_archive()
     if today:
@@ -201,7 +249,8 @@ def build_all(today=None):
     build_archive(days)
     build_glossary(days)
     build_feed(days)
-    print(f"Built pages: {len(days)} archived day(s), feed + glossary + archive index.")
+    build_sitemap(days)
+    print(f"Built pages: {len(days)} archived day(s), feed + glossary + archive index + sitemap.")
 
 
 if __name__ == "__main__":

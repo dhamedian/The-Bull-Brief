@@ -7,7 +7,7 @@
 name: Health Check
 on:
   schedule:
-    - cron: '0 16 * * 1-5'   # weekdays 16:00 UTC (after the 13:30 daily run)
+    - cron: '0 16 * * 1-5'   # weekdays 16:00 UTC (after the 10:30 daily run)
     - cron: '0 17 * * 0'     # Sundays: catch dependency breakage before Monday
   workflow_dispatch:
 permissions:

@@ -10,3 +10,8 @@ ALLOWED_ORIGINS = "https://dhamedian.github.io"
 BREVO_LIST_ID = "2"
 # BREVO_DOI_TEMPLATE_ID = ""   # uncomment + set to turn on double opt-in
 # DOI_REDIRECT_URL = "https://dhamedian.github.io/The-Bull-Brief/?confirmed=1"
+
+# Daily email: tries several times each weekday morning (UTC) after the 10:30 UTC
+# GitHub run. Sends only once per day (see dailyEmail in src/index.js).
+[triggers]
+crons = ["0 11 * * 1-5", "45 11 * * 1-5", "0 13 * * 1-5", "30 15 * * 1-5"]

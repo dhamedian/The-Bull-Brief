@@ -86,61 +86,27 @@ Settings → Secrets and variables → Actions → **Variables** tab → New var
    - the Market Snapshot badge says **"As of <time> PT"** (it should NOT say Live)
 6. **Actions → Health Check → Run workflow**. ✅ Worked if it's green.
 
-## Step 7: Fix the email (pick ONE of A or B)  (15 min)
+## Step 7: The daily email  (done by the Cloudflare Worker, nothing to do)
 
-Now `content.json` has everything the email needs, already built:
-`email.subject`, `email.preheader`, `email.html`, `email.text`.
+The Worker that handles signups also sends the email. Every weekday morning (11:00, 11:45, 13:00
+and 15:30 UTC) it checks the live site; once today's brief is up, it creates and sends a Brevo
+campaign named "Bull Brief YYYY-MM-DD" to list 2. It never sends stale news and never sends
+twice. It uses the Brevo key you already gave the Worker, so there's no extra secret.
 
-### Option A (recommended): let GitHub send it, retire Make.com
+- See what it would do right now (sends nothing): https://bull-brief.dhamedian1.workers.dev/email-status
+- Check it worked: Brevo → **Campaigns** → "Bull Brief <today>" shows **Sent**.
+- To pause it: Cloudflare → Workers → bull-brief → Settings → Variables → add Text `DAILY_EMAIL` = `off`.
+- Keep the **Make.com scenario OFF** (or delete it); it isn't needed any more.
+- New subscribers also get a welcome email right away (turn off with `WELCOME_EMAIL` = `off`).
 
-Simpler, no 1,000-ops/month limit, and it refuses to send stale or duplicate emails.
+## Step 8: Subscribe form (Cloudflare Worker)  (done, one test left)
 
-1. Brevo → top-right your name → **SMTP & API** → **API Keys** tab → **Generate a new API key**
-   → name `bull-brief-actions` → copy it.
-   *While you're there:* delete any old key, including the one that leaked in the repo's history.
-2. GitHub repo → Settings → Secrets and variables → Actions:
-   - **Secrets** tab → New secret `BREVO_API_KEY` → paste.
-   - **Variables** tab → New variable `BREVO_SENDER_EMAIL` → the sender address verified in
-     Brevo (Brevo → **Senders, Domains & Dedicated IPs** → **Senders**).
-   - **Variables** tab → New variable `EMAIL_VIA_ACTIONS` → value `true`.
-3. Leave the Make.com scenario **OFF** for good (Step 1).
-4. Actions → Daily AI Content Update → Run workflow. The new last step, **Send today's email
-   via Brevo**, should be green. (If the brief was already generated today, the run will say
-   "Nothing changed" and still send; it never sends the same day twice.)
+Done: the Worker `bull-brief` is live at https://bull-brief.dhamedian1.workers.dev with your Brevo
+key, and every subscribe form on the site (home page and each story page) uses it.
 
-✅ Worked if Brevo → **Campaigns** shows "Bull Brief YYYY-MM-DD" as Sent, and it's in your inbox.
-
-### Option B: keep Make.com, fix module 13
-
-1. Make.com → open the scenario → **delete the old body** of module 13 (HTTP POST
-   `.../v3/emailCampaigns`).
-2. Add a new module between the JSON-parse module and module 13: **JSON → Create JSON**.
-   - Data structure → **Add** → name `brevo_campaign` → **Generate** → paste this sample → Save:
-     ```json
-     {"name":"x","subject":"x","previewText":"x","sender":{"name":"x","email":"x"},"recipients":{"listIds":[2]},"htmlContent":"x"}
-     ```
-   - Check that `listIds` is **Array** of **Number** (this is the "listIds are not in valid format" fix).
-   - Map: subject → `email.subject`, previewText → `email.preheader`,
-     htmlContent → `email.html`, listIds item → type `2` (number), sender → your verified sender.
-     **Never paste HTML yourself**; mapping the field lets Make escape it (the `Unexpected token '<'` fix).
-3. In module 13: Body type **Raw**, Content type **JSON (application/json)**, Request content =
-   the **JSON string** output of the Create JSON module.
-4. Turn the scenario ON, then run the GitHub workflow (Step 6).
-
-## Step 8: Make the subscribe form real (Cloudflare Worker)  (5 min left)
-
-Already done: the Worker `bull-brief` is deployed at https://bull-brief.dhamedian1.workers.dev
-(`/health` shows `{"ok":true}`), with `ALLOWED_ORIGINS` and `BREVO_LIST_ID` set, and the site's
-form points at it. Until the Brevo key is added, the form quietly falls back to Brevo's old form.
-
-The one thing left is the Brevo key (only you can create and paste keys):
-1. Brevo → top-right your name → **SMTP & API** → **API Keys** → **Generate a new API key** →
-   name `bull-brief-worker` → copy it.
-2. https://dash.cloudflare.com → **Workers & Pages** → **bull-brief** → **Settings** →
-   **Variables and Secrets** → **Add** → Type **Secret**, name `BREVO_API_KEY`, paste → **Deploy**.
-3. **Real test (required):** on the live site, subscribe with a real address of yours. You should
-   see "✓ You're subscribed!". Then Brevo → **Contacts** → search that email → it must be in
-   list #2. Not fixed until you've seen it there.
+**Real test (2 min):** on the live site, subscribe with a real address of yours. You should see
+"✓ You're subscribed!" and get a welcome email. Then Brevo → **Contacts** → search that email →
+it must be in list #2.
 
 ## Step 9: Deliverability  (20 min, matters a lot)
 
