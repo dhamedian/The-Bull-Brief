@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the main reason for Microsoft's decision to cut 4,800 jobs and overhaul its Xbox unit?",
     "What is the main reason behind the expected price increases at Best Buy and Apple?",
     "What is the primary driver of the AI bubble concerns in the tech industry?",
     "What is the main reason behind the rise in MARA stock?",
@@ -29,10 +28,10 @@
     "What is the main reason for Nvidia's AI funding deal?",
     "What is the main reason for the recent surge in AI infrastructure stocks, according to today's news?",
     "What is the main reason for the surge in Lockheed Martin and Northrop Grumman's stock prices?",
-    "What is the main reason for the recent surge in Big Tech companies' AI spending?"
+    "What is the main reason for the recent surge in Big Tech companies' AI spending?",
+    "What does it usually indicate when corporate insiders buy large amounts of their own company’s stock?"
   ],
   "words_of_day": [
-    "Derivative",
     "Hedging",
     "Arbitrage",
     "Bubble",
@@ -61,20 +60,10 @@
     "Synergy",
     "Leverage",
     "Fiduciary",
-    "Asset"
+    "Asset",
+    "yield curve"
   ],
   "story_titles": [
-    "Social Security COLA Estimate: Seniors Could See a Bigger Raise in 2027",
-    "Citadel Securities Predicts a Leverage Buildup on the Horizon",
-    "Ray Dalio on the AI Investment Game: How to Play",
-    "How to Start a Roth IRA as a Teenager",
-    "The Importance of Emergency Savings for Teenagers",
-    "The Rise of AI Infrastructure Stocks: What You Need to Know",
-    "The Future of Tech Careers: Navigating AI and Beyond",
-    "The Impact of AI on the Job Market: What You Need to Know",
-    "Lockheed Martin and Northrop Grumman Bet Big on Missile Defense Surge",
-    "Molina Healthcare Surged on Medicaid Clarity and Robust Results",
-    "Dell's Stock Has Beaten Micron and AMD This Year",
     "Is $1 Million Enough for a Household to Retire?",
     "Surprise Inflation Data Leads to Rise in Dow",
     "Cisco and AI Name Dive on Earnings",
@@ -93,6 +82,17 @@
     "The Importance of Emergency Savings",
     "Big Tech Companies Ramp Up AI Spending",
     "The Future of Tech Careers",
-    "The Impact of AI on the Job Market"
+    "The Impact of AI on the Job Market",
+    "Insiders buying the dip signals confidence in stocks",
+    "Rising Treasury yields and oil prices could be good news for the economy",
+    "Bill Ackman predicts a strong bull run to end 2026",
+    "Senate Democrats propose limits on Iran war funding",
+    "China clamps down on exports of advanced humanoid robots",
+    "Ukrainian‑American groups push back against SpaceX’s Starlink spectrum request",
+    "Nvidia under scrutiny for export‑control compliance",
+    "Allegiant Air adds Amazon Leo Wi‑Fi, finally getting onboard",
+    "Cerebras partners with Nvidia to boost AI inference performance",
+    "How to start building credit early",
+    "Earn cash‑back on everyday purchases with apps"
   ]
 }
