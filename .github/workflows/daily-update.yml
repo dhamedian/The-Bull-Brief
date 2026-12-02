@@ -7,6 +7,9 @@ on:
   schedule:
     - cron: '30 10 * * 1-5'   # Mon-Fri 10:30 UTC = 5:30 AM ET (6:30 in summer), so it's out before first period
   workflow_dispatch:             # "Run workflow" button in the Actions tab
+  push:                          # backup: edit + push .github/run-daily to start a run from git
+    branches: [main]
+    paths: ['.github/run-daily']
 permissions:
   contents: write   # commit content.json
   issues: write     # open an issue when a run fails
