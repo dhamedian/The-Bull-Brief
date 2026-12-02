@@ -64,6 +64,7 @@
 }
 
 html{scroll-behavior:smooth}
+[id]{scroll-margin-top:96px}
 body{
   background:var(--bg);
   color:var(--text);
@@ -740,10 +741,10 @@ footer{
       <div class="logo-sub">Finance for the next generation</div>
     </div>
     <nav id="nav">
-      <a href="#">Markets</a>
-      <a href="#">Economy</a>
-      <a href="#">Personal Finance</a>
-      <a href="#">Tech</a>
+      <a href="#markets">Markets</a>
+      <a href="#economy">Economy</a>
+      <a href="#personal">Personal Finance</a>
+      <a href="#tech">Tech</a>
       <a href="#subscribe" class="nav-cta">Subscribe Free</a>
     </nav>
     <div class="hamburger" onclick="toggleNav()">
@@ -825,10 +826,9 @@ footer{
   </div>
 
   <!-- MARKETS -->
-  <div class="sec-head">
+  <div class="sec-head" id="markets">
     <h2>Markets</h2>
     <span class="sec-tag tag-market">Today</span>
-    <a href="#" class="sec-more">See all →</a>
   </div>
   <div class="content-grid wide" id="marketStories"></div>
 
@@ -855,26 +855,23 @@ footer{
   </div>
 
   <!-- ECONOMY & WORLD -->
-  <div class="sec-head">
+  <div class="sec-head" id="economy">
     <h2>Economy &amp; World</h2>
     <span class="sec-tag tag-world">Global</span>
-    <a href="#" class="sec-more">See all →</a>
   </div>
   <div class="content-grid" id="worldStories"></div>
 
   <!-- PERSONAL FINANCE -->
-  <div class="sec-head">
+  <div class="sec-head" id="personal">
     <h2>Personal Finance for Teens</h2>
     <span class="sec-tag tag-personal">For You</span>
-    <a href="#" class="sec-more">See all →</a>
   </div>
   <div class="content-grid two-col" id="personalStories"></div>
 
   <!-- TECH -->
-  <div class="sec-head">
+  <div class="sec-head" id="tech">
     <h2>Tech &amp; Innovation</h2>
     <span class="sec-tag tag-tech">Future</span>
-    <a href="#" class="sec-more">See all →</a>
   </div>
   <div class="content-grid" id="techStories"></div>
 
@@ -906,7 +903,7 @@ footer{
         <span class="sub-feat">Free forever</span>
         <span class="sub-feat">No spam</span>
         <span class="sub-feat">AI-written daily</span>
-        <span class="sub-feat">Student edited</span>
+        <span class="sub-feat">Sources linked</span>
       </div>
     </div>
     <div class="sub-form">
@@ -925,13 +922,11 @@ footer{
 <footer>
   <div class="footer-inner">
     <div class="footer-logo">The <em>Bull</em> Brief</div>
-    <div class="footer-sub">AI-generated financial news · Student edited · Not financial advice</div>
+    <div class="footer-sub">AI-generated financial news · Not financial advice</div>
     <div class="footer-links">
-      <a href="#">About</a>
-      <a href="#">Archive</a>
-      <a href="#">Glossary</a>
-      <a href="#">Contact</a>
-      <a href="#">Privacy</a>
+      <a href="#today">Today's Brief</a>
+      <a href="#subscribe">Subscribe</a>
+      <a href="https://github.com/dhamedian/The-Bull-Brief">Source Code</a>
     </div>
     <div class="footer-copy">© 2026 The Bull Brief · Updated daily by AI · Granite Bay, CA</div>
   </div>
