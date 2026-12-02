@@ -34,6 +34,7 @@ jobs:
           # Actions > Variables. Empty = script default (openai/gpt-oss-120b).
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          CRITIQUE: ${{ vars.CRITIQUE }}   # set to 'off' to skip the second editing pass
         run: python update_content.py
       - name: Commit and push updated content
         run: |

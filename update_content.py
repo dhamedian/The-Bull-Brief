@@ -523,6 +523,79 @@ def add_email_fields(data):
         print(f"::warning::Email HTML build failed: {e}", flush=True)
 
 
+# ── D4: SECOND-PASS CRITIQUE ─────────────────────────────────────────────────
+
+CRITIQUE_PROMPT = """You are the copy editor of "The Bull Brief", a finance newsletter for US high
+school students. Below are today's draft stories and the real headlines they were written from.
+
+Improve each story's title, summary, and fullContent:
+- Clarity and an 8th-10th grade reading level. Short sentences. Define jargon once.
+- Factual coherence: nothing may contradict its source headline. Remove any claim, quote,
+  person, or event that is not supported by the headlines.
+- REMOVE every figure listed under UNVERIFIED FIGURES (rephrase without the number),
+  and do not add any new numbers.
+- Keep the same HTML rules: only <p>, <h4>, <strong>, <em>, <ul>, <li>, <div class='highlight'>.
+- Keep roughly the same length and structure. Do not change the topic.
+
+Return JSON: {{"stories": [{{"key": "...", "title": "...", "summary": "...", "fullContent": "..."}}]}}
+with exactly one entry per input key.
+
+HEADLINES:
+{headlines}
+
+UNVERIFIED FIGURES (remove these):
+{flagged}
+
+DRAFT STORIES:
+{stories}
+"""
+
+
+def critique(data, headlines, client=None):
+    """Second Groq call that tightens the draft. Never fatal: on any problem, keep the draft."""
+    if os.environ.get("CRITIQUE", "on").lower() in ("0", "off", "false", "no"):
+        return data
+    try:
+        if client is None:
+            from groq import Groq
+            client = Groq(api_key=os.environ["GROQ_API_KEY"])
+        drafts = []
+        for section in ALL_SECTIONS:
+            for i, st in enumerate(data.get(section, [])):
+                drafts.append({"key": f"{section}.{i}", "title": st["title"],
+                               "summary": st["summary"], "fullContent": st["fullContent"]})
+        flagged = data.get("grounding", {}).get("unverified", [])
+        prompt = CRITIQUE_PROMPT.format(
+            headlines=headlines_for_prompt(headlines),
+            flagged="\n".join(f"- {f['figure']} (in \"{f['story']}\")" for f in flagged) or "(none)",
+            stories=json.dumps(drafts, ensure_ascii=False, indent=1))
+        log("Second pass: asking Groq to critique and tighten the draft...")
+        resp = client.chat.completions.create(
+            model=GROQ_MODEL, messages=[{"role": "user", "content": prompt}],
+            temperature=0.3, max_completion_tokens=16000, response_format={"type": "json_object"})
+        revised = json.loads(resp.choices[0].message.content or "{}").get("stories", [])
+        by_key = {r.get("key"): r for r in revised if isinstance(r, dict)}
+        changed = 0
+        for d in drafts:
+            r = by_key.get(d["key"])
+            if not r:
+                continue
+            section, idx = d["key"].rsplit(".", 1)
+            story = data[section][int(idx)]
+            # Only accept a revision that is complete and not drastically shorter.
+            if (is_text(r.get("title"), 10) and is_text(r.get("summary"), 40) and is_text(r.get("fullContent"), 100)
+                    and len(r["fullContent"]) >= 0.6 * len(d["fullContent"])):
+                story["title"] = r["title"].strip()
+                story["summary"] = r["summary"].strip()
+                story["fullContent"] = sanitize_html(r["fullContent"])
+                changed += 1
+        log(f"Second pass revised {changed}/{len(drafts)} stories.")
+        data["critique"] = {"revised": changed, "of": len(drafts)}
+    except Exception as e:
+        print(f"::warning::Second-pass critique skipped, keeping first draft: {e}", flush=True)
+    return data
+
+
 def update():
     log(f"Generating The Bull Brief for {TODAY}")
     headlines = get_real_headlines()
@@ -530,7 +603,9 @@ def update():
     prompt = build_prompt(headlines, build_avoid_text(history))
     data = generate(prompt, headlines)
     add_market_snapshot(data)
-    grounding_report(data, headlines)
+    grounding_report(data, headlines)   # D2: find numbers not backed by a source...
+    critique(data, headlines)           # D4: ...an editor pass tightens and removes them
+    grounding_report(data, headlines)   # re-check what's left after the edit
     try:
         import build_pages
         build_pages.assign_permalinks(data)
