@@ -248,7 +248,7 @@ def email_html(snap):
         f'Index rows are ETFs that track the index, not the index itself.</td></tr>'
         + "".join(rows) +
         '<tr><td colspan="3" style="padding:10px 0 0;font-family:Arial,sans-serif;font-size:13px;">'
-        '<a href="https://dhamedian.github.io/The-Bull-Brief/#markets" style="color:#00a375;">See the latest numbers on the site &rarr;</a></td></tr>'
+        '<a href="https://dhamedian.github.io/The-Bull-Brief/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#markets" style="color:#00a375;">See the latest numbers on the site &rarr;</a></td></tr>'
         '</table>')
 
 
