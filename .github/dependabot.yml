@@ -1,0 +1,12 @@
+# Opens a pull request once a month when a pinned dependency has a new version.
+# Nothing updates by itself: you review the PR (and its changelog) and merge it.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly
