@@ -1083,7 +1083,33 @@ function answerQuiz(btn,i){
   btn.classList.add(right?'correct':'wrong');
   if(!right&&all[correctIdx])all[correctIdx].classList.add('correct'); // used to always highlight B
   $('quizExp').classList.add('show');
-  $('quizScore').textContent=right?'✓ Correct! Nice work.':'Not quite, but now you know.';
+  const st=recordStreak(right);
+  $('quizScore').textContent=(right?'✓ Correct! Nice work.':'Not quite, but now you know.')+
+    (st?`  ·  Streak: ${st.streak} day${st.streak===1?'':'s'} (best ${st.best})`:'');
+}
+
+// E3: quiz streak, stored only in this browser. Private browsing or blocked
+// storage throws, so every access is wrapped: the quiz must work without it.
+let BRIEF_DATE='';
+const STREAK_KEY='bullbrief.quiz.v1';
+function prevWeekday(iso){
+  const d=new Date(iso+'T12:00:00Z');
+  do{d.setUTCDate(d.getUTCDate()-1);}while(d.getUTCDay()===0||d.getUTCDay()===6);
+  return d.toISOString().slice(0,10);
+}
+function recordStreak(right){
+  if(!BRIEF_DATE)return null;
+  try{
+    const st=JSON.parse(localStorage.getItem(STREAK_KEY)||'null')||{streak:0,best:0,last:'',history:[]};
+    if(st.last!==BRIEF_DATE){ // one answer per brief counts
+      st.streak=right?(st.last===prevWeekday(BRIEF_DATE)&&st.streak>0?st.streak+1:1):0;
+      st.best=Math.max(st.best||0,st.streak);
+      st.last=BRIEF_DATE;
+      st.history=(st.history||[]).concat({date:BRIEF_DATE,correct:right}).slice(-60);
+      localStorage.setItem(STREAK_KEY,JSON.stringify(st));
+    }
+    return st;
+  }catch(e){return null;}
 }
 
 // ── MARKETS (Tier A: daily snapshot from content.json) ──────────────────────
@@ -1167,6 +1193,7 @@ function toggleNav(){ $('nav').classList.toggle('open'); }
 function applyContent(data){
   // Date: show the brief's own date, and flag it if it isn't the latest weekday's.
   $('hero-date').textContent=data.date||'Date unknown';
+  BRIEF_DATE=data.date_iso||'';
   let iso=data.date_iso||'';
   if(!iso&&data.date){const d=new Date(data.date+' 12:00 UTC');if(!isNaN(d))iso=d.toISOString().slice(0,10);}
   if(iso&&iso<latestWeekdayPT()){
