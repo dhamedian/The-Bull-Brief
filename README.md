@@ -41,6 +41,10 @@ Built and maintained by a high school student. Total running cost: **$0** (all f
 | `update_content.py` | The daily generator (headlines → LLM → validated `content.json`). |
 | `market_data.py` | Daily market snapshot. Every number carries its source and timestamp. |
 | `scripts/health_check.py` | Checks every outside service and the live site's freshness. |
+| `email_template.py` | Builds the finished, inline-styled email (HTML + plain text) into `content.json`. |
+| `build_pages.py` | Per-story permalink pages, archive, glossary and RSS feed. |
+| `strategy_lab.py` + `strategy-lab.html` | Backtests a moving-average strategy vs. buy-and-hold on 10 years of real data; the page runs the same math in JavaScript. |
+| `growth/` | Daily Growth Queue: read-only community research, drafts in the owner's voice, a local review page. **Never posts to communities automatically.** |
 | `worker/` | Cloudflare Worker that adds email subscribers to Brevo without exposing the API key. |
 | `.github/workflows/` | The daily run and the health check. |
 
@@ -61,6 +65,11 @@ Built and maintained by a high school student. Total running cost: **$0** (all f
   broke this pipeline for 3.5 months. That outage is why the health check exists.
 - **Secrets stay server-side.** API keys live in GitHub Actions secrets or the Cloudflare
   Worker, never in client JavaScript. (An early version leaked a Brevo key; it was revoked.)
+- **Two-pass generation with a numbers check.** Every $ figure and % the model writes is checked
+  against the real headlines and market data; a second "editor" pass removes what can't be
+  verified and tightens the writing.
+- **Growth without astroturfing.** The growth tools research and draft, but a human approves and
+  posts everything in other people's communities, and drafts must disclose who built the site.
 - **Dependencies are pinned** (`requirements.txt`, Action major versions) and Dependabot
   proposes upgrades monthly, so updates are deliberate.
 

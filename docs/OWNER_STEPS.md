@@ -160,7 +160,16 @@ company's servers. Until you have your own domain, many emails will land in spam
   **Add a domain** and add the SPF / DKIM / DMARC records it shows you at your domain registrar.
   Ask Claude to walk you through it when you get there.
 
-## Step 10: Decide what to do with these (no rush)
+## Step 10: Optional extras (each has its own guide)
+
+- **Growth Queue + your Bluesky feed:** `docs/GROWTH.md` (Reddit read-only app, Bluesky app
+  password, 4 Brevo contact attributes).
+- **Strategy Lab write-ups:** `docs/STRATEGY_LAB.md`. The numbers update themselves monthly; the
+  write-ups are yours to write.
+- **Second-pass editor (D4)** is on by default. If Groq rate limits ever bite, add repo variable
+  `CRITIQUE` = `off`.
+
+## Step 11: Decide what to do with these (no rush)
 
 - **VIX, 10-year Treasury yield, Fear & Greed** were cut: no reliable free source without
   another signup. If you want the 10-year yield back, sign up for a free FRED API key

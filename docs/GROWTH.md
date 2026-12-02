@@ -35,8 +35,8 @@ Built-in honesty guards (in code, not just the prompt):
 ### Bluesky (your own automated channel)  (10 min)
 1. Create an account for the brief at https://bsky.app (e.g. `bullbrief.bsky.social`).
 2. In its bio, say it's automated, e.g. *"Automated daily feed of The Bull Brief, a finance
-   newsletter for high schoolers built by @your-personal-handle."* In **Settings → Moderation →
-   Self-labels**, there's no "bot" label, so the bio line is how you disclose it.
+   newsletter for high schoolers built by @your-personal-handle."* If Bluesky's settings offer a
+   label for automated/bot accounts, turn it on too; the bio line is the disclosure either way.
 3. **Settings → Privacy and security → App passwords → Add App Password** → name `github-actions`
    → copy it.
 4. GitHub repo → Settings → Secrets and variables → Actions:
