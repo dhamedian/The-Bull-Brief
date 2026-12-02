@@ -471,6 +471,12 @@ def add_email_fields(data):
         "preheader": preheader,
         "market_html": markets.get("email_html", ""),
     }
+    try:
+        import email_template
+        data["email"]["html"] = email_template.build_email_html(data)
+        data["email"]["text"] = email_template.build_email_text(data)
+    except Exception as e:  # the website matters more than the email
+        print(f"::warning::Email HTML build failed: {e}", flush=True)
 
 
 def update():

@@ -49,6 +49,16 @@ jobs:
           git pull --rebase origin main
           git push
 
+      # Optional: send the email from here instead of Make.com. Off until the repo
+      # variable EMAIL_VIA_ACTIONS is set to "true" (turn Make.com off first!).
+      - name: Send today's email via Brevo
+        if: vars.EMAIL_VIA_ACTIONS == 'true'
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_SENDER_EMAIL: ${{ vars.BREVO_SENDER_EMAIL }}
+          BREVO_SENDER_NAME: ${{ vars.BREVO_SENDER_NAME }}
+        run: python scripts/send_email.py
+
       # Backstop alarm. GitHub emails the repo owner about new issues, so a broken
       # run can't go unnoticed for months again.
       - name: Open an issue if this run failed
