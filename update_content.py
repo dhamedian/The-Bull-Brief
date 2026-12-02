@@ -395,6 +395,50 @@ def validate_and_finish(data, headlines):
     return data
 
 
+# ── D2: NUMBER GROUNDING ─────────────────────────────────────────────────────
+# An LLM inventing a stock price is the worst failure a finance brief can have.
+# After generation, every $ amount and % in the stories is compared against the
+# real headline text and the market snapshot. Anything not found is logged (and
+# recorded in content.json "grounding") so the prompt can be tuned. Long-standing
+# rules (e.g. the Roth IRA limit) are allowed in personal-finance stories.
+
+NUM_RE = re.compile(r"(\$\s?\d[\d,]*(?:\.\d+)?(?:\s?(?:trillion|billion|million)|[TBMK]\b)?|\d[\d,]*(?:\.\d+)?\s?%)", re.I)
+
+
+def _norm(tok):
+    t = tok.lower().replace(",", "").replace(" ", "").replace("$", "")
+    return re.sub(r"(trillion|billion|million)$", lambda m: m.group(1)[0], t)
+
+
+def grounding_report(data, headlines):
+    known = set()
+    for h in headlines:
+        for tok in NUM_RE.findall(h["title"] + " " + h["description"]):
+            known.add(_norm(tok))
+    for item in (data.get("markets") or {}).get("instruments", []) + (data.get("markets") or {}).get("watchlist", []):
+        for v in (item.get("price"), item.get("change_pct")):
+            if isinstance(v, (int, float)):
+                known.update({f"{abs(v):.2f}", f"{abs(v):.1f}", f"{abs(v):.0f}"})
+
+    def numeric_core(tok):
+        m = re.search(r"\d+(?:\.\d+)?", tok.replace(",", ""))
+        return m.group(0) if m else ""
+
+    known_cores = {numeric_core(k) for k in known}
+    flagged = []
+    for section in NEWS_SECTIONS:
+        for s in data.get(section, []):
+            text = re.sub(r"<[^>]+>", " ", s.get("summary", "") + " " + s.get("fullContent", ""))
+            for tok in set(NUM_RE.findall(text)):
+                if _norm(tok) not in known and numeric_core(tok) not in known_cores:
+                    flagged.append({"story": s["title"], "figure": tok.strip()})
+    for f in flagged:
+        print(f"::warning::Unverified figure in \"{f['story'][:60]}\": {f['figure']}", flush=True)
+    data["grounding"] = {"checked_at": NOW_UTC.isoformat(timespec="seconds"),
+                         "unverified_count": len(flagged), "unverified": flagged[:40]}
+    return flagged
+
+
 # ── GROQ ─────────────────────────────────────────────────────────────────────
 
 def generate(prompt, headlines):
@@ -486,6 +530,7 @@ def update():
     prompt = build_prompt(headlines, build_avoid_text(history))
     data = generate(prompt, headlines)
     add_market_snapshot(data)
+    grounding_report(data, headlines)
     try:
         import build_pages
         build_pages.assign_permalinks(data)
