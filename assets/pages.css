@@ -1,0 +1,39 @@
+/* Styles for the generated pages (story permalinks, archive, glossary).
+   Same palette as index.html, but lightweight: system fonts, no effects. */
+:root{--bg:#060912;--surface:#0b0f1e;--border:rgba(255,255,255,.08);--text:#f0f4ff;--text2:#b4bcd0;
+  --text3:#8c96af;--accent:#00e5a0;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:17px/1.75 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;
+  max-width:860px;margin:0 auto;padding:22px 20px;border-bottom:1px solid var(--border)}
+.logo{font-weight:700;font-size:20px;color:var(--text);text-decoration:none}
+.logo span{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:18px;align-items:center;font-size:14px}
+nav a{color:var(--text2);text-decoration:none}
+nav a:hover{color:var(--accent)}
+nav .cta{background:var(--accent);color:#001a0e;padding:6px 14px;border-radius:8px;font-weight:600}
+main{max-width:720px;margin:0 auto;padding:40px 20px 60px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.2;margin:8px 0 16px}
+h2{font-size:20px;margin:32px 0 8px}
+h4{font-size:19px;margin:28px 0 8px}
+p,ul,ol,dl{margin:0 0 16px}
+ul,ol{padding-left:22px}
+.lede{font-size:19px;color:var(--text2)}
+.meta{font-family:var(--mono);font-size:12px;color:var(--text3)}
+.tag{color:var(--accent);text-transform:uppercase;letter-spacing:.08em;margin-right:8px}
+.highlight{border-left:3px solid var(--accent);background:var(--surface);padding:14px 18px;margin:20px 0;border-radius:6px}
+.source{margin-top:32px;padding-top:14px;border-top:1px solid var(--border);font-family:var(--mono);font-size:13px;color:var(--text3)}
+.source a{color:var(--text2)}
+.more{margin-top:24px}
+dt{font-weight:700;font-size:19px;margin-top:22px;color:var(--accent);scroll-margin-top:20px}
+dd{color:var(--text2)}
+dd a{font-size:14px;margin-left:4px}
+section ul{list-style:none;padding:0}
+section li{padding:6px 0;border-bottom:1px solid var(--border)}
+section li a{color:var(--text);text-decoration:none}
+section li a:hover{color:var(--accent)}
+footer{max-width:860px;margin:0 auto;padding:24px 20px 40px;border-top:1px solid var(--border);
+  font-family:var(--mono);font-size:12px;color:var(--text3)}
+footer a{color:var(--text2)}

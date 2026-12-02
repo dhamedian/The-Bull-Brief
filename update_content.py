@@ -486,12 +486,23 @@ def update():
     prompt = build_prompt(headlines, build_avoid_text(history))
     data = generate(prompt, headlines)
     add_market_snapshot(data)
+    try:
+        import build_pages
+        build_pages.assign_permalinks(data)
+    except Exception as e:
+        build_pages = None
+        print(f"::warning::Permalinks failed: {e}", flush=True)
     add_email_fields(data)
 
     # Only now, with a complete and valid brief in hand, touch the files.
     write_json(CONTENT_FILE, data)
     write_json(HISTORY_FILE, updated_history(data))
     write_json(os.path.join("archive", f"{TODAY_ISO}.json"), data)
+    if build_pages:
+        try:  # story pages, archive index, glossary, RSS feed: nice to have, never fatal
+            build_pages.build_all(today=data)
+        except Exception as e:
+            print(f"::warning::Building static pages failed: {e}", flush=True)
 
     log(f"Done! content.json written for {TODAY}")
     log(f"  Word of the day: {data['word_of_day']['word']}")

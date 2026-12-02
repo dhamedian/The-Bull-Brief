@@ -6,6 +6,7 @@
 <title>The Bull Brief — Finance for the Next Generation</title>
 <meta name="description" content="A free daily finance brief for high school students: real headlines explained in plain English, plus a word of the day and a quiz."/>
 <link rel="canonical" href="https://dhamedian.github.io/The-Bull-Brief/"/>
+<link rel="alternate" type="application/rss+xml" title="The Bull Brief" href="feed.xml"/>
 <!-- Share previews (Open Graph + X/Twitter). Image is built by scripts/make_og_image.py -->
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="The Bull Brief"/>
@@ -931,6 +932,9 @@ footer{
     <div class="footer-sub">AI-generated financial news · Not financial advice</div>
     <div class="footer-links">
       <a href="#today">Today's Brief</a>
+      <a href="archive/">Archive</a>
+      <a href="glossary.html">Glossary</a>
+      <a href="feed.xml">RSS</a>
       <a href="#subscribe">Subscribe</a>
       <a href="https://github.com/dhamedian/The-Bull-Brief">Source Code</a>
     </div>
@@ -985,7 +989,8 @@ function openModal(story){
   $('modalTime').textContent=[story.time,story.mins].filter(Boolean).join(' · ');
   $('modalMeta').innerHTML=`<span class="card-cat sec-tag ${esc(story.catClass)}">${esc(story.cat)}</span>`;
   // fullContent is sanitized server-side in update_content.py
-  $('modalBody').innerHTML=(story.fullContent||`<p>${esc(story.summary)}</p>`)+sourceLine(story.source,'modal-source');
+  const perma=/^story\/[\w-]+\/[\w-]+\.html$/.test(story.permalink||'')?`<div class="modal-source">Link to this story: <a href="${esc(story.permalink)}">${esc(location.origin+location.pathname.replace(/[^/]*$/,'')+story.permalink)}</a></div>`:'';
+  $('modalBody').innerHTML=(story.fullContent||`<p>${esc(story.summary)}</p>`)+sourceLine(story.source,'modal-source')+perma;
   $('articleModal').classList.add('open');
   document.body.style.overflow='hidden';
 }

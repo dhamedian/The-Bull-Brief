@@ -39,7 +39,11 @@ jobs:
         run: |
           git config user.name "Bull Brief Bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content.json content_history.json archive/
+          git add content.json content_history.json
+          # Generated pages: add whichever exist (a failed page build must not block the brief).
+          for p in archive story glossary.json glossary.html feed.xml; do
+            if [ -e "$p" ]; then git add "$p"; fi
+          done
           if git diff --staged --quiet; then
             echo "Nothing changed, nothing to commit."
             exit 0
