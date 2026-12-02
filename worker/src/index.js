@@ -126,14 +126,14 @@ async function welcome(env, to) {
   } catch {}
   const html = `<div style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;color:#111;line-height:1.6">
 <h1 style="font-size:22px;margin:0 0 12px">Welcome to The Bull Brief</h1>
-<p style="margin:0 0 16px">You're in. Every weekday morning, before first period, you'll get a five-minute email with the
+<p style="margin:0 0 16px">You're in. Every weekday morning you'll get a five-minute email with the
 financial news that matters, explained in plain English, plus a word of the day and a quick quiz.</p>
 ${lead}
 <p style="margin:0 0 16px">Every story links to the real article it's based on, so you can always check the source.</p>
 <p style="margin:0 0 24px"><a href="${SITE}?utm_source=brevo&utm_medium=email&utm_campaign=welcome" style="background:#00e5a0;color:#001a0e;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold">Read today's brief</a></p>
 <p style="font-size:13px;color:#666;margin:0">Tip: if this landed in Promotions or Spam, move it to your inbox so tomorrow's brief finds you.
 Didn't sign up? Just ignore this email. Every daily brief has a one-click unsubscribe link at the bottom. Not financial advice.</p></div>`;
-  const text = `Welcome to The Bull Brief!\n\nEvery weekday morning, before first period, you'll get a five-minute email with the financial news that matters, explained in plain English.\n\nRead today's brief: ${SITE}\n\nDidn't sign up? Just ignore this email. Every daily brief has an unsubscribe link. Not financial advice.`;
+  const text = `Welcome to The Bull Brief!\n\nEvery weekday morning you'll get a five-minute email with the financial news that matters, explained in plain English.\n\nRead today's brief: ${SITE}\n\nDidn't sign up? Just ignore this email. Every daily brief has an unsubscribe link. Not financial advice.`;
   const r = await brevo(env, "/smtp/email", {
     sender: from, to: [{ email: to }], subject: "Welcome to The Bull Brief",
     htmlContent: html, textContent: text, tags: ["welcome"],
