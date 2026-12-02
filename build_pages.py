@@ -70,6 +70,7 @@ def page(title, description, url, body, depth, og_type="website"):
 <main>{body}</main>
 <footer>AI-generated from real headlines, each linked to its source · Not financial advice ·
 <a href="{up}feed.xml">RSS</a> · <a href="https://github.com/dhamedian/The-Bull-Brief">Source code</a></footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "d927e6db28354bc69d844fdfa5fbe574"}}'></script>
 </body></html>
 """
 
