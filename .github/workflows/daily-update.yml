@@ -64,6 +64,16 @@ jobs:
           BREVO_SENDER_NAME: ${{ vars.BREVO_SENDER_NAME }}
         run: python scripts/send_email.py
 
+      # Optional: post the lead story to the Bull Brief's OWN Bluesky account
+      # (a labeled automated feed). Never posts into other people's communities.
+      - name: Post to Bluesky
+        if: vars.BLUESKY_HANDLE != ''
+        continue-on-error: true   # social posting must never fail the daily brief
+        env:
+          BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+        run: python scripts/post_bluesky.py
+
       # Backstop alarm. GitHub emails the repo owner about new issues, so a broken
       # run can't go unnoticed for months again.
       - name: Open an issue if this run failed
