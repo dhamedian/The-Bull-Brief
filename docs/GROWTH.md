@@ -33,16 +33,22 @@ Built-in honesty guards (in code, not just the prompt):
 5. Read Reddit's API terms on that page; this tool only reads public data, slowly.
 
 ### Bluesky (your own automated channel)  (10 min)
-1. Create an account for the brief at https://bsky.app (e.g. `bullbrief.bsky.social`).
-2. In its bio, say it's automated, e.g. *"Automated daily feed of The Bull Brief, a finance
-   newsletter for high schoolers built by @your-personal-handle."* If Bluesky's settings offer a
-   label for automated/bot accounts, turn it on too; the bio line is the disclosure either way.
+1. Create an account for the brief at https://bsky.app → **Sign up**. Use an email you check;
+   pick a handle like `thebullbrief.bsky.social`.
+2. **Edit profile**:
+   - Display name: `The Bull Brief`
+   - Avatar: `assets/brand/avatar.png` · Banner: `assets/brand/banner.png`
+     (remake them with `python scripts/make_social_images.py`)
+   - Bio (the disclosure that this is automated):
+     *Automated daily feed of The Bull Brief: real financial news explained for high schoolers.
+     Free newsletter: dhamedian.github.io/The-Bull-Brief · Built by a high school student · Not financial advice*
 3. **Settings → Privacy and security → App passwords → Add App Password** → name `github-actions`
-   → copy it.
+   → copy it. (An app password can post but can't change the account's password or settings.)
 4. GitHub repo → Settings → Secrets and variables → Actions:
-   - Secrets → `BLUESKY_APP_PASSWORD` = the app password
-   - Variables → `BLUESKY_HANDLE` = `bullbrief.bsky.social`
-5. The next daily run posts the lead story. It skips stale briefs and never double-posts.
+   - **Secrets** tab → New secret `BLUESKY_APP_PASSWORD` = the app password
+   - **Variables** tab → New variable `BLUESKY_HANDLE` = your handle, e.g. `thebullbrief.bsky.social`
+5. Every daily run then posts the lead story with its picture card. It skips stale briefs and never
+   double-posts. Preview tomorrow's post anytime: `python scripts/post_bluesky.py --dry-run`.
 
 ### Brevo attributes (for attribution)  (3 min)
 1. Brevo → **Contacts** → **Settings** (gear) → **Contact attributes** → **Add a new attribute**,
