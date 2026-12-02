@@ -555,33 +555,57 @@ def critique(data, headlines, client=None):
     """Second Groq call that tightens the draft. Never fatal: on any problem, keep the draft."""
     if os.environ.get("CRITIQUE", "on").lower() in ("0", "off", "false", "no"):
         return data
+    # Groq's free tier allows 8,000 tokens PER MINUTE, and sending all 11 stories at
+    # once was ~8,500 (Dec 1 run: "Request too large"). So: one section per call,
+    # only the headlines that section cites, and wait out the per-minute window.
     try:
         if client is None:
             from groq import Groq
             client = Groq(api_key=os.environ["GROQ_API_KEY"])
-        drafts = []
-        for section in ALL_SECTIONS:
-            for i, st in enumerate(data.get(section, [])):
-                drafts.append({"key": f"{section}.{i}", "title": st["title"],
-                               "summary": st["summary"], "fullContent": st["fullContent"]})
-        flagged = data.get("grounding", {}).get("unverified", [])
+    except Exception as e:
+        print(f"::warning::Second-pass critique skipped: {e}", flush=True)
+        return data
+    by_url = {h["url"]: h for h in headlines}
+    flagged_all = data.get("grounding", {}).get("unverified", [])
+    changed = total = 0
+    for n, section in enumerate(ALL_SECTIONS):
+        stories = data.get(section, [])
+        if not stories:
+            continue
+        drafts = [{"key": f"{section}.{i}", "title": st["title"], "summary": st["summary"],
+                   "fullContent": st["fullContent"]} for i, st in enumerate(stories)]
+        total += len(drafts)
+        cited = [by_url[s["source"]["url"]] for s in stories
+                 if s.get("source") and s["source"].get("url") in by_url]
+        titles = {s["title"] for s in stories}
+        flagged = [f for f in flagged_all if f["story"] in titles]
         prompt = CRITIQUE_PROMPT.format(
-            headlines=headlines_for_prompt(headlines),
+            headlines=headlines_for_prompt(cited) if cited else "(personal finance: no news headline)",
             flagged="\n".join(f"- {f['figure']} (in \"{f['story']}\")" for f in flagged) or "(none)",
             stories=json.dumps(drafts, ensure_ascii=False, indent=1))
-        log("Second pass: asking Groq to critique and tighten the draft...")
-        resp = client.chat.completions.create(
-            model=GROQ_MODEL, messages=[{"role": "user", "content": prompt}],
-            temperature=0.3, max_completion_tokens=16000, response_format={"type": "json_object"})
-        revised = json.loads(resp.choices[0].message.content or "{}").get("stories", [])
-        by_key = {r.get("key"): r for r in revised if isinstance(r, dict)}
-        changed = 0
+        revised = None
+        for attempt in range(3):
+            if n or attempt:
+                time.sleep(61)  # let the 1-minute token window reset
+            try:
+                log(f"Second pass: editing {section} ({len(drafts)} stories)...")
+                resp = client.chat.completions.create(
+                    model=GROQ_MODEL, messages=[{"role": "user", "content": prompt}],
+                    temperature=0.3, max_completion_tokens=6000, response_format={"type": "json_object"})
+                revised = json.loads(resp.choices[0].message.content or "{}").get("stories", [])
+                break
+            except Exception as e:
+                limited = "rate_limit" in str(e) or "413" in str(e) or "429" in str(e)
+                print(f"::warning::Second pass on {section} failed ({'rate limit, will retry' if limited and attempt < 2 else e})",
+                      flush=True)
+                if not limited:
+                    break
+        by_key = {r.get("key"): r for r in (revised or []) if isinstance(r, dict)}
         for d in drafts:
             r = by_key.get(d["key"])
             if not r:
                 continue
-            section, idx = d["key"].rsplit(".", 1)
-            story = data[section][int(idx)]
+            story = data[section][int(d["key"].rsplit(".", 1)[1])]
             # Only accept a revision that is complete and not drastically shorter.
             if (is_text(r.get("title"), 10) and is_text(r.get("summary"), 40) and is_text(r.get("fullContent"), 100)
                     and len(r["fullContent"]) >= 0.6 * len(d["fullContent"])):
@@ -589,10 +613,8 @@ def critique(data, headlines, client=None):
                 story["summary"] = r["summary"].strip()
                 story["fullContent"] = sanitize_html(r["fullContent"])
                 changed += 1
-        log(f"Second pass revised {changed}/{len(drafts)} stories.")
-        data["critique"] = {"revised": changed, "of": len(drafts)}
-    except Exception as e:
-        print(f"::warning::Second-pass critique skipped, keeping first draft: {e}", flush=True)
+    log(f"Second pass revised {changed}/{total} stories.")
+    data["critique"] = {"revised": changed, "of": total}
     return data
 
 
