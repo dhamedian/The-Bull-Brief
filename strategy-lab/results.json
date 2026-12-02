@@ -1,0 +1,227 @@
+{
+ "generated_at": "2026-12-02T01:48:57+00:00",
+ "strategy": "50/200-day SMA crossover vs. buy-and-hold",
+ "assumptions": "Dividend-adjusted closes. Trade at the next close after a signal. No costs, taxes or slippage. Not investment advice.",
+ "results": [
+  {
+   "symbol": "SPY",
+   "name": "S&P 500 ETF",
+   "start": "2017-09-19",
+   "end": "2026-11-30",
+   "fast": 50,
+   "slow": 200,
+   "trades": 8,
+   "time_in_market_pct": 82.6,
+   "strategy": {
+    "total_return_pct": 129.8,
+    "cagr_pct": 9.47,
+    "max_drawdown_pct": -33.7
+   },
+   "buy_and_hold": {
+    "total_return_pct": 236.5,
+    "cagr_pct": 14.11,
+    "max_drawdown_pct": -33.7
+   }
+  },
+  {
+   "symbol": "QQQ",
+   "name": "Nasdaq-100 ETF",
+   "start": "2017-09-19",
+   "end": "2026-11-30",
+   "fast": 50,
+   "slow": 200,
+   "trades": 8,
+   "time_in_market_pct": 82.9,
+   "strategy": {
+    "total_return_pct": 317.2,
+    "cagr_pct": 16.8,
+    "max_drawdown_pct": -28.6
+   },
+   "buy_and_hold": {
+    "total_return_pct": 378.3,
+    "cagr_pct": 18.55,
+    "max_drawdown_pct": -35.1
+   }
+  },
+  {
+   "symbol": "DIA",
+   "name": "Dow ETF",
+   "start": "2017-09-19",
+   "end": "2026-11-30",
+   "fast": 50,
+   "slow": 200,
+   "trades": 8,
+   "time_in_market_pct": 83.3,
+   "strategy": {
+    "total_return_pct": 48.0,
+    "cagr_pct": 4.35,
+    "max_drawdown_pct": -39.3
+   },
+   "buy_and_hold": {
+    "total_return_pct": 169.3,
+    "cagr_pct": 11.37,
+    "max_drawdown_pct": -36.7
+   }
+  },
+  {
+   "symbol": "GLD",
+   "name": "Gold ETF",
+   "start": "2017-09-19",
+   "end": "2026-11-30",
+   "fast": 50,
+   "slow": 200,
+   "trades": 13,
+   "time_in_market_pct": 72.9,
+   "strategy": {
+    "total_return_pct": 128.5,
+    "cagr_pct": 9.4,
+    "max_drawdown_pct": -26.5
+   },
+   "buy_and_hold": {
+    "total_return_pct": 166.5,
+    "cagr_pct": 11.25,
+    "max_drawdown_pct": -34.9
+   }
+  },
+  {
+   "symbol": "AAPL",
+   "name": "Apple",
+   "start": "2017-09-19",
+   "end": "2026-11-30",
+   "fast": 50,
+   "slow": 200,
+   "trades": 10,
+   "time_in_market_pct": 80.3,
+   "strategy": {
+    "total_return_pct": 262.8,
+    "cagr_pct": 15.04,
+    "max_drawdown_pct": -45.6
+   },
+   "buy_and_hold": {
+    "total_return_pct": 859.1,
+    "cagr_pct": 27.87,
+    "max_drawdown_pct": -38.5
+   }
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft",
+   "start": "2017-09-19",
+   "end": "2026-11-30",
+   "fast": 50,
+   "slow": 200,
+   "trades": 10,
+   "time_in_market_pct": 78.4,
+   "strategy": {
+    "total_return_pct": 410.5,
+    "cagr_pct": 19.4,
+    "max_drawdown_pct": -28.0
+   },
+   "buy_and_hold": {
+    "total_return_pct": 611.6,
+    "cagr_pct": 23.78,
+    "max_drawdown_pct": -37.1
+   }
+  },
+  {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "start": "2017-09-19",
+   "end": "2026-11-30",
+   "fast": 50,
+   "slow": 200,
+   "trades": 7,
+   "time_in_market_pct": 80.4,
+   "strategy": {
+    "total_return_pct": 3060.9,
+    "cagr_pct": 45.57,
+    "max_drawdown_pct": -47.5
+   },
+   "buy_and_hold": {
+    "total_return_pct": 3203.5,
+    "cagr_pct": 46.27,
+    "max_drawdown_pct": -66.3
+   }
+  },
+  {
+   "symbol": "AMZN",
+   "name": "Amazon",
+   "start": "2017-09-19",
+   "end": "2026-11-30",
+   "fast": 50,
+   "slow": 200,
+   "trades": 12,
+   "time_in_market_pct": 73.8,
+   "strategy": {
+    "total_return_pct": 172.0,
+    "cagr_pct": 11.49,
+    "max_drawdown_pct": -42.8
+   },
+   "buy_and_hold": {
+    "total_return_pct": 433.6,
+    "cagr_pct": 19.97,
+    "max_drawdown_pct": -56.1
+   }
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "Alphabet",
+   "start": "2017-09-19",
+   "end": "2026-11-30",
+   "fast": 50,
+   "slow": 200,
+   "trades": 11,
+   "time_in_market_pct": 77.2,
+   "strategy": {
+    "total_return_pct": 341.0,
+    "cagr_pct": 17.51,
+    "max_drawdown_pct": -30.9
+   },
+   "buy_and_hold": {
+    "total_return_pct": 536.1,
+    "cagr_pct": 22.29,
+    "max_drawdown_pct": -44.3
+   }
+  },
+  {
+   "symbol": "META",
+   "name": "Meta",
+   "start": "2017-09-19",
+   "end": "2026-11-30",
+   "fast": 50,
+   "slow": 200,
+   "trades": 12,
+   "time_in_market_pct": 67.2,
+   "strategy": {
+    "total_return_pct": 186.6,
+    "cagr_pct": 12.13,
+    "max_drawdown_pct": -43.9
+   },
+   "buy_and_hold": {
+    "total_return_pct": 270.7,
+    "cagr_pct": 15.31,
+    "max_drawdown_pct": -76.7
+   }
+  },
+  {
+   "symbol": "TSLA",
+   "name": "Tesla",
+   "start": "2017-09-19",
+   "end": "2026-11-30",
+   "fast": 50,
+   "slow": 200,
+   "trades": 17,
+   "time_in_market_pct": 54.0,
+   "strategy": {
+    "total_return_pct": 337.9,
+    "cagr_pct": 17.42,
+    "max_drawdown_pct": -65.0
+   },
+   "buy_and_hold": {
+    "total_return_pct": 1554.5,
+    "cagr_pct": 35.68,
+    "max_drawdown_pct": -73.6
+   }
+  }
+ ]
+}

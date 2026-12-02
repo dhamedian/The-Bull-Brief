@@ -66,7 +66,7 @@ def page(title, description, url, body, depth, og_type="website"):
 <link rel="stylesheet" href="{up}assets/pages.css"/>
 </head><body>
 <header><a class="logo" href="{up}">The <span>Bull</span> Brief</a>
-<nav><a href="{up}#today">Today</a><a href="{up}archive/">Archive</a><a href="{up}glossary.html">Glossary</a><a class="cta" href="{up}#subscribe">Subscribe Free</a></nav></header>
+<nav><a href="{up}#today">Today</a><a href="{up}archive/">Archive</a><a href="{up}glossary.html">Glossary</a><a href="{up}strategy-lab.html">Strategy Lab</a><a class="cta" href="{up}#subscribe">Subscribe Free</a></nav></header>
 <main>{body}</main>
 <footer>AI-generated from real headlines, each linked to its source · Not financial advice ·
 <a href="{up}feed.xml">RSS</a> · <a href="https://github.com/dhamedian/The-Bull-Brief">Source code</a></footer>

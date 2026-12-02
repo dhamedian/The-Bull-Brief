@@ -1,0 +1,46 @@
+[
+ {
+  "symbol": "SPY",
+  "name": "S&P 500 ETF"
+ },
+ {
+  "symbol": "QQQ",
+  "name": "Nasdaq-100 ETF"
+ },
+ {
+  "symbol": "DIA",
+  "name": "Dow ETF"
+ },
+ {
+  "symbol": "GLD",
+  "name": "Gold ETF"
+ },
+ {
+  "symbol": "AAPL",
+  "name": "Apple"
+ },
+ {
+  "symbol": "MSFT",
+  "name": "Microsoft"
+ },
+ {
+  "symbol": "NVDA",
+  "name": "Nvidia"
+ },
+ {
+  "symbol": "AMZN",
+  "name": "Amazon"
+ },
+ {
+  "symbol": "GOOGL",
+  "name": "Alphabet"
+ },
+ {
+  "symbol": "META",
+  "name": "Meta"
+ },
+ {
+  "symbol": "TSLA",
+  "name": "Tesla"
+ }
+]

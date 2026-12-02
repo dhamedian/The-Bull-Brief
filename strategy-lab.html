@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Strategy Lab: test an investing strategy on real data | The Bull Brief</title>
+<meta name="description" content="Backtest a moving-average crossover strategy against buy-and-hold on 10 years of real stock data, right in your browser."/>
+<link rel="canonical" href="https://dhamedian.github.io/The-Bull-Brief/strategy-lab.html"/>
+<meta property="og:type" content="website"/><meta property="og:site_name" content="The Bull Brief"/>
+<meta property="og:title" content="Strategy Lab | The Bull Brief"/>
+<meta property="og:description" content="Does timing the market beat buying and holding? Test it on 10 years of real data."/>
+<meta property="og:url" content="https://dhamedian.github.io/The-Bull-Brief/strategy-lab.html"/>
+<meta property="og:image" content="https://dhamedian.github.io/The-Bull-Brief/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="icon" type="image/png" href="favicon.png"/>
+<link rel="stylesheet" href="assets/pages.css"/>
+<style>
+.lab{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px;margin:24px 0}
+.lab form{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;align-items:end}
+.lab label{display:flex;flex-direction:column;gap:4px;font-family:var(--mono);font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:.06em}
+.lab input,.lab select{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px;font:15px system-ui,sans-serif}
+.lab button{background:var(--accent);color:#001a0e;border:0;border-radius:8px;padding:10px 14px;font-weight:700;cursor:pointer}
+.lab svg{width:100%;height:auto;margin:12px 0;font-family:var(--mono);font-size:11px;fill:var(--text3)}
+.legend{font-family:var(--mono);font-size:12px;color:var(--text2);margin-top:16px}
+.sw{display:inline-block;width:14px;height:3px;margin:0 6px 3px 14px;vertical-align:middle}
+.sw.strat{background:var(--accent)}.sw.hold{background:#8c96af}.sw.cash{background:rgba(255,255,255,.15);height:10px}
+.lab-table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0}
+.lab-table th,.lab-table td{padding:8px 6px;border-bottom:1px solid var(--border);text-align:right}
+.lab-table th:first-child,.lab-table td:first-child{text-align:left}
+.lab-table th{font-family:var(--mono);font-size:11px;color:var(--text3);text-transform:uppercase;font-weight:500}
+.takeaway{margin-top:12px}.err{color:#ff4d6d}
+.writeup{border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:10px 0}
+.writeup summary{cursor:pointer}
+</style>
+</head><body>
+<header><a class="logo" href="./">The <span>Bull</span> Brief</a>
+<nav><a href="./#today">Today</a><a href="archive/">Archive</a><a href="glossary.html">Glossary</a><a href="strategy-lab.html">Strategy Lab</a><a class="cta" href="./#subscribe">Subscribe Free</a></nav></header>
+<main>
+<p class="meta"><span class="tag">Strategy Lab</span> Original research · real data</p>
+<h1>Does timing the market beat buying and holding?</h1>
+<p class="lede">A popular rule says: own a stock only while its 50-day average price is above its
+200-day average (a "golden cross"), and sit in cash otherwise. The idea is to dodge big crashes.
+Test it yourself on 10 years of real prices.</p>
+
+<div class="lab">
+  <form id="labForm">
+    <label>Stock or ETF<select id="ticker"></select></label>
+    <label>Fast average (days)<input id="fast" type="number" value="50" min="2" max="399"/></label>
+    <label>Slow average (days)<input id="slow" type="number" value="200" min="3" max="400"/></label>
+    <label>Start<input id="start" type="date"/></label>
+    <label>End<input id="end" type="date"/></label>
+    <button type="submit">Run backtest</button>
+  </form>
+  <div id="labOut" aria-live="polite"></div>
+</div>
+
+<h2>How it works</h2>
+<ul>
+  <li><strong>Moving average:</strong> the average closing price over the last N trading days. It smooths out daily noise.</li>
+  <li><strong>The rule:</strong> when the fast average is above the slow one, own the stock. Otherwise hold cash (earning nothing here).</li>
+  <li><strong>No peeking:</strong> a signal seen at today's close is acted on starting tomorrow.</li>
+  <li><strong>Fair start:</strong> both strategies start on the same day with $1,000.</li>
+  <li><strong>Not modeled:</strong> trading fees, taxes, interest on cash, or slippage. Prices include dividends.</li>
+</ul>
+
+<h2>The 50/200 rule on every ticker</h2>
+<div id="allResults"><p class="meta">Loading…</p></div>
+
+<h2>Monthly write-ups</h2>
+<div id="writeups"><p class="meta">Loading…</p></div>
+
+<p class="meta" style="margin-top:32px">Past performance does not predict future results. This is a learning tool, not investment advice.</p>
+</main>
+<footer>The Bull Brief · <a href="https://github.com/dhamedian/The-Bull-Brief/blob/main/strategy_lab.py">See the research code</a></footer>
+<script src="assets/strategy-lab.js"></script>
+</body></html>

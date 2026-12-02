@@ -1,0 +1,39 @@
+# Refreshes the Strategy Lab's 10-year price history and summary results once a month.
+name: Strategy Lab data
+on:
+  schedule:
+    - cron: '0 12 2 * *'   # 2nd of each month, 12:00 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+      - name: Download prices and backtest
+        run: |
+          python strategy_lab.py fetch
+          python strategy_lab.py run
+      - name: Check the website's JavaScript math matches Python
+        run: node scripts/check_strategy_lab.js
+      - name: Commit
+        run: |
+          git config user.name "Bull Brief Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add strategy-lab/
+          if git diff --staged --quiet; then echo "No changes."; exit 0; fi
+          git commit -m "Strategy Lab: monthly price refresh $(date -u +%F)"
+          git pull --rebase origin main
+          git push
+      - name: Open an issue if this failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: gh issue create --title "Strategy Lab data refresh failed" --body "Logs: $RUN_URL"
