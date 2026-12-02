@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the main reason behind the expected price increases at Best Buy and Apple?",
     "What is the primary driver of the AI bubble concerns in the tech industry?",
     "What is the main reason behind the rise in MARA stock?",
     "What is the main reason for the Federal Reserve's decision to release minutes from its latest meeting?",
@@ -29,10 +28,10 @@
     "What is the main reason for the recent surge in AI infrastructure stocks, according to today's news?",
     "What is the main reason for the surge in Lockheed Martin and Northrop Grumman's stock prices?",
     "What is the main reason for the recent surge in Big Tech companies' AI spending?",
-    "What does it usually indicate when corporate insiders buy large amounts of their own company’s stock?"
+    "What does it usually indicate when corporate insiders buy large amounts of their own company’s stock?",
+    "According to the estate‑planning advice linked to Warren Buffett, which of the following is a key step families should take?"
   ],
   "words_of_day": [
-    "Hedging",
     "Arbitrage",
     "Bubble",
     "Liquidity",
@@ -61,20 +60,10 @@
     "Leverage",
     "Fiduciary",
     "Asset",
-    "yield curve"
+    "yield curve",
+    "Margin"
   ],
   "story_titles": [
-    "Is $1 Million Enough for a Household to Retire?",
-    "Surprise Inflation Data Leads to Rise in Dow",
-    "Cisco and AI Name Dive on Earnings",
-    "How to Prioritize Your Savings Goals",
-    "The Importance of Emergency Funds",
-    "Anthropic Investors Aiming for $2 Trillion IPO",
-    "Cisco and AI Name Dive on Earnings",
-    "Dell's Stock Has Beaten Micron and AMD This Year",
-    "Dow, S&P 500, Nasdaq Rise After Volatile July",
-    "AI-Tied IPO Stock Breaks Out After Guidance Boost",
-    "Stock Market Wavers After Hitting Record High",
     "Congress Changes Rules Around Charitable Giving",
     "Patients Take Health Insurance Battles to Social Media",
     "Medicaid and Family Homes",
@@ -93,6 +82,17 @@
     "Allegiant Air adds Amazon Leo Wi‑Fi, finally getting onboard",
     "Cerebras partners with Nvidia to boost AI inference performance",
     "How to start building credit early",
-    "Earn cash‑back on everyday purchases with apps"
+    "Earn cash‑back on everyday purchases with apps",
+    "Analyst Says SanDisk Stock Still Underestimated After This Year’s Rally",
+    "Transportation Stocks Earn Top Analyst Ratings in a Banner Year",
+    "VIX Falls to Its Lowest Level in Four Decades",
+    "Tesla, Waymo, and Zoox Test Robotaxis in Miami",
+    "Trump Administration Says It Will Ease Block on Renewable Energy",
+    "China Limits Export of Advanced Humanoid Robots",
+    "Nvidia CEO Jensen Huang Returns to Panel, Shows Confidence",
+    "Xpeng Predicts Home Robots Could Arrive Within a Few Years",
+    "Nvidia CEO’s Return Highlights U.S.–China AI Competition Beyond Chips",
+    "Start a Side Hustle and Learn to Budget",
+    "Kick‑Start College Savings with a 529 Plan"
   ]
 }

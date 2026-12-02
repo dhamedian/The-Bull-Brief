@@ -1,84 +1,100 @@
 {
   "breaking_news": {
-    "text": "Legendary investor Warren Buffett has died at age 96, ending an era of value investing.",
+    "text": "Legendary investor Warren Buffett has died at age 96, prompting worldwide reflections on his market wisdom.",
     "source": {
-      "source": "MarketWatch",
-      "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-      "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
-      "published": "2026-12-02T01:07:00+00:00"
+      "source": "CNBC Finance",
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "published": "2026-12-02T01:10:27+00:00"
     }
   },
   "market_stories": [
     {
-      "title": "Insiders buying the dip signals confidence in stocks",
-      "summary": "Corporate executives bought shares of their own companies in November at the strongest rate in three years. This shows insiders believe their firms are undervalued and likely to rise. When leaders invest their own money, it can encourage other investors to follow. It matters to you because it’s a reminder to look beyond hype and consider the motives behind big‑ticket trades.",
-      "fullContent": "<p>Executives at several publicly traded firms purchased stock in November, marking the highest insider‑buying activity since 2021.</p><h4>Why insider buying matters</h4><p>When a company’s insiders—like CEOs or board members—buy shares, they are signaling confidence that the business will perform well. This is often called a \"buy‑the‑dip\" strategy, meaning they think the current price is temporarily low.</p><div class='highlight'>Executives bought stocks at the highest rate in three years.</div><h4>What This Means For You</h4><p>Watch insider activity as one data point when you research a stock for a future investment, but always do your own homework.</p>",
+      "title": "Analyst Says SanDisk Stock Still Underestimated After This Year’s Rally",
+      "summary": "Rosenblatt analyst Michael Rosenblatt believes the market does not fully value SanDisk’s steady demand for memory chips and its earnings strength, even after a big price jump this year. For teen investors, spotting such overlooked stocks can help start a long‑term portfolio.",
+      "fullContent": "<p>SanDisk’s shares have risen sharply this year. Rosenblatt analyst Michael Rosenblatt says the rally may not show the company’s true earnings power.</p><h4>Why the Analyst Is Cautious</h4><p>He points to strong demand for solid‑state drives and growing storage needs in smartphones and data centers. <strong>Underestimated</strong> means the market’s price is lower than the company’s real value.</p><div class='highlight'>Rosenblatt says SanDisk’s earnings durability is often missed by investors.</div><h4>What This Means for You</h4><p>If you begin investing now, looking for stocks that the market may have missed can give you a head start on compounding returns.</p>",
       "mins": "3 min read",
       "cat": "Markets",
       "catClass": "tag-market",
       "featured": true,
       "source": {
         "source": "MarketWatch",
-        "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
-        "url": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
-        "published": "2026-12-02T01:00:00+00:00"
+        "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
+        "url": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+        "published": "2026-12-02T18:44:00+00:00"
       },
-      "permalink": "story/2026-12-01/insiders-buying-the-dip-signals-confidence-in-stocks.html"
+      "permalink": "story/2026-12-02/analyst-says-sandisk-stock-still-underestimated-after-this-y.html"
     },
     {
-      "title": "Rising Treasury yields and oil prices could be good news for the economy",
-      "summary": "Treasury yields and oil prices are climbing together, a pattern that sometimes signals a healthier economy. Higher yields can mean investors expect stronger growth, while rising oil often reflects higher demand. The combination suggests businesses may be expanding and consumers are spending. For students, it hints that future job markets could stay robust, supporting wages and internships.",
-      "fullContent": "<p>Both U.S. Treasury yields and global oil prices have surged in recent weeks, drawing attention from economists.</p><h4>What the numbers indicate</h4><p>A \"yield\" is the return investors earn on a bond. When yields rise, it often reflects expectations of higher inflation or stronger growth. Oil prices rise when demand for transportation and industry increases.</p><div class='highlight'>Oil and Treasury yields are rising together again.</div><h4>What This Means For You</h4><p>Stronger economic activity can lead to more part‑time jobs and internships for high‑school students, giving you early work experience.</p>",
+      "title": "Transportation Stocks Earn Top Analyst Ratings in a Banner Year",
+      "summary": "Analysts are giving high marks to 11 transportation companies as the economy shows signs of strength. These firms—such as trucking and rail—often have steady cash flow and are expected to improve profit margins over the next two years. Teens can learn that stable, slower‑growing businesses can be solid long‑term investments.",
+      "fullContent": "<p>Transportation stocks are enjoying a banner year, and analysts have highlighted 11 companies that could beat the broader market.</p><h4>What Drives Their Success</h4><p>Higher freight volumes and better fuel efficiency are boosting earnings. A <em>profit margin</em> is the percentage of revenue left after costs; a higher margin means more profit per dollar earned.</p><div class='highlight'>Analysts expect profit margins to improve over the next two years.</div><h4>What This Means for You</h4><p>When you pick stocks, consider businesses that generate steady cash and can grow profits even if the economy is only modestly strong.</p>",
       "mins": "3 min read",
       "cat": "Markets",
       "catClass": "tag-market",
       "featured": false,
       "source": {
         "source": "MarketWatch",
-        "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-        "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-        "published": "2026-12-02T00:30:00+00:00"
+        "title": "Transportation stocks are having a banner year. These 11 stocks get high marks from analysts.",
+        "url": "https://www.marketwatch.com/story/11-highly-rated-stocks-in-a-red-hot-sector-that-often-gets-overlooked-2a2a4290?mod=mw_rss_topstories",
+        "published": "2026-12-02T18:24:00+00:00"
       },
-      "permalink": "story/2026-12-01/rising-treasury-yields-and-oil-prices-could-be-good-news-for.html"
+      "permalink": "story/2026-12-02/transportation-stocks-earn-top-analyst-ratings-in-a-banner-y.html"
     },
     {
-      "title": "Bill Ackman predicts a strong bull run to end 2026",
-      "summary": "Pershing Square founder Bill Ackman says he expects the stock market to finish 2026 on a high note, calling it a \"bull run.\" He points to lower inflation, corporate earnings growth, and steady consumer spending as reasons. If the market stays upward, it could boost college savings and part‑time investment accounts. Knowing this outlook helps you plan when to start a small, long‑term investment portfolio.",
-      "fullContent": "<p>Investor Bill Ackman told Pershing Square’s team that he sees a powerful upward trend in equities through the end of 2026.</p><h4>Key drivers of the bullish outlook</h4><p>Ackman cites three main factors: (1) inflation easing, which keeps purchasing power steady, (2) corporate earnings beating expectations, and (3) consumers continuing to spend on goods and services.</p><div class='highlight'>Bill Ackman sees a ‘bull run’ to end 2026.</div><h4>What This Means For You</h4><p>If the market stays strong, even modest contributions to a Roth IRA or a custodial brokerage account can grow significantly over time.</p>",
+      "title": "VIX Falls to Its Lowest Level in Four Decades",
+      "summary": "The CBOE Volatility Index (VIX) dropped to its lowest point in 40 years, showing a very calm market. Low volatility often signals confidence, but it can also hide hidden risk. Understanding the VIX helps teens see when markets might be too complacent.",
+      "fullContent": "<p>The CBOE Volatility Index (VIX) recorded a historic decline, the deepest in four decades.</p><h4>Understanding the VIX</h4><p>The VIX measures how much the S&P 500 is expected to swing over the next 30 days. A low number means traders expect only small price moves. This can feel safe, but it may also mean fewer buying chances.</p><div class='highlight'>The VIX hit its lowest point since the early 1980s.</div><h4>What This Means for You</h4><p>When volatility is low, think about diversifying your small portfolio to protect against a sudden market shake‑up.</p>",
       "mins": "3 min read",
       "cat": "Markets",
       "catClass": "tag-market",
       "featured": false,
       "source": {
-        "source": "CNBC Finance",
-        "title": "Bill Ackman sees a ‘bull run’ to end 2026",
-        "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-        "published": "2026-11-30T13:39:19+00:00"
+        "source": "CNBC",
+        "title": "The 'VIX' just did something it hasn't done in 40 years",
+        "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+        "published": "2026-12-02T19:11:13+00:00"
       },
-      "permalink": "story/2026-12-01/bill-ackman-predicts-a-strong-bull-run-to-end-2026.html"
+      "permalink": "story/2026-12-02/vix-falls-to-its-lowest-level-in-four-decades.html"
     }
   ],
   "world_stories": [
     {
-      "title": "Senate Democrats propose limits on Iran war funding",
-      "summary": "U.S. Senate Democrats introduced legislation to restrict money used for military actions against Iran, even as oil shipments slip past the naval blockade. The move reflects growing concerns about war costs and the impact on the federal budget. For students, it highlights how government spending decisions can affect future taxes and national debt.",
-      "fullContent": "<p>Senate Democrats introduced a bill aimed at curbing funding for U.S. operations against Iran.</p><h4>Why the bill matters</h4><p>Limiting war‑related spending can reduce the federal deficit, which in turn influences future tax rates and the overall health of the economy.</p><div class='highlight'>Senate Democrats moved to restrict funding for U.S. military operations against Iran.</div><h4>What This Means For You</h4><p>Understanding how government spending works helps you anticipate how future tax policies might affect your part‑time earnings.</p>",
+      "title": "Tesla, Waymo, and Zoox Test Robotaxis in Miami",
+      "summary": "Tesla, Google’s Waymo, and Amazon’s Zoox are running driverless taxis on Miami streets. The competition could speed up the use of autonomous rides across the U.S. Students may see new jobs and investment ideas in mobility.",
+      "fullContent": "<p>Miami is a testing ground for robotaxis from Tesla, Waymo, and Zoox.</p><h4>Why Miami?</h4><p>The city’s sunny weather and supportive local government make it ideal for early trials. <strong>Robotaxi</strong> means a self‑driving car that works like a ride‑hailing service.</p><div class='highlight'>Major tech firms are actively running robotaxi pilots in Miami.</div><h4>What This Means for You</h4><p>As autonomous vehicles grow, jobs in software, data analysis, and vehicle safety will expand. Investors may watch related stocks.</p>",
+      "mins": "3 min read",
+      "cat": "Economy",
+      "catClass": "tag-world",
+      "featured": false,
+      "source": {
+        "source": "MarketWatch",
+        "title": "Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami",
+        "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_rss_topstories",
+        "published": "2026-12-02T19:19:00+00:00"
+      },
+      "permalink": "story/2026-12-02/tesla-waymo-and-zoox-test-robotaxis-in-miami.html"
+    },
+    {
+      "title": "Trump Administration Says It Will Ease Block on Renewable Energy",
+      "summary": "After Congress passed permitting reform, the Trump administration signaled it will stop blocking new wind and solar projects. The change could create clean‑energy jobs and lower electricity costs over time.",
+      "fullContent": "<p>Congress’s permitting reform has prompted the Trump administration to reconsider its stance on renewable energy projects.</p><h4>Policy Shift Explained</h4><p>Previously, the administration delayed wind and solar permits, slowing development. Removing those barriers can speed construction and lower the cost of clean power.</p><div class='highlight'>The administration may stop blocking new renewable projects.</div><h4>What This Means for You</h4><p>More renewable projects could bring internships, scholarships, and stock‑market exposure to clean‑energy companies.</p>",
       "mins": "3 min read",
       "cat": "Economy",
       "catClass": "tag-world",
       "featured": false,
       "source": {
         "source": "CNBC",
-        "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-        "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
-        "published": "2026-12-02T06:43:32+00:00"
+        "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+        "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+        "published": "2026-12-02T19:20:34+00:00"
       },
-      "permalink": "story/2026-12-01/senate-democrats-propose-limits-on-iran-war-funding.html"
+      "permalink": "story/2026-12-02/trump-administration-says-it-will-ease-block-on-renewable-en.html"
     },
     {
-      "title": "China clamps down on exports of advanced humanoid robots",
-      "summary": "Beijing announced new export controls on high‑performance humanoid robots and related technology, aiming to keep cutting‑edge AI hardware at home. The policy could slow the spread of advanced robotics abroad but may boost domestic innovation. For teens, it shows how geopolitics can shape the tech you might use in school or future jobs.",
-      "fullContent": "<p>China has imposed new rules restricting the export of its most advanced humanoid robots.</p><h4>What the restrictions cover</h4><p>The controls target robots that use powerful artificial‑intelligence chips, limiting their sale to foreign buyers.</p><div class='highlight'>China restricts exports of humanoid robots — and underlying tech.</div><h4>What This Means For You</h4><p>Geopolitical decisions can affect the availability of cutting‑edge tools you might study in robotics clubs or future careers.</p>",
+      "title": "China Limits Export of Advanced Humanoid Robots",
+      "summary": "Beijing announced new export restrictions on the most advanced humanoid robots and the AI chips that power them. The move aims to keep cutting‑edge technology at home and could reshape global robotics supply chains.",
+      "fullContent": "<p>China has introduced export controls targeting high‑performance humanoid robots and the underlying AI chips.</p><h4>Why the Restriction?</h4><p>The government wants to protect strategic technology from being used abroad. <strong>Export controls</strong> are rules that limit what a country can sell to others.</p><div class='highlight'>The latest measures focus on the most powerful robots.</div><h4>What This Means for You</h4><p>Geopolitical decisions can shift where tech jobs are created and which companies thrive, influencing future career and investment choices.</p>",
       "mins": "3 min read",
       "cat": "Economy",
       "catClass": "tag-world",
@@ -87,162 +103,146 @@
         "source": "CNBC Finance",
         "title": "China restricts exports of humanoid robots — and underlying tech",
         "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-        "published": "2026-12-02T06:18:01+00:00"
+        "published": "2026-12-02T13:11:42+00:00"
       },
-      "permalink": "story/2026-12-01/china-clamps-down-on-exports-of-advanced-humanoid-robots.html"
-    },
-    {
-      "title": "Ukrainian‑American groups push back against SpaceX’s Starlink spectrum request",
-      "summary": "Advocacy groups representing Ukrainian‑American communities have asked the FCC to deny SpaceX’s plan to acquire valuable mobile‑spectrum licenses for Starlink. They argue the spectrum should stay available for emergency communications. The outcome could influence how quickly high‑speed internet reaches rural schools, affecting your online learning options.",
-      "fullContent": "<p>Ukrainian‑American organizations are urging the Federal Communications Commission to reject SpaceX’s request for Starlink Mobile spectrum.</p><h4>Why the opposition matters</h4><p>Spectrum licenses are limited air‑wave frequencies that companies need to deliver wireless services. Critics say the licenses should prioritize public safety and emergency use.</p><div class='highlight'>Ukrainian‑American groups are urging the FCC to deny SpaceX’s spectrum request.</div><h4>What This Means For You</h4><p>Access to reliable high‑speed internet can improve remote learning and digital homework, so policy battles over spectrum can impact your daily life.</p>",
-      "mins": "3 min read",
-      "cat": "Economy",
-      "catClass": "tag-world",
-      "featured": false,
-      "source": {
-        "source": "CNBC Tech",
-        "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
-        "url": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
-        "published": "2026-12-01T23:14:34+00:00"
-      },
-      "permalink": "story/2026-12-01/ukrainian-american-groups-push-back-against-spacex-s-starlin.html"
+      "permalink": "story/2026-12-02/china-limits-export-of-advanced-humanoid-robots.html"
     }
   ],
   "personal_stories": [
     {
-      "title": "How to start building credit early",
-      "summary": "Credit scores affect loan rates, renting apartments, and even some jobs. Teens can begin building credit by becoming an authorized user on a parent’s card or opening a secured credit card with a small deposit. Follow a few simple steps to keep the score healthy and set yourself up for future financial freedom.",
-      "fullContent": "<p>Even if you’re not old enough to open a credit card on your own, you can still lay the groundwork for a strong credit history.</p><h4>Step‑by‑step guide</h4><p>1. Ask a parent or guardian to add you as an authorized user on their credit‑card account. 2. If you have a steady part‑time job, consider a secured credit card where you deposit cash as collateral. 3. Use the card for small, regular purchases and always pay the balance in full each month.</p><div class='highlight'>Being an authorized user can start your credit history at any age.</div><h4>Action Step</h4><p>Talk to a parent this week about becoming an authorized user on one of their cards.</p>",
+      "title": "Start a Side Hustle and Learn to Budget",
+      "summary": "A side hustle is a small job you do for extra cash. It helps you practice budgeting, saving, and the value of work. Choose a gig you enjoy, track every dollar, and set aside part of the earnings for savings. These habits will help when you earn a full salary.",
+      "fullContent": "<p>Many teens earn extra cash by tutoring, pet‑sitting, or selling handmade crafts.</p><h4>Step‑by‑Step Guide</h4><ul><li>Identify a skill or service you can offer.</li><li>Set a realistic price based on what friends or neighbors would pay.</li><li>Use a simple spreadsheet or app to record income and expenses.</li><li>Save a portion of each paycheck in a separate account.</li></ul><div class='highlight'>Saving part of your side‑hustle earnings builds an emergency fund faster.</div><h4>Action Step</h4><p>This week, list three possible side‑hustle ideas and choose one to start.</p>",
       "mins": "4 min read",
       "cat": "Personal Finance",
       "catClass": "tag-personal",
       "featured": false,
       "source": null,
-      "permalink": "story/2026-12-01/how-to-start-building-credit-early.html"
+      "permalink": "story/2026-12-02/start-a-side-hustle-and-learn-to-budget.html"
     },
     {
-      "title": "Earn cash‑back on everyday purchases with apps",
-      "summary": "Many apps give you a percentage of money back when you shop at popular stores. By linking a debit or credit card, you can earn small rewards on groceries, clothes, and online orders. The trick is to pick apps with no annual fees and to pay off any balances each month to avoid interest. This habit can add up to extra cash for college savings or a fun weekend activity.",
-      "fullContent": "<p>Cash‑back apps turn routine spending into a tiny source of extra money.</p><h4>How cash‑back works</h4><p>When you shop through a participating retailer using a linked card, the app records the purchase and credits you a percentage—often 1%‑5%—back to your account.</p><div class='highlight'>Cash‑back percentages can turn $100 of spending into $1‑$5 extra.</div><h4>Action Step</h4><p>Download one reputable cash‑back app (such as Rakuten or Swagbucks) and make your next online purchase through it.</p>",
+      "title": "Kick‑Start College Savings with a 529 Plan",
+      "summary": "A 529 plan is a state‑run savings account for education costs. Money in the account grows tax‑free, meaning you don’t pay taxes on the earnings if you use them for qualified school expenses. Starting early lets compounding increase the balance over time.",
+      "fullContent": "<p>529 plans are designed specifically for education expenses.</p><h4>How It Works</h4><ul><li><strong>Tax‑free growth</strong>: Investment gains aren’t taxed as long as the money is used for qualified education costs.</li><li><strong>Contribution limits</strong>: Most states allow large contributions per beneficiary.</li></ul><div class='highlight'>Even a modest monthly contribution can grow substantially over many years.</div><h4>Action Step</h4><p>Talk to a parent or guardian about opening a 529 account and set up an automatic monthly deposit.</p>",
       "mins": "4 min read",
       "cat": "Personal Finance",
       "catClass": "tag-personal",
       "featured": false,
       "source": null,
-      "permalink": "story/2026-12-01/earn-cash-back-on-everyday-purchases-with-apps.html"
+      "permalink": "story/2026-12-02/kick-start-college-savings-with-a-529-plan.html"
     }
   ],
   "tech_stories": [
     {
-      "title": "Nvidia under scrutiny for export‑control compliance",
-      "summary": "U.S. lawmakers are asking whether Nvidia broke export‑control laws on advanced chips, and if the administration looked the other way. The issue centers on national‑security concerns about high‑performance technology reaching foreign actors. For students, it highlights the importance of regulation in the fast‑moving AI field you might study later.",
-      "fullContent": "<p>Representative Ro Khanna has called for an investigation into Nvidia’s handling of export‑control rules.</p><h4>What export controls are</h4><p>Export controls are government rules that restrict the sale of certain technologies to foreign countries for security reasons.</p><div class='highlight'>Congress wants to know if Nvidia broke export control laws.</div><h4>What This Means For You</h4><p>Understanding how tech companies are regulated can help you navigate future careers in AI, cybersecurity, or policy.</p>",
+      "title": "Nvidia CEO Jensen Huang Returns to Panel, Shows Confidence",
+      "summary": "After a brief disappearance, Jensen Huang appeared at an Nvidia panel, apologized for his absence, and expressed confidence in the company’s direction. His return helps calm investors after a recent scandal.",
+      "fullContent": "<p>Jensen Huang surprised attendees by appearing on an Nvidia panel. He said he had been away for a few weeks and apologized for the gap.</p><h4>Why It Matters</h4><p>When a CEO speaks publicly, investors feel more sure about the company’s plan. Huang’s confidence can calm worries after the recent scandal.</p><div class='highlight'>This was Huang’s first public appearance since the controversy.</div><h4>What This Means For You</h4><p>Seeing a leader address the market can move a stock’s price. It shows why staying informed about company news matters for young investors.</p>",
       "mins": "3 min read",
       "cat": "Tech",
       "catClass": "tag-tech",
       "featured": false,
       "source": {
-        "source": "CNBC",
-        "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-        "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-        "published": "2026-12-02T03:32:08+00:00"
+        "source": "MarketWatch",
+        "title": "Jensen Huang makes a surprise appearance on an Nvidia panel in a display of confidence",
+        "url": "https://www.marketwatch.com/story/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence-3d8b10e9?mod=mw_rss_topstories",
+        "published": "2026-12-02T19:02:00+00:00"
       },
-      "permalink": "story/2026-12-01/nvidia-under-scrutiny-for-export-control-compliance.html"
+      "permalink": "story/2026-12-02/nvidia-ceo-jensen-huang-returns-to-panel-shows-confidence.html"
     },
     {
-      "title": "Allegiant Air adds Amazon Leo Wi‑Fi, finally getting onboard",
-      "summary": "Allegiant Air announced it will install Amazon’s Leo Wi‑Fi system, becoming the last major U.S. carrier to offer in‑flight internet. Passengers will soon be able to stream videos, study, or work while flying. This upgrade shows how competition pushes airlines to improve the travel experience, which can affect student trips and summer jobs.",
-      "fullContent": "<p>Allegiant Air will be the final major U.S. airline to equip its fleet with Amazon Leo in‑flight Wi‑Fi.</p><h4>Why in‑flight Wi‑Fi matters</h4><p>Having reliable internet at 30,000 feet lets travelers stay connected, finish homework, or interview for a job during a flight.</p><div class='highlight'>Allegiant Air is the last major carrier to add Amazon Leo Wi‑Fi.</div><h4>What This Means For You</h4><p>Better connectivity on flights can make school trips and family vacations more productive and enjoyable.</p>",
+      "title": "Xpeng Predicts Home Robots Could Arrive Within a Few Years",
+      "summary": "Xpeng’s co‑president says humanoid robots may start handling chores like cleaning and cooking in the next one to two years. Advances in AI and batteries make this timeline possible.",
+      "fullContent": "<p>Xpeng Co‑President Brian Gu told CNBC that the company expects humanoid robots to help with chores within the next one to two years.</p><h4>Technology Behind It</h4><p>Advances in artificial intelligence and longer‑lasting batteries let robots move around homes safely.</p><div class='highlight'>Xpeng says the robots could be ready in a few years.</div><h4>What This Means For You</h4><p>Home robots could give you more free time, but they also create new jobs in robot upkeep and programming.</p>",
       "mins": "3 min read",
       "cat": "Tech",
       "catClass": "tag-tech",
       "featured": false,
       "source": {
-        "source": "CNBC",
-        "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-        "url": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
-        "published": "2026-12-02T06:00:01+00:00"
+        "source": "CNBC Finance",
+        "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
+        "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
+        "published": "2026-12-02T13:22:27+00:00"
       },
-      "permalink": "story/2026-12-01/allegiant-air-adds-amazon-leo-wi-fi-finally-getting-onboard.html"
+      "permalink": "story/2026-12-02/xpeng-predicts-home-robots-could-arrive-within-a-few-years.html"
     },
     {
-      "title": "Cerebras partners with Nvidia to boost AI inference performance",
-      "summary": "Cerebras and Nvidia announced a collaboration that merges Cerebras’ massive AI chips with Nvidia’s Dynamo software, aiming to speed up AI inference tasks. The partnership could make AI tools run faster and cheaper, impacting everything from video games to scientific research. For students, faster AI could mean more powerful learning tools and new career opportunities.",
-      "fullContent": "<p>Cerebras and Nvidia revealed a partnership to combine hardware and software for AI inference.</p><h4>What AI inference means</h4><p>Inference is when a trained AI model makes predictions or decisions in real time, such as recognizing images or translating speech.</p><div class='highlight'>Cerebras and Nvidia are teaming up to improve AI inference speed.</div><h4>What This Means For You</h4><p>Improved AI performance can lead to better educational apps, smarter tutoring bots, and new tech‑focused jobs you might pursue.</p>",
+      "title": "Nvidia CEO’s Return Highlights U.S.–China AI Competition Beyond Chips",
+      "summary": "Jensen Huang’s comeback underscores that the AI race between the United States and China involves talent, data, and software, not just semiconductor hardware. Understanding this broader fight can guide students toward future tech jobs.",
+      "fullContent": "<p>Jensen Huang’s return as Nvidia CEO shows that the U.S.–China AI competition is about more than just chips.</p><h4>Beyond the Chip</h4><p>The race now includes software, data, and skilled engineers. <strong>Talent war</strong> means both countries are trying to attract the best AI researchers.</p><div class='highlight'>Huang describes the AI battle as a whole‑ecosystem competition.</div><h4>What This Means For You</h4><p>Learning to code, work with data, or understand AI basics can open future career paths, no matter which nation leads.</p>",
       "mins": "3 min read",
       "cat": "Tech",
       "catClass": "tag-tech",
       "featured": false,
       "source": {
-        "source": "CNBC Tech",
-        "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
-        "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
-        "published": "2026-12-01T23:53:46+00:00"
+        "source": "CNBC Finance",
+        "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+        "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+        "published": "2026-12-02T13:21:54+00:00"
       },
-      "permalink": "story/2026-12-01/cerebras-partners-with-nvidia-to-boost-ai-inference-performa.html"
+      "permalink": "story/2026-12-02/nvidia-ceo-s-return-highlights-u-s-china-ai-competition-beyo.html"
     }
   ],
   "word_of_day": {
-    "word": "yield curve",
-    "type": "noun",
-    "definition": "A graph that shows the relationship between interest rates (yields) and the time to maturity of government bonds. It helps investors gauge expectations for future economic growth and inflation.",
-    "example": "The flattening of the yield curve this month hinted that investors expect slower growth ahead.",
+    "word": "Margin",
+    "type": "noun / finance",
+    "definition": "The difference between a company's revenue and its costs, expressed as a percentage of revenue. A higher margin means the business keeps more profit from each dollar it earns.",
+    "example": "Nvidia reported a higher profit margin this quarter, showing it earns more per chip sold.",
     "tags": [
-      "interest rates",
-      "bonds",
-      "economics"
+      "profitability",
+      "financial-metrics",
+      "business"
     ]
   },
   "quiz": {
-    "question": "What does it usually indicate when corporate insiders buy large amounts of their own company’s stock?",
+    "question": "According to the estate‑planning advice linked to Warren Buffett, which of the following is a key step families should take?",
     "options": [
       {
-        "text": "A. The company is about to be sold",
+        "text": "A. Open a high‑risk brokerage account for all members",
         "correct": false
       },
       {
-        "text": "B. Insiders expect the stock price to fall",
-        "correct": false
-      },
-      {
-        "text": "C. Insiders are confident the stock is undervalued",
+        "text": "B. Create a living trust to avoid probate",
         "correct": true
       },
       {
-        "text": "D. The market is about to crash",
+        "text": "C. Invest only in cryptocurrency for tax benefits",
+        "correct": false
+      },
+      {
+        "text": "D. Skip writing a will because assets are small",
         "correct": false
       }
     ],
-    "explanation": "Insider buying often signals that executives believe the current price is low and the stock will rise, showing confidence in the company’s prospects."
+    "explanation": "Buffett’s wisdom emphasizes using a living trust to bypass the costly probate process. This helps families transfer wealth efficiently."
   },
   "explainer_strip": [
     {
       "term": "Today's Context",
-      "def": "Executives are buying shares of their own firms at the highest rate in three years, a sign of confidence."
+      "def": "Warren Buffett's death sparked a focus on his estate‑planning advice for families."
     },
     {
       "term": "Why It Matters",
-      "def": "Understanding insider activity helps you assess whether a stock’s price dip might be temporary."
+      "def": "Good estate planning can protect family wealth and avoid legal headaches, even for modest inheritances."
     },
     {
       "term": "Key Number",
-      "def": "Insider purchases reached the strongest level since 2021."
+      "def": "Buffett left an estate worth over $100 billion, illustrating the scale of wealth that can be transferred."
     },
     {
       "term": "Quick Tip",
-      "def": "When you hear about insider buying, research the company’s fundamentals before deciding to invest."
+      "def": "Start a simple living trust or will now; many online services let you do it for under $100."
     }
   ],
-  "date": "December 01, 2026",
-  "date_iso": "2026-12-01",
-  "generated_at": "2026-12-02T07:53:19+00:00",
+  "date": "December 02, 2026",
+  "date_iso": "2026-12-02",
+  "generated_at": "2026-12-02T19:47:40+00:00",
   "model": "openai/gpt-oss-120b",
   "headline_count": 24,
   "markets": {
-    "as_of": "2026-12-02T07:53:29+00:00",
+    "as_of": "2026-12-02T19:47:52+00:00",
     "market_status_at_snapshot": {
-      "open": false,
-      "label": "Pre-market"
+      "open": true,
+      "label": "Market open"
     },
     "instruments": [
       {
@@ -250,69 +250,69 @@
         "label": "S&P 500 ETF",
         "group": "etf",
         "note": "SPY, an ETF that tracks the S&P 500 (not the index level)",
-        "price": 739.05,
-        "change": 6.13,
-        "change_pct": 0.84,
-        "prev_close": 732.92,
-        "quote_time": "2026-12-01T21:00:00+00:00",
-        "source": "Yahoo Finance"
+        "price": 740.11,
+        "change": 1.06,
+        "change_pct": 0.14,
+        "prev_close": 739.05,
+        "quote_time": "2026-12-02T19:47:27+00:00",
+        "source": "Finnhub"
       },
       {
         "symbol": "QQQ",
         "label": "Nasdaq-100 ETF",
         "group": "etf",
         "note": "QQQ, an ETF that tracks the Nasdaq-100",
-        "price": 670.01,
-        "change": 11.86,
-        "change_pct": 1.8,
-        "prev_close": 658.15,
-        "quote_time": "2026-12-01T21:00:01+00:00",
-        "source": "Yahoo Finance"
+        "price": 668.06,
+        "change": -1.95,
+        "change_pct": -0.29,
+        "prev_close": 670.01,
+        "quote_time": "2026-12-02T19:47:25+00:00",
+        "source": "Finnhub"
       },
       {
         "symbol": "DIA",
         "label": "Dow ETF",
         "group": "etf",
         "note": "DIA, an ETF that tracks the Dow Jones Industrial Average",
-        "price": 509.16,
-        "change": 1.73,
-        "change_pct": 0.34,
-        "prev_close": 507.43,
-        "quote_time": "2026-12-01T21:00:00+00:00",
-        "source": "Yahoo Finance"
+        "price": 513.37,
+        "change": 4.21,
+        "change_pct": 0.83,
+        "prev_close": 509.16,
+        "quote_time": "2026-12-02T19:47:24+00:00",
+        "source": "Finnhub"
       },
       {
         "symbol": "GLD",
         "label": "Gold ETF",
         "group": "etf",
         "note": "GLD, an ETF that holds gold",
-        "price": 330.62,
-        "change": -1.53,
-        "change_pct": -0.46,
-        "prev_close": 332.15,
-        "quote_time": "2026-12-01T21:00:00+00:00",
-        "source": "Yahoo Finance"
+        "price": 335.39,
+        "change": 4.77,
+        "change_pct": 1.44,
+        "prev_close": 330.62,
+        "quote_time": "2026-12-02T19:47:18+00:00",
+        "source": "Finnhub"
       },
       {
         "symbol": "USO",
         "label": "Oil ETF",
         "group": "etf",
         "note": "USO, an oil-futures ETF; tracks crude prices imperfectly",
-        "price": 143.55,
-        "change": 6.08,
-        "change_pct": 4.42,
-        "prev_close": 137.47,
-        "quote_time": "2026-12-01T21:00:00+00:00",
-        "source": "Yahoo Finance"
+        "price": 144.81,
+        "change": 1.26,
+        "change_pct": 0.88,
+        "prev_close": 143.55,
+        "quote_time": "2026-12-02T19:47:10+00:00",
+        "source": "Finnhub"
       },
       {
         "symbol": "BTC",
         "label": "Bitcoin",
         "group": "crypto",
-        "price": 60013.0,
-        "change_pct": -0.9,
-        "change": -546.11,
-        "quote_time": "2026-12-02T07:53:00+00:00",
+        "price": 59710.0,
+        "change_pct": -1.56,
+        "change": -945.04,
+        "quote_time": "2026-12-02T19:46:57+00:00",
         "source": "CoinGecko",
         "note": "Bitcoin price in USD; change is over the last 24 hours (crypto trades 24/7)"
       },
@@ -320,10 +320,10 @@
         "symbol": "ETH",
         "label": "Ethereum",
         "group": "crypto",
-        "price": 1673.1,
-        "change_pct": -1.5,
-        "change": -25.5,
-        "quote_time": "2026-12-02T07:53:16+00:00",
+        "price": 1675.59,
+        "change_pct": -0.8,
+        "change": -13.52,
+        "quote_time": "2026-12-02T19:47:06+00:00",
         "source": "CoinGecko",
         "note": "Ethereum price in USD; change is over the last 24 hours (crypto trades 24/7)"
       },
@@ -331,10 +331,10 @@
         "symbol": "EUR/USD",
         "label": "Euro in USD",
         "group": "fx",
-        "price": 1.0907,
-        "change": 0.0013,
-        "change_pct": 0.12,
-        "quote_time": "2026-12-01T16:00:00+01:00",
+        "price": 1.0856,
+        "change": -0.0051,
+        "change_pct": -0.47,
+        "quote_time": "2026-12-02T16:00:00+01:00",
         "source": "European Central Bank (via Frankfurter)",
         "note": "Official ECB reference rate, published once per business day"
       }
@@ -344,12 +344,12 @@
         "symbol": "NVDA",
         "label": "Nvidia",
         "group": "stock",
-        "price": 156.67,
-        "change": 4.12,
-        "change_pct": 2.7,
-        "prev_close": 152.55,
-        "quote_time": "2026-12-01T21:00:00+00:00",
-        "source": "Yahoo Finance",
+        "price": 152.61,
+        "change": -4.06,
+        "change_pct": -2.59,
+        "prev_close": 156.67,
+        "quote_time": "2026-12-02T19:47:28+00:00",
+        "source": "Finnhub",
         "spark": [
           202.06,
           206.69,
@@ -371,19 +371,20 @@
           149.3,
           150.49,
           152.55,
-          156.67
+          156.67,
+          152.53
         ]
       },
       {
         "symbol": "AAPL",
         "label": "Apple",
         "group": "stock",
-        "price": 351.19,
-        "change": -2.81,
-        "change_pct": -0.79,
-        "prev_close": 354.0,
-        "quote_time": "2026-12-01T21:00:01+00:00",
-        "source": "Yahoo Finance",
+        "price": 351.96,
+        "change": 0.77,
+        "change_pct": 0.22,
+        "prev_close": 351.19,
+        "quote_time": "2026-12-02T19:47:28+00:00",
+        "source": "Finnhub",
         "spark": [
           338.32,
           331.9,
@@ -405,19 +406,20 @@
           355.58,
           358.54,
           354.0,
-          351.19
+          351.19,
+          351.91
         ]
       },
       {
         "symbol": "MSFT",
         "label": "Microsoft",
         "group": "stock",
-        "price": 475.46,
-        "change": -11.74,
-        "change_pct": -2.41,
-        "prev_close": 487.2,
-        "quote_time": "2026-12-01T21:00:00+00:00",
-        "source": "Yahoo Finance",
+        "price": 476.34,
+        "change": 0.88,
+        "change_pct": 0.19,
+        "prev_close": 475.46,
+        "quote_time": "2026-12-02T19:47:28+00:00",
+        "source": "Finnhub",
         "spark": [
           507.12,
           520.99,
@@ -439,19 +441,20 @@
           489.93,
           492.85,
           487.2,
-          475.46
+          475.46,
+          476.0
         ]
       },
       {
         "symbol": "TSLA",
         "label": "Tesla",
         "group": "stock",
-        "price": 424.46,
-        "change": 10.73,
-        "change_pct": 2.59,
-        "prev_close": 413.73,
-        "quote_time": "2026-12-01T21:00:00+00:00",
-        "source": "Yahoo Finance",
+        "price": 426.37,
+        "change": 1.91,
+        "change_pct": 0.45,
+        "prev_close": 424.46,
+        "quote_time": "2026-12-02T19:47:27+00:00",
+        "source": "Finnhub",
         "spark": [
           403.82,
           398.5,
@@ -473,19 +476,20 @@
           380.14,
           400.0,
           413.73,
-          424.46
+          424.46,
+          426.76
         ]
       },
       {
         "symbol": "META",
         "label": "Meta",
         "group": "stock",
-        "price": 647.97,
-        "change": 14.5,
-        "change_pct": 2.29,
-        "prev_close": 633.47,
-        "quote_time": "2026-12-01T21:00:01+00:00",
-        "source": "Yahoo Finance",
+        "price": 642.19,
+        "change": -5.78,
+        "change_pct": -0.89,
+        "prev_close": 647.97,
+        "quote_time": "2026-12-02T19:47:27+00:00",
+        "source": "Finnhub",
         "spark": [
           606.73,
           621.03,
@@ -507,19 +511,20 @@
           609.89,
           628.96,
           633.47,
-          647.97
+          647.97,
+          641.91
         ]
       },
       {
         "symbol": "AMZN",
         "label": "Amazon",
         "group": "stock",
-        "price": 262.48,
-        "change": 3.74,
-        "change_pct": 1.45,
-        "prev_close": 258.74,
-        "quote_time": "2026-12-01T21:00:01+00:00",
-        "source": "Yahoo Finance",
+        "price": 262.0,
+        "change": -0.48,
+        "change_pct": -0.18,
+        "prev_close": 262.48,
+        "quote_time": "2026-12-02T19:47:50+00:00",
+        "source": "Finnhub",
         "spark": [
           245.63,
           250.69,
@@ -541,19 +546,20 @@
           244.43,
           254.12,
           258.74,
-          262.48
+          262.48,
+          261.93
         ]
       },
       {
         "symbol": "GOOGL",
         "label": "Alphabet",
         "group": "stock",
-        "price": 299.98,
-        "change": 4.81,
-        "change_pct": 1.63,
-        "prev_close": 295.16,
-        "quote_time": "2026-12-01T21:00:00+00:00",
-        "source": "Yahoo Finance",
+        "price": 292.85,
+        "change": -7.12,
+        "change_pct": -2.38,
+        "prev_close": 299.98,
+        "quote_time": "2026-12-02T19:47:50+00:00",
+        "source": "Finnhub",
         "spark": [
           278.99,
           280.03,
@@ -575,23 +581,28 @@
           273.1,
           274.96,
           295.16,
-          299.98
+          299.98,
+          292.78
         ]
       }
     ],
     "errors": 0,
-    "email_html": "<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-collapse:collapse;border-top:2px solid #00a375;margin:16px 0;\"><tr><td colspan=\"3\" style=\"padding:10px 0 4px;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;color:#111111;\">Market Snapshot</td></tr><tr><td colspan=\"3\" style=\"padding:0 0 8px;font-family:Arial,sans-serif;font-size:12px;color:#777777;\">As of 11:53 PM PT, December 1. Stocks and ETFs show their latest regular-session price (before 9:30am ET that is the previous close); crypto is live at that moment. Index rows are ETFs that track the index, not the index itself.</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>S&P 500 ETF</strong> <span style=\"color:#777777;font-size:12px;\">SPY</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$739.05</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.84%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nasdaq-100 ETF</strong> <span style=\"color:#777777;font-size:12px;\">QQQ</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$670.01</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.80%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Dow ETF</strong> <span style=\"color:#777777;font-size:12px;\">DIA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$509.16</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.34%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Gold ETF</strong> <span style=\"color:#777777;font-size:12px;\">GLD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$330.62</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.46%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Oil ETF</strong> <span style=\"color:#777777;font-size:12px;\">USO</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$143.55</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+4.42%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Bitcoin</strong> <span style=\"color:#777777;font-size:12px;\">BTC</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$60,013</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.90%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Ethereum</strong> <span style=\"color:#777777;font-size:12px;\">ETH</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$1,673.10</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.50%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Euro in USD</strong> <span style=\"color:#777777;font-size:12px;\">EUR/USD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">1.0907</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.12%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nvidia</strong> <span style=\"color:#777777;font-size:12px;\">NVDA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$156.67</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+2.70%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Apple</strong> <span style=\"color:#777777;font-size:12px;\">AAPL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$351.19</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.79%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Microsoft</strong> <span style=\"color:#777777;font-size:12px;\">MSFT</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$475.46</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.41%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Tesla</strong> <span style=\"color:#777777;font-size:12px;\">TSLA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$424.46</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+2.59%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Meta</strong> <span style=\"color:#777777;font-size:12px;\">META</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$647.97</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+2.29%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Amazon</strong> <span style=\"color:#777777;font-size:12px;\">AMZN</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$262.48</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.45%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Alphabet</strong> <span style=\"color:#777777;font-size:12px;\">GOOGL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$299.98</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.63%</td></tr><tr><td colspan=\"3\" style=\"padding:10px 0 0;font-family:Arial,sans-serif;font-size:13px;\"><a href=\"https://dhamedian.github.io/The-Bull-Brief/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#markets\" style=\"color:#00a375;\">See the latest numbers on the site &rarr;</a></td></tr></table>"
+    "email_html": "<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-collapse:collapse;border-top:2px solid #00a375;margin:16px 0;\"><tr><td colspan=\"3\" style=\"padding:10px 0 4px;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;color:#111111;\">Market Snapshot</td></tr><tr><td colspan=\"3\" style=\"padding:0 0 8px;font-family:Arial,sans-serif;font-size:12px;color:#777777;\">As of 11:47 AM PT, December 2. Stocks and ETFs show their latest regular-session price (before 9:30am ET that is the previous close); crypto is live at that moment. Index rows are ETFs that track the index, not the index itself.</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>S&P 500 ETF</strong> <span style=\"color:#777777;font-size:12px;\">SPY</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$740.11</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.14%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nasdaq-100 ETF</strong> <span style=\"color:#777777;font-size:12px;\">QQQ</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$668.06</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.29%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Dow ETF</strong> <span style=\"color:#777777;font-size:12px;\">DIA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$513.37</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.83%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Gold ETF</strong> <span style=\"color:#777777;font-size:12px;\">GLD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$335.39</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.44%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Oil ETF</strong> <span style=\"color:#777777;font-size:12px;\">USO</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$144.81</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.88%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Bitcoin</strong> <span style=\"color:#777777;font-size:12px;\">BTC</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$59,710</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.56%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Ethereum</strong> <span style=\"color:#777777;font-size:12px;\">ETH</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$1,675.59</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.80%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Euro in USD</strong> <span style=\"color:#777777;font-size:12px;\">EUR/USD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">1.0856</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.47%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nvidia</strong> <span style=\"color:#777777;font-size:12px;\">NVDA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$152.61</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.59%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Apple</strong> <span style=\"color:#777777;font-size:12px;\">AAPL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$351.96</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.22%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Microsoft</strong> <span style=\"color:#777777;font-size:12px;\">MSFT</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$476.34</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.19%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Tesla</strong> <span style=\"color:#777777;font-size:12px;\">TSLA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$426.37</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.45%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Meta</strong> <span style=\"color:#777777;font-size:12px;\">META</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$642.19</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.89%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Amazon</strong> <span style=\"color:#777777;font-size:12px;\">AMZN</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$262.00</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.18%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Alphabet</strong> <span style=\"color:#777777;font-size:12px;\">GOOGL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$292.85</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.38%</td></tr><tr><td colspan=\"3\" style=\"padding:10px 0 0;font-family:Arial,sans-serif;font-size:13px;\"><a href=\"https://dhamedian.github.io/The-Bull-Brief/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#markets\" style=\"color:#00a375;\">See the latest numbers on the site &rarr;</a></td></tr></table>"
   },
   "grounding": {
-    "checked_at": "2026-12-02T07:53:19+00:00",
+    "checked_at": "2026-12-02T19:47:40+00:00",
     "unverified_count": 0,
     "unverified": []
   },
+  "critique": {
+    "revised": 11,
+    "of": 11
+  },
   "email": {
-    "subject": "Insiders buying the dip signals confidence in…",
-    "preheader": "Corporate executives bought shares of their own companies in November at the strongest rate in three years.…",
-    "market_html": "<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-collapse:collapse;border-top:2px solid #00a375;margin:16px 0;\"><tr><td colspan=\"3\" style=\"padding:10px 0 4px;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;color:#111111;\">Market Snapshot</td></tr><tr><td colspan=\"3\" style=\"padding:0 0 8px;font-family:Arial,sans-serif;font-size:12px;color:#777777;\">As of 11:53 PM PT, December 1. Stocks and ETFs show their latest regular-session price (before 9:30am ET that is the previous close); crypto is live at that moment. Index rows are ETFs that track the index, not the index itself.</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>S&P 500 ETF</strong> <span style=\"color:#777777;font-size:12px;\">SPY</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$739.05</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.84%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nasdaq-100 ETF</strong> <span style=\"color:#777777;font-size:12px;\">QQQ</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$670.01</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.80%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Dow ETF</strong> <span style=\"color:#777777;font-size:12px;\">DIA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$509.16</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.34%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Gold ETF</strong> <span style=\"color:#777777;font-size:12px;\">GLD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$330.62</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.46%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Oil ETF</strong> <span style=\"color:#777777;font-size:12px;\">USO</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$143.55</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+4.42%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Bitcoin</strong> <span style=\"color:#777777;font-size:12px;\">BTC</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$60,013</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.90%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Ethereum</strong> <span style=\"color:#777777;font-size:12px;\">ETH</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$1,673.10</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.50%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Euro in USD</strong> <span style=\"color:#777777;font-size:12px;\">EUR/USD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">1.0907</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.12%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nvidia</strong> <span style=\"color:#777777;font-size:12px;\">NVDA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$156.67</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+2.70%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Apple</strong> <span style=\"color:#777777;font-size:12px;\">AAPL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$351.19</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.79%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Microsoft</strong> <span style=\"color:#777777;font-size:12px;\">MSFT</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$475.46</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.41%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Tesla</strong> <span style=\"color:#777777;font-size:12px;\">TSLA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$424.46</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+2.59%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Meta</strong> <span style=\"color:#777777;font-size:12px;\">META</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$647.97</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+2.29%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Amazon</strong> <span style=\"color:#777777;font-size:12px;\">AMZN</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$262.48</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.45%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Alphabet</strong> <span style=\"color:#777777;font-size:12px;\">GOOGL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$299.98</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.63%</td></tr><tr><td colspan=\"3\" style=\"padding:10px 0 0;font-family:Arial,sans-serif;font-size:13px;\"><a href=\"https://dhamedian.github.io/The-Bull-Brief/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#markets\" style=\"color:#00a375;\">See the latest numbers on the site &rarr;</a></td></tr></table>",
-    "html": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>The Bull Brief</title></head>\n<body style=\"margin:0;padding:0;background:#f4f5f7;\">\n<div style=\"display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;\">Corporate executives bought shares of their own companies in November at the strongest rate in three years.…&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f4f5f7;\">\n<tr><td align=\"center\" style=\"padding:20px 10px;\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:600px;width:100%;background:#ffffff;\">\n<tr><td style=\"background:#060912;padding:22px 28px;\">\n  <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:24px;font-weight:bold;color:#ffffff;\">The <span style=\"color:#00e5a0;\">Bull</span> Brief</div>\n  <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#8c96af;padding-top:4px;\">December 01, 2026 &middot; Finance for the next generation</div>\n</td></tr>\n<tr><td style=\"padding:8px 28px 24px;\">\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n    <tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Markets</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Insiders buying the dip signals confidence in stocks</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Corporate executives bought shares of their own companies in November at the strongest rate in three years. This shows insiders believe their firms are undervalued and likely to rise. When leaders invest their own money, it can encourage other investors to follow. It matters to you because it’s a reminder to look beyond hype and consider the motives behind big‑ticket trades.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories\" style=\"color:#888888;\">MarketWatch</a></div></td></tr>\n    <tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Markets</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Rising Treasury yields and oil prices could be good news for the economy</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Treasury yields and oil prices are climbing together, a pattern that sometimes signals a healthier economy. Higher yields can mean investors expect stronger growth, while rising oil often reflects higher demand. The combination suggests businesses may be expanding and consumers are spending. For students, it hints that future job markets could stay robust, supporting wages and internships.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories\" style=\"color:#888888;\">MarketWatch</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Markets</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Bill Ackman predicts a strong bull run to end 2026</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Pershing Square founder Bill Ackman says he expects the stock market to finish 2026 on a high note, calling it a &quot;bull run.&quot; He points to lower inflation, corporate earnings growth, and steady consumer spending as reasons. If the market stays upward, it could boost college savings and part‑time investment accounts. Knowing this outlook helps you plan when to start a small, long‑term investment portfolio.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html\" style=\"color:#888888;\">CNBC Finance</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Economy</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Senate Democrats propose limits on Iran war funding</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">U.S. Senate Democrats introduced legislation to restrict money used for military actions against Iran, even as oil shipments slip past the naval blockade. The move reflects growing concerns about war costs and the impact on the federal budget. For students, it highlights how government spending decisions can affect future taxes and national debt.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html\" style=\"color:#888888;\">CNBC</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Economy</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">China clamps down on exports of advanced humanoid robots</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Beijing announced new export controls on high‑performance humanoid robots and related technology, aiming to keep cutting‑edge AI hardware at home. The policy could slow the spread of advanced robotics abroad but may boost domestic innovation. For teens, it shows how geopolitics can shape the tech you might use in school or future jobs.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html\" style=\"color:#888888;\">CNBC Finance</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Economy</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Ukrainian‑American groups push back against SpaceX’s Starlink spectrum request</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Advocacy groups representing Ukrainian‑American communities have asked the FCC to deny SpaceX’s plan to acquire valuable mobile‑spectrum licenses for Starlink. They argue the spectrum should stay available for emergency communications. The outcome could influence how quickly high‑speed internet reaches rural schools, affecting your online learning options.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html\" style=\"color:#888888;\">CNBC Tech</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Tech</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Nvidia under scrutiny for export‑control compliance</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">U.S. lawmakers are asking whether Nvidia broke export‑control laws on advanced chips, and if the administration looked the other way. The issue centers on national‑security concerns about high‑performance technology reaching foreign actors. For students, it highlights the importance of regulation in the fast‑moving AI field you might study later.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html\" style=\"color:#888888;\">CNBC</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Tech</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Allegiant Air adds Amazon Leo Wi‑Fi, finally getting onboard</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Allegiant Air announced it will install Amazon’s Leo Wi‑Fi system, becoming the last major U.S. carrier to offer in‑flight internet. Passengers will soon be able to stream videos, study, or work while flying. This upgrade shows how competition pushes airlines to improve the travel experience, which can affect student trips and summer jobs.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html\" style=\"color:#888888;\">CNBC</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Tech</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Cerebras partners with Nvidia to boost AI inference performance</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Cerebras and Nvidia announced a collaboration that merges Cerebras’ massive AI chips with Nvidia’s Dynamo software, aiming to speed up AI inference tasks. The partnership could make AI tools run faster and cheaper, impacting everything from video games to scientific research. For students, faster AI could mean more powerful learning tools and new career opportunities.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html\" style=\"color:#888888;\">CNBC Tech</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Personal Finance</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">How to start building credit early</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Credit scores affect loan rates, renting apartments, and even some jobs. Teens can begin building credit by becoming an authorized user on a parent’s card or opening a secured credit card with a small deposit. Follow a few simple steps to keep the score healthy and set yourself up for future financial freedom.</div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Personal Finance</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Earn cash‑back on everyday purchases with apps</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Many apps give you a percentage of money back when you shop at popular stores. By linking a debit or credit card, you can earn small rewards on groceries, clothes, and online orders. The trick is to pick apps with no annual fees and to pay off any balances each month to avoid interest. This habit can add up to extra cash for college savings or a fun weekend activity.</div></td></tr>\n  </table>\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-top:18px;\">\n    <tr><td style=\"padding:18px;background:#f3fbf8;border-left:3px solid #00a375;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Word of the Day</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:#111111;padding:4px 0;\">yield curve</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">A graph that shows the relationship between interest rates (yields) and the time to maturity of government bonds. It helps investors gauge expectations for future economic growth and inflation.</div></td></tr><tr><td style=\"padding:18px 0;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Daily Quiz</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#111111;padding:6px 0 10px;\">What does it usually indicate when corporate insiders buy large amounts of their own company’s stock?</div><a href=\"https://dhamedian.github.io/The-Bull-Brief/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#today\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#00a375;font-weight:bold;\">Answer it on the site &rarr;</a></td></tr>\n  </table>\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-collapse:collapse;border-top:2px solid #00a375;margin:16px 0;\"><tr><td colspan=\"3\" style=\"padding:10px 0 4px;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;color:#111111;\">Market Snapshot</td></tr><tr><td colspan=\"3\" style=\"padding:0 0 8px;font-family:Arial,sans-serif;font-size:12px;color:#777777;\">As of 11:53 PM PT, December 1. Stocks and ETFs show their latest regular-session price (before 9:30am ET that is the previous close); crypto is live at that moment. Index rows are ETFs that track the index, not the index itself.</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>S&P 500 ETF</strong> <span style=\"color:#777777;font-size:12px;\">SPY</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$739.05</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.84%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nasdaq-100 ETF</strong> <span style=\"color:#777777;font-size:12px;\">QQQ</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$670.01</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.80%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Dow ETF</strong> <span style=\"color:#777777;font-size:12px;\">DIA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$509.16</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.34%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Gold ETF</strong> <span style=\"color:#777777;font-size:12px;\">GLD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$330.62</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.46%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Oil ETF</strong> <span style=\"color:#777777;font-size:12px;\">USO</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$143.55</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+4.42%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Bitcoin</strong> <span style=\"color:#777777;font-size:12px;\">BTC</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$60,013</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.90%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Ethereum</strong> <span style=\"color:#777777;font-size:12px;\">ETH</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$1,673.10</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.50%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Euro in USD</strong> <span style=\"color:#777777;font-size:12px;\">EUR/USD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">1.0907</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.12%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nvidia</strong> <span style=\"color:#777777;font-size:12px;\">NVDA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$156.67</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+2.70%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Apple</strong> <span style=\"color:#777777;font-size:12px;\">AAPL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$351.19</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.79%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Microsoft</strong> <span style=\"color:#777777;font-size:12px;\">MSFT</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$475.46</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.41%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Tesla</strong> <span style=\"color:#777777;font-size:12px;\">TSLA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$424.46</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+2.59%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Meta</strong> <span style=\"color:#777777;font-size:12px;\">META</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$647.97</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+2.29%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Amazon</strong> <span style=\"color:#777777;font-size:12px;\">AMZN</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$262.48</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.45%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Alphabet</strong> <span style=\"color:#777777;font-size:12px;\">GOOGL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$299.98</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.63%</td></tr><tr><td colspan=\"3\" style=\"padding:10px 0 0;font-family:Arial,sans-serif;font-size:13px;\"><a href=\"https://dhamedian.github.io/The-Bull-Brief/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#markets\" style=\"color:#00a375;\">See the latest numbers on the site &rarr;</a></td></tr></table>\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n    <tr><td align=\"center\" style=\"padding:18px 0 6px;\">\n      <a href=\"https://dhamedian.github.io/The-Bull-Brief/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief\" style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#00a375;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;padding:12px 24px;\">Read the full brief &rarr;</a>\n    </td></tr>\n  </table>\n</td></tr>\n<tr><td style=\"padding:18px 28px;background:#fafafa;border-top:1px solid #eeeeee;\">\n  <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:18px;color:#888888;\">\n    Written by AI from that morning's real headlines, each linked to its source. Built by a high school student.\n    Not financial advice.<br>\n    <a href=\"{{ unsubscribe }}\" style=\"color:#888888;\">Unsubscribe</a>\n  </div>\n</td></tr>\n</table>\n</td></tr></table>\n</body></html>",
-    "text": "THE BULL BRIEF - December 01, 2026\n\nINSIDERS BUYING THE DIP SIGNALS CONFIDENCE IN STOCKS\nCorporate executives bought shares of their own companies in November at the strongest rate in three years. This shows insiders believe their firms are undervalued and likely to rise. When leaders invest their own money, it can encourage other investors to follow. It matters to you because it’s a reminder to look beyond hype and consider the motives behind big‑ticket trades.\nSource: MarketWatch https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories\n\nRISING TREASURY YIELDS AND OIL PRICES COULD BE GOOD NEWS FOR THE ECONOMY\nTreasury yields and oil prices are climbing together, a pattern that sometimes signals a healthier economy. Higher yields can mean investors expect stronger growth, while rising oil often reflects higher demand. The combination suggests businesses may be expanding and consumers are spending. For students, it hints that future job markets could stay robust, supporting wages and internships.\nSource: MarketWatch https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories\n\nBILL ACKMAN PREDICTS A STRONG BULL RUN TO END 2026\nPershing Square founder Bill Ackman says he expects the stock market to finish 2026 on a high note, calling it a \"bull run.\" He points to lower inflation, corporate earnings growth, and steady consumer spending as reasons. If the market stays upward, it could boost college savings and part‑time investment accounts. Knowing this outlook helps you plan when to start a small, long‑term investment portfolio.\nSource: CNBC Finance https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html\n\nSENATE DEMOCRATS PROPOSE LIMITS ON IRAN WAR FUNDING\nU.S. Senate Democrats introduced legislation to restrict money used for military actions against Iran, even as oil shipments slip past the naval blockade. The move reflects growing concerns about war costs and the impact on the federal budget. For students, it highlights how government spending decisions can affect future taxes and national debt.\nSource: CNBC https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html\n\nCHINA CLAMPS DOWN ON EXPORTS OF ADVANCED HUMANOID ROBOTS\nBeijing announced new export controls on high‑performance humanoid robots and related technology, aiming to keep cutting‑edge AI hardware at home. The policy could slow the spread of advanced robotics abroad but may boost domestic innovation. For teens, it shows how geopolitics can shape the tech you might use in school or future jobs.\nSource: CNBC Finance https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html\n\nUKRAINIAN‑AMERICAN GROUPS PUSH BACK AGAINST SPACEX’S STARLINK SPECTRUM REQUEST\nAdvocacy groups representing Ukrainian‑American communities have asked the FCC to deny SpaceX’s plan to acquire valuable mobile‑spectrum licenses for Starlink. They argue the spectrum should stay available for emergency communications. The outcome could influence how quickly high‑speed internet reaches rural schools, affecting your online learning options.\nSource: CNBC Tech https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html\n\nNVIDIA UNDER SCRUTINY FOR EXPORT‑CONTROL COMPLIANCE\nU.S. lawmakers are asking whether Nvidia broke export‑control laws on advanced chips, and if the administration looked the other way. The issue centers on national‑security concerns about high‑performance technology reaching foreign actors. For students, it highlights the importance of regulation in the fast‑moving AI field you might study later.\nSource: CNBC https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html\n\nALLEGIANT AIR ADDS AMAZON LEO WI‑FI, FINALLY GETTING ONBOARD\nAllegiant Air announced it will install Amazon’s Leo Wi‑Fi system, becoming the last major U.S. carrier to offer in‑flight internet. Passengers will soon be able to stream videos, study, or work while flying. This upgrade shows how competition pushes airlines to improve the travel experience, which can affect student trips and summer jobs.\nSource: CNBC https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html\n\nCEREBRAS PARTNERS WITH NVIDIA TO BOOST AI INFERENCE PERFORMANCE\nCerebras and Nvidia announced a collaboration that merges Cerebras’ massive AI chips with Nvidia’s Dynamo software, aiming to speed up AI inference tasks. The partnership could make AI tools run faster and cheaper, impacting everything from video games to scientific research. For students, faster AI could mean more powerful learning tools and new career opportunities.\nSource: CNBC Tech https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html\n\nHOW TO START BUILDING CREDIT EARLY\nCredit scores affect loan rates, renting apartments, and even some jobs. Teens can begin building credit by becoming an authorized user on a parent’s card or opening a secured credit card with a small deposit. Follow a few simple steps to keep the score healthy and set yourself up for future financial freedom.\n\nEARN CASH‑BACK ON EVERYDAY PURCHASES WITH APPS\nMany apps give you a percentage of money back when you shop at popular stores. By linking a debit or credit card, you can earn small rewards on groceries, clothes, and online orders. The trick is to pick apps with no annual fees and to pay off any balances each month to avoid interest. This habit can add up to extra cash for college savings or a fun weekend activity.\n\nWORD OF THE DAY: yield curve\nA graph that shows the relationship between interest rates (yields) and the time to maturity of government bonds. It helps investors gauge expectations for future economic growth and inflation.\n\nMARKETS (as of 2026-12-02T07:53:29+00:00, ETFs shown for indexes)\n  SPY: 739.05 (+0.84%)\n  QQQ: 670.01 (+1.80%)\n  DIA: 509.16 (+0.34%)\n  GLD: 330.62 (-0.46%)\n  USO: 143.55 (+4.42%)\n  BTC: 60013.0 (-0.90%)\n  ETH: 1673.1 (-1.50%)\n  EUR/USD: 1.0907 (+0.12%)\n  NVDA: 156.67 (+2.70%)\n  AAPL: 351.19 (-0.79%)\n  MSFT: 475.46 (-2.41%)\n  TSLA: 424.46 (+2.59%)\n  META: 647.97 (+2.29%)\n  AMZN: 262.48 (+1.45%)\n  GOOGL: 299.98 (+1.63%)\n\nRead the full brief: https://dhamedian.github.io/The-Bull-Brief/?utm_source=brevo&utm_medium=email&utm_campaign=daily-brief\n\nAI-written from real headlines. Not financial advice.\nUnsubscribe: {{ unsubscribe }}"
+    "subject": "Analyst Says SanDisk Stock Still Underestimated…",
+    "preheader": "Rosenblatt analyst Michael Rosenblatt believes the market does not fully value SanDisk’s steady demand for…",
+    "market_html": "<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-collapse:collapse;border-top:2px solid #00a375;margin:16px 0;\"><tr><td colspan=\"3\" style=\"padding:10px 0 4px;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;color:#111111;\">Market Snapshot</td></tr><tr><td colspan=\"3\" style=\"padding:0 0 8px;font-family:Arial,sans-serif;font-size:12px;color:#777777;\">As of 11:47 AM PT, December 2. Stocks and ETFs show their latest regular-session price (before 9:30am ET that is the previous close); crypto is live at that moment. Index rows are ETFs that track the index, not the index itself.</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>S&P 500 ETF</strong> <span style=\"color:#777777;font-size:12px;\">SPY</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$740.11</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.14%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nasdaq-100 ETF</strong> <span style=\"color:#777777;font-size:12px;\">QQQ</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$668.06</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.29%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Dow ETF</strong> <span style=\"color:#777777;font-size:12px;\">DIA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$513.37</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.83%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Gold ETF</strong> <span style=\"color:#777777;font-size:12px;\">GLD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$335.39</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.44%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Oil ETF</strong> <span style=\"color:#777777;font-size:12px;\">USO</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$144.81</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.88%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Bitcoin</strong> <span style=\"color:#777777;font-size:12px;\">BTC</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$59,710</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.56%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Ethereum</strong> <span style=\"color:#777777;font-size:12px;\">ETH</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$1,675.59</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.80%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Euro in USD</strong> <span style=\"color:#777777;font-size:12px;\">EUR/USD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">1.0856</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.47%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nvidia</strong> <span style=\"color:#777777;font-size:12px;\">NVDA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$152.61</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.59%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Apple</strong> <span style=\"color:#777777;font-size:12px;\">AAPL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$351.96</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.22%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Microsoft</strong> <span style=\"color:#777777;font-size:12px;\">MSFT</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$476.34</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.19%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Tesla</strong> <span style=\"color:#777777;font-size:12px;\">TSLA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$426.37</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.45%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Meta</strong> <span style=\"color:#777777;font-size:12px;\">META</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$642.19</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.89%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Amazon</strong> <span style=\"color:#777777;font-size:12px;\">AMZN</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$262.00</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.18%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Alphabet</strong> <span style=\"color:#777777;font-size:12px;\">GOOGL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$292.85</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.38%</td></tr><tr><td colspan=\"3\" style=\"padding:10px 0 0;font-family:Arial,sans-serif;font-size:13px;\"><a href=\"https://dhamedian.github.io/The-Bull-Brief/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#markets\" style=\"color:#00a375;\">See the latest numbers on the site &rarr;</a></td></tr></table>",
+    "html": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>The Bull Brief</title></head>\n<body style=\"margin:0;padding:0;background:#f4f5f7;\">\n<div style=\"display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;\">Rosenblatt analyst Michael Rosenblatt believes the market does not fully value SanDisk’s steady demand for…&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f4f5f7;\">\n<tr><td align=\"center\" style=\"padding:20px 10px;\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:600px;width:100%;background:#ffffff;\">\n<tr><td style=\"background:#060912;padding:22px 28px;\">\n  <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:24px;font-weight:bold;color:#ffffff;\">The <span style=\"color:#00e5a0;\">Bull</span> Brief</div>\n  <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#8c96af;padding-top:4px;\">December 02, 2026 &middot; Finance for the next generation</div>\n</td></tr>\n<tr><td style=\"padding:8px 28px 24px;\">\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n    <tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Markets</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Analyst Says SanDisk Stock Still Underestimated After This Year’s Rally</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Rosenblatt analyst Michael Rosenblatt believes the market does not fully value SanDisk’s steady demand for memory chips and its earnings strength, even after a big price jump this year. For teen investors, spotting such overlooked stocks can help start a long‑term portfolio.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories\" style=\"color:#888888;\">MarketWatch</a></div></td></tr>\n    <tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Markets</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Transportation Stocks Earn Top Analyst Ratings in a Banner Year</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Analysts are giving high marks to 11 transportation companies as the economy shows signs of strength. These firms—such as trucking and rail—often have steady cash flow and are expected to improve profit margins over the next two years. Teens can learn that stable, slower‑growing businesses can be solid long‑term investments.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.marketwatch.com/story/11-highly-rated-stocks-in-a-red-hot-sector-that-often-gets-overlooked-2a2a4290?mod=mw_rss_topstories\" style=\"color:#888888;\">MarketWatch</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Markets</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">VIX Falls to Its Lowest Level in Four Decades</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">The CBOE Volatility Index (VIX) dropped to its lowest point in 40 years, showing a very calm market. Low volatility often signals confidence, but it can also hide hidden risk. Understanding the VIX helps teens see when markets might be too complacent.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html\" style=\"color:#888888;\">CNBC</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Economy</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Tesla, Waymo, and Zoox Test Robotaxis in Miami</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Tesla, Google’s Waymo, and Amazon’s Zoox are running driverless taxis on Miami streets. The competition could speed up the use of autonomous rides across the U.S. Students may see new jobs and investment ideas in mobility.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_rss_topstories\" style=\"color:#888888;\">MarketWatch</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Economy</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Trump Administration Says It Will Ease Block on Renewable Energy</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">After Congress passed permitting reform, the Trump administration signaled it will stop blocking new wind and solar projects. The change could create clean‑energy jobs and lower electricity costs over time.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html\" style=\"color:#888888;\">CNBC</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Economy</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">China Limits Export of Advanced Humanoid Robots</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Beijing announced new export restrictions on the most advanced humanoid robots and the AI chips that power them. The move aims to keep cutting‑edge technology at home and could reshape global robotics supply chains.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html\" style=\"color:#888888;\">CNBC Finance</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Tech</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Nvidia CEO Jensen Huang Returns to Panel, Shows Confidence</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">After a brief disappearance, Jensen Huang appeared at an Nvidia panel, apologized for his absence, and expressed confidence in the company’s direction. His return helps calm investors after a recent scandal.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.marketwatch.com/story/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence-3d8b10e9?mod=mw_rss_topstories\" style=\"color:#888888;\">MarketWatch</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Tech</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Xpeng Predicts Home Robots Could Arrive Within a Few Years</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Xpeng’s co‑president says humanoid robots may start handling chores like cleaning and cooking in the next one to two years. Advances in AI and batteries make this timeline possible.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html\" style=\"color:#888888;\">CNBC Finance</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Tech</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Nvidia CEO’s Return Highlights U.S.–China AI Competition Beyond Chips</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Jensen Huang’s comeback underscores that the AI race between the United States and China involves talent, data, and software, not just semiconductor hardware. Understanding this broader fight can guide students toward future tech jobs.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html\" style=\"color:#888888;\">CNBC Finance</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Personal Finance</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Start a Side Hustle and Learn to Budget</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">A side hustle is a small job you do for extra cash. It helps you practice budgeting, saving, and the value of work. Choose a gig you enjoy, track every dollar, and set aside part of the earnings for savings. These habits will help when you earn a full salary.</div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Personal Finance</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Kick‑Start College Savings with a 529 Plan</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">A 529 plan is a state‑run savings account for education costs. Money in the account grows tax‑free, meaning you don’t pay taxes on the earnings if you use them for qualified school expenses. Starting early lets compounding increase the balance over time.</div></td></tr>\n  </table>\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-top:18px;\">\n    <tr><td style=\"padding:18px;background:#f3fbf8;border-left:3px solid #00a375;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Word of the Day</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:#111111;padding:4px 0;\">Margin</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">The difference between a company&#x27;s revenue and its costs, expressed as a percentage of revenue. A higher margin means the business keeps more profit from each dollar it earns.</div></td></tr><tr><td style=\"padding:18px 0;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Daily Quiz</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#111111;padding:6px 0 10px;\">According to the estate‑planning advice linked to Warren Buffett, which of the following is a key step families should take?</div><a href=\"https://dhamedian.github.io/The-Bull-Brief/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#today\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#00a375;font-weight:bold;\">Answer it on the site &rarr;</a></td></tr>\n  </table>\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-collapse:collapse;border-top:2px solid #00a375;margin:16px 0;\"><tr><td colspan=\"3\" style=\"padding:10px 0 4px;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;color:#111111;\">Market Snapshot</td></tr><tr><td colspan=\"3\" style=\"padding:0 0 8px;font-family:Arial,sans-serif;font-size:12px;color:#777777;\">As of 11:47 AM PT, December 2. Stocks and ETFs show their latest regular-session price (before 9:30am ET that is the previous close); crypto is live at that moment. Index rows are ETFs that track the index, not the index itself.</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>S&P 500 ETF</strong> <span style=\"color:#777777;font-size:12px;\">SPY</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$740.11</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.14%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nasdaq-100 ETF</strong> <span style=\"color:#777777;font-size:12px;\">QQQ</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$668.06</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.29%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Dow ETF</strong> <span style=\"color:#777777;font-size:12px;\">DIA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$513.37</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.83%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Gold ETF</strong> <span style=\"color:#777777;font-size:12px;\">GLD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$335.39</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.44%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Oil ETF</strong> <span style=\"color:#777777;font-size:12px;\">USO</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$144.81</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.88%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Bitcoin</strong> <span style=\"color:#777777;font-size:12px;\">BTC</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$59,710</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.56%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Ethereum</strong> <span style=\"color:#777777;font-size:12px;\">ETH</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$1,675.59</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.80%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Euro in USD</strong> <span style=\"color:#777777;font-size:12px;\">EUR/USD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">1.0856</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.47%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nvidia</strong> <span style=\"color:#777777;font-size:12px;\">NVDA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$152.61</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.59%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Apple</strong> <span style=\"color:#777777;font-size:12px;\">AAPL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$351.96</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.22%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Microsoft</strong> <span style=\"color:#777777;font-size:12px;\">MSFT</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$476.34</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.19%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Tesla</strong> <span style=\"color:#777777;font-size:12px;\">TSLA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$426.37</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.45%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Meta</strong> <span style=\"color:#777777;font-size:12px;\">META</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$642.19</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.89%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Amazon</strong> <span style=\"color:#777777;font-size:12px;\">AMZN</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$262.00</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.18%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Alphabet</strong> <span style=\"color:#777777;font-size:12px;\">GOOGL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$292.85</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.38%</td></tr><tr><td colspan=\"3\" style=\"padding:10px 0 0;font-family:Arial,sans-serif;font-size:13px;\"><a href=\"https://dhamedian.github.io/The-Bull-Brief/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#markets\" style=\"color:#00a375;\">See the latest numbers on the site &rarr;</a></td></tr></table>\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n    <tr><td align=\"center\" style=\"padding:18px 0 6px;\">\n      <a href=\"https://dhamedian.github.io/The-Bull-Brief/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief\" style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#00a375;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;padding:12px 24px;\">Read the full brief &rarr;</a>\n    </td></tr>\n  </table>\n</td></tr>\n<tr><td style=\"padding:18px 28px;background:#fafafa;border-top:1px solid #eeeeee;\">\n  <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:18px;color:#888888;\">\n    Written by AI from that morning's real headlines, each linked to its source. Built by a high school student.\n    Not financial advice.<br>\n    <a href=\"{{ unsubscribe }}\" style=\"color:#888888;\">Unsubscribe</a>\n  </div>\n</td></tr>\n</table>\n</td></tr></table>\n</body></html>",
+    "text": "THE BULL BRIEF - December 02, 2026\n\nANALYST SAYS SANDISK STOCK STILL UNDERESTIMATED AFTER THIS YEAR’S RALLY\nRosenblatt analyst Michael Rosenblatt believes the market does not fully value SanDisk’s steady demand for memory chips and its earnings strength, even after a big price jump this year. For teen investors, spotting such overlooked stocks can help start a long‑term portfolio.\nSource: MarketWatch https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories\n\nTRANSPORTATION STOCKS EARN TOP ANALYST RATINGS IN A BANNER YEAR\nAnalysts are giving high marks to 11 transportation companies as the economy shows signs of strength. These firms—such as trucking and rail—often have steady cash flow and are expected to improve profit margins over the next two years. Teens can learn that stable, slower‑growing businesses can be solid long‑term investments.\nSource: MarketWatch https://www.marketwatch.com/story/11-highly-rated-stocks-in-a-red-hot-sector-that-often-gets-overlooked-2a2a4290?mod=mw_rss_topstories\n\nVIX FALLS TO ITS LOWEST LEVEL IN FOUR DECADES\nThe CBOE Volatility Index (VIX) dropped to its lowest point in 40 years, showing a very calm market. Low volatility often signals confidence, but it can also hide hidden risk. Understanding the VIX helps teens see when markets might be too complacent.\nSource: CNBC https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html\n\nTESLA, WAYMO, AND ZOOX TEST ROBOTAXIS IN MIAMI\nTesla, Google’s Waymo, and Amazon’s Zoox are running driverless taxis on Miami streets. The competition could speed up the use of autonomous rides across the U.S. Students may see new jobs and investment ideas in mobility.\nSource: MarketWatch https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_rss_topstories\n\nTRUMP ADMINISTRATION SAYS IT WILL EASE BLOCK ON RENEWABLE ENERGY\nAfter Congress passed permitting reform, the Trump administration signaled it will stop blocking new wind and solar projects. The change could create clean‑energy jobs and lower electricity costs over time.\nSource: CNBC https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html\n\nCHINA LIMITS EXPORT OF ADVANCED HUMANOID ROBOTS\nBeijing announced new export restrictions on the most advanced humanoid robots and the AI chips that power them. The move aims to keep cutting‑edge technology at home and could reshape global robotics supply chains.\nSource: CNBC Finance https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html\n\nNVIDIA CEO JENSEN HUANG RETURNS TO PANEL, SHOWS CONFIDENCE\nAfter a brief disappearance, Jensen Huang appeared at an Nvidia panel, apologized for his absence, and expressed confidence in the company’s direction. His return helps calm investors after a recent scandal.\nSource: MarketWatch https://www.marketwatch.com/story/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence-3d8b10e9?mod=mw_rss_topstories\n\nXPENG PREDICTS HOME ROBOTS COULD ARRIVE WITHIN A FEW YEARS\nXpeng’s co‑president says humanoid robots may start handling chores like cleaning and cooking in the next one to two years. Advances in AI and batteries make this timeline possible.\nSource: CNBC Finance https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html\n\nNVIDIA CEO’S RETURN HIGHLIGHTS U.S.–CHINA AI COMPETITION BEYOND CHIPS\nJensen Huang’s comeback underscores that the AI race between the United States and China involves talent, data, and software, not just semiconductor hardware. Understanding this broader fight can guide students toward future tech jobs.\nSource: CNBC Finance https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html\n\nSTART A SIDE HUSTLE AND LEARN TO BUDGET\nA side hustle is a small job you do for extra cash. It helps you practice budgeting, saving, and the value of work. Choose a gig you enjoy, track every dollar, and set aside part of the earnings for savings. These habits will help when you earn a full salary.\n\nKICK‑START COLLEGE SAVINGS WITH A 529 PLAN\nA 529 plan is a state‑run savings account for education costs. Money in the account grows tax‑free, meaning you don’t pay taxes on the earnings if you use them for qualified school expenses. Starting early lets compounding increase the balance over time.\n\nWORD OF THE DAY: Margin\nThe difference between a company's revenue and its costs, expressed as a percentage of revenue. A higher margin means the business keeps more profit from each dollar it earns.\n\nMARKETS (as of 2026-12-02T19:47:52+00:00, ETFs shown for indexes)\n  SPY: 740.11 (+0.14%)\n  QQQ: 668.06 (-0.29%)\n  DIA: 513.37 (+0.83%)\n  GLD: 335.39 (+1.44%)\n  USO: 144.81 (+0.88%)\n  BTC: 59710.0 (-1.56%)\n  ETH: 1675.59 (-0.80%)\n  EUR/USD: 1.0856 (-0.47%)\n  NVDA: 152.61 (-2.59%)\n  AAPL: 351.96 (+0.22%)\n  MSFT: 476.34 (+0.19%)\n  TSLA: 426.37 (+0.45%)\n  META: 642.19 (-0.89%)\n  AMZN: 262.0 (-0.18%)\n  GOOGL: 292.85 (-2.38%)\n\nRead the full brief: https://dhamedian.github.io/The-Bull-Brief/?utm_source=brevo&utm_medium=email&utm_campaign=daily-brief\n\nAI-written from real headlines. Not financial advice.\nUnsubscribe: {{ unsubscribe }}"
   }
 }
