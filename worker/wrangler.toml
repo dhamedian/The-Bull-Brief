@@ -1,0 +1,12 @@
+# Cloudflare Worker config. Deploy with:  npx wrangler deploy   (from this folder)
+# Then add the Brevo key as a secret:     npx wrangler secret put BREVO_API_KEY
+# Never put the key in this file - this file is public.
+name = "bull-brief"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://dhamedian.github.io"
+BREVO_LIST_ID = "2"
+# BREVO_DOI_TEMPLATE_ID = ""   # uncomment + set to turn on double opt-in
+# DOI_REDIRECT_URL = "https://dhamedian.github.io/The-Bull-Brief/?confirmed=1"
