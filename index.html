@@ -64,6 +64,7 @@
 }
 
 html{scroll-behavior:smooth}
+[hidden]{display:none!important}
 [id]{scroll-margin-top:96px}
 body{
   background:var(--bg);
@@ -260,22 +261,20 @@ nav a:hover{color:var(--text);background:var(--glass)}
 .dn{color:var(--red)}
 .mkt-divider{grid-column:1/-1;height:1px;background:var(--glass-border);margin:4px 0}
 
-/* FEAR/GREED */
-.fear-bar{margin-top:16px;padding-top:16px;border-top:1px solid var(--glass-border)}
-.fear-label{
-  display:flex;justify-content:space-between;align-items:center;
-  font-family:var(--mono);font-size:10px;color:var(--text3);margin-bottom:8px;
-}
-.fear-value{color:var(--gold);font-weight:600}
-.fear-track{
-  height:5px;background:var(--surface3);border-radius:3px;overflow:hidden;
-  position:relative;
-}
-.fear-fill{
-  height:100%;border-radius:3px;width:42%;
-  background:linear-gradient(90deg,var(--red),var(--gold),var(--accent));
-  transition:width 1s ease;
-}
+/* DATA STATES: every number carries where/when it came from */
+.live-badge.off{color:var(--text3);background:rgba(255,255,255,0.05)}
+.live-badge.off::before{display:none}
+.mkt-note{margin-top:12px;font-family:var(--mono);font-size:9.5px;line-height:1.6;color:var(--text3)}
+.mkt-empty{grid-column:1/-1;font-family:var(--mono);font-size:11px;color:var(--text3);padding:12px 0}
+.mkt-sym{color:var(--text3);opacity:.7}
+.card-source{font-family:var(--mono);font-size:10px;color:var(--text3);margin-top:-4px}
+.card-source a,.modal-source a{color:var(--text2);text-decoration:underline;text-underline-offset:2px}
+.card-source a:hover,.modal-source a:hover{color:var(--accent)}
+.modal-source{margin-top:24px;padding-top:14px;border-top:1px solid var(--glass-border);font-family:var(--mono);font-size:11px;color:var(--text3)}
+.loading-msg{grid-column:1/-1;font-family:var(--mono);font-size:12px;color:var(--text3);padding:24px 0}
+.stale-note{display:none;margin:0 0 18px;padding:10px 14px;border:1px solid rgba(255,200,87,.35);border-radius:var(--r-md);
+  background:rgba(255,200,87,.08);font-family:var(--mono);font-size:11px;color:var(--gold);line-height:1.6}
+.stale-note.show{display:block}
 
 /* MAIN */
 .page{max-width:1280px;margin:0 auto;padding:0 32px 80px;position:relative;z-index:1}
@@ -723,13 +722,13 @@ footer{
 </div>
 
 <!-- BREAKING -->
-<div class="breaking">
-  <span class="breaking-label">Breaking</span>
-  <span class="breaking-text"><strong>Fed holds rates steady for third consecutive meeting</strong> — Chair signals data-dependent approach through Q2 2026</span>
+<div class="breaking" id="breaking" hidden>
+  <span class="breaking-label">Top Story</span>
+  <span class="breaking-text"></span>
 </div>
 
 <!-- TICKER -->
-<div class="ticker-bar">
+<div class="ticker-bar" id="tickerBar" hidden>
   <div class="ticker-track" id="ticker"></div>
 </div>
 
@@ -758,8 +757,9 @@ footer{
   <div>
     <div class="hero-eyebrow">
       <div class="hero-eyebrow-line"></div>
-      <div class="hero-eyebrow-text" id="hero-date">Loading date...</div>
+      <div class="hero-eyebrow-text" id="hero-date">Loading today's brief…</div>
     </div>
+    <div class="stale-note" id="staleNote" role="status"></div>
     <h1 class="hero-headline">
       The financial world,<br>
       <span class="hl">explained for you.</span>
@@ -789,16 +789,10 @@ footer{
   <div class="market-card">
     <div class="market-card-header">
       <span class="market-card-title">Market Snapshot</span>
-      <span class="live-badge">Live</span>
+      <span class="live-badge off" id="mktBadge">Loading…</span>
     </div>
-    <div class="mkt-grid" id="mktGrid"></div>
-    <div class="fear-bar">
-      <div class="fear-label">
-        <span>Fear &amp; Greed Index</span>
-        <span class="fear-value" id="fearVal">42 — Fear</span>
-      </div>
-      <div class="fear-track"><div class="fear-fill" id="fearFill"></div></div>
-    </div>
+    <div class="mkt-grid" id="mktGrid"><div class="mkt-empty">Loading market data…</div></div>
+    <div class="mkt-note" id="mktNote"></div>
   </div>
 </div>
 
@@ -809,19 +803,19 @@ footer{
   <div class="explainer-strip">
     <div class="explain-item">
       <div class="explain-term">Today's Context</div>
-      <div class="explain-def">The <strong>S&P 500</strong> tracks 500 large US companies. When it rises, most major businesses are doing well.</div>
+      <div class="explain-def">…</div>
     </div>
     <div class="explain-item">
       <div class="explain-term">Why It Matters</div>
-      <div class="explain-def"><strong>Interest rates</strong> affect your future mortgage, student loans, and how much banks pay you to save.</div>
+      <div class="explain-def">…</div>
     </div>
     <div class="explain-item">
       <div class="explain-term">Key Number</div>
-      <div class="explain-def">US inflation at <strong>2.8%</strong> — $100 last year costs $102.80 today. The Fed's target is 2%.</div>
+      <div class="explain-def">…</div>
     </div>
     <div class="explain-item">
       <div class="explain-term">Quick Tip</div>
-      <div class="explain-def">Invest <strong>$100/month</strong> starting at 17 at 7% return → ~$525,000 by 65. That's compound interest.</div>
+      <div class="explain-def">…</div>
     </div>
   </div>
 
@@ -830,26 +824,21 @@ footer{
     <h2>Markets</h2>
     <span class="sec-tag tag-market">Today</span>
   </div>
-  <div class="content-grid wide" id="marketStories"></div>
+  <div class="content-grid wide" id="marketStories"><div class="loading-msg">Loading today's brief…</div></div>
 
   <!-- WORD OF THE DAY -->
   <div class="wod-card">
     <div class="wod-left">
       <div class="wod-eyebrow">Word of the Day</div>
-      <div class="wod-word" id="wodWord">Yield Curve</div>
-      <div class="wod-type" id="wodType">noun / economics</div>
-      <div class="wod-def" id="wodDef">A graph showing interest rates on US government bonds at different maturity lengths. When short-term rates exceed long-term ones (inverted), it has historically predicted recessions.</div>
-      <div class="wod-related" id="wodTags">
-        <span class="wod-tag">bonds</span>
-        <span class="wod-tag">interest rates</span>
-        <span class="wod-tag">recession signal</span>
-        <span class="wod-tag">Federal Reserve</span>
-      </div>
+      <div class="wod-word" id="wodWord">…</div>
+      <div class="wod-type" id="wodType"></div>
+      <div class="wod-def" id="wodDef"></div>
+      <div class="wod-related" id="wodTags"></div>
     </div>
     <div class="wod-right">
       <div class="wod-example">
         <div class="wod-ex-label">Used in context</div>
-        <div class="wod-ex-text" id="wodExample">"Analysts pointed to the inverted yield curve as a warning sign — short-term Treasury bills paying more than 10-year bonds, a pattern preceding each of the last seven US recessions."</div>
+        <div class="wod-ex-text" id="wodExample"></div>
       </div>
     </div>
   </div>
@@ -859,21 +848,21 @@ footer{
     <h2>Economy &amp; World</h2>
     <span class="sec-tag tag-world">Global</span>
   </div>
-  <div class="content-grid" id="worldStories"></div>
+  <div class="content-grid" id="worldStories"><div class="loading-msg">Loading today's brief…</div></div>
 
   <!-- PERSONAL FINANCE -->
   <div class="sec-head" id="personal">
     <h2>Personal Finance for Teens</h2>
     <span class="sec-tag tag-personal">For You</span>
   </div>
-  <div class="content-grid two-col" id="personalStories"></div>
+  <div class="content-grid two-col" id="personalStories"><div class="loading-msg">Loading today's brief…</div></div>
 
   <!-- TECH -->
   <div class="sec-head" id="tech">
     <h2>Tech &amp; Innovation</h2>
     <span class="sec-tag tag-tech">Future</span>
   </div>
-  <div class="content-grid" id="techStories"></div>
+  <div class="content-grid" id="techStories"><div class="loading-msg">Loading today's brief…</div></div>
 
   <!-- QUIZ -->
   <div class="quiz-section">
@@ -890,9 +879,10 @@ footer{
   <!-- WATCHLIST -->
   <div class="sec-head">
     <h2>Stocks to Watch</h2>
-    <span class="sec-tag tag-ai">AI Curated</span>
+    <span class="sec-tag tag-ai">Last Close</span>
   </div>
   <div class="portfolio-strip" id="watchlist"></div>
+  <div class="mkt-note" id="watchNote"></div>
 
   <!-- SUBSCRIBE -->
   <div class="sub-banner" id="subscribe">
@@ -933,184 +923,253 @@ footer{
 </footer>
 
 <script>
-// ── DATA ────────────────────────────────────────────────────────────────────
-const TICKER_DATA=[
-  {sym:'S&P 500',val:'5,611',chg:'+0.42%',up:true},{sym:'NASDAQ',val:'17,432',chg:'+0.61%',up:true},
-  {sym:'DOW',val:'41,583',chg:'-0.11%',up:false},{sym:'AAPL',val:'$214.50',chg:'-0.23%',up:false},
-  {sym:'NVDA',val:'$881',chg:'+1.12%',up:true},{sym:'TSLA',val:'$175',chg:'-0.88%',up:false},
-  {sym:'MSFT',val:'$418',chg:'+0.34%',up:true},{sym:'AMZN',val:'$196',chg:'+0.77%',up:true},
-  {sym:'META',val:'$560',chg:'+1.02%',up:true},{sym:'GOOGL',val:'$169',chg:'+0.45%',up:true},
-  {sym:'BTC',val:'$84,200',chg:'+2.3%',up:true},{sym:'ETH',val:'$1,920',chg:'+1.8%',up:true},
-  {sym:'GOLD',val:'$3,090',chg:'+0.78%',up:true},{sym:'OIL',val:'$69.40',chg:'-0.52%',up:false},
-  {sym:'EUR/USD',val:'1.082',chg:'-0.21%',up:false},{sym:'VIX',val:'21.4',chg:'-4.2%',up:false},
-  {sym:'10Y UST',val:'4.31%',chg:'+0.04%',up:true},
-];
+// The Bull Brief front end.
+// Rule: nothing on this page is hardcoded news or numbers. Everything comes from
+// content.json (written each weekday by update_content.py), and every number is
+// shown with the time it is actually from. If data is missing, we say so.
 
-const MARKET_DATA=[
-  {name:'S&P 500',val:'5,611.24',chg:'+23.61',pct:'+0.42%',up:true},
-  {name:'NASDAQ',val:'17,432.80',chg:'+105.40',pct:'+0.61%',up:true},
-  {name:'DOW JONES',val:'41,583.90',chg:'-45.23',pct:'-0.11%',up:false},
-  {name:'Bitcoin',val:'$84,200',chg:'+1,904',pct:'+2.31%',up:true},
-  {name:'Gold',val:'$3,090',chg:'+23.90',pct:'+0.78%',up:true},
-  {name:'10Y Treasury',val:'4.31%',chg:'+0.04',pct:'',up:true},
-];
-
-const MARKET_STORIES=[
-  {cat:'Markets',catClass:'tag-market',time:'2h ago',title:'Fed Holds Rates — Third Meeting in a Row',summary:'The Federal Reserve kept interest rates at 4.25–4.5% for the third consecutive meeting. Chair Powell said the committee needs more confidence that inflation is falling before cutting. Higher rates mean your savings account pays more, but loans cost more too.',mins:'3 min read',featured:true,fullContent:`<p>The Federal Reserve held its benchmark interest rate at 4.25–4.5% on Wednesday, marking the third consecutive meeting where policymakers opted to stay put rather than cut borrowing costs.</p><h4>What Did the Fed Actually Say?</h4><p>Chair Jerome Powell emphasized a "data-dependent" approach, meaning the Fed won't move until the economic numbers tell them it's safe to do so. They're watching two things: inflation coming down closer to their 2% target, and the job market staying healthy without overheating.</p><div class="highlight">The federal funds rate currently sits at 4.25–4.5%. That's the rate banks charge each other for overnight loans — but it ripples into every loan you'll ever take out, from car loans to mortgages to student debt.</div><h4>Why Does This Matter to You?</h4><p>High interest rates are a double-edged sword for young people. High-yield savings accounts are paying 4–5% annually right now. But when you eventually take out a car loan or mortgage, you'll pay significantly more in interest than someone borrowing at 2–3% rates a few years ago.</p><h4>When Will Rates Come Down?</h4><p>Markets are currently pricing in two rate cuts by end of 2026, but that forecast has shifted dramatically. The Fed's caution signals that inflation is proving stickier than hoped — the era of cheap borrowing isn't coming back as quickly as many predicted.</p>`},
-  {cat:'Markets',catClass:'tag-market',time:'3h ago',title:'Why Gold Just Hit an All-Time High',summary:'Gold crossed $3,090 per ounce — a record. When investors get nervous about the economy, they buy gold as a safe haven. That surge tells you a lot about current market anxiety.',mins:'2 min read',featured:false,fullContent:`<p>Gold broke above $3,090 per ounce this week, setting a new all-time high and extending a rally that has seen the precious metal gain over 15% this year alone.</p><h4>Why Does Gold Go Up When People Are Scared?</h4><p>Gold is considered a "store of value" — it doesn't rot, doesn't default, and can't be printed by a government. When investors worry about inflation, currency devaluation, or a stock market crash, they move money into gold as a defensive play.</p><div class="highlight">Gold has been used as money for over 5,000 years. The US dollar only became untethered from gold in 1971, when President Nixon ended the Bretton Woods system.</div><h4>Should You Buy Gold?</h4><p>For most young investors, gold serves a small portfolio role at best — typically 5–10% as a hedge. It generates no income, so it's purely a bet on price appreciation driven by fear. Understanding why gold moves is more valuable than actually buying it right now.</p>`},
-  {cat:'Markets',catClass:'tag-market',time:'4h ago',title:'VIX Drops 4% — What the Fear Index Is Telling Us',summary:'The VIX measures expected market volatility. When it falls, traders feel calmer. This week\'s drop suggests investors are less panicked than last week, even with rate uncertainty.',mins:'2 min read',featured:false,fullContent:`<p>The CBOE Volatility Index — universally known as the VIX — fell roughly 4% this week to 21.4, pulling back from elevated levels seen during last month's market turbulence.</p><h4>What Exactly Is the VIX?</h4><p>The VIX measures how much volatility options traders expect in the S&P 500 over the next 30 days. When traders buy lots of protection against a market drop, those contracts get expensive and the VIX rises.</p><div class="highlight">A VIX below 15 is calm. Between 15–25 signals moderate uncertainty. Above 30 is fear territory. During the COVID crash in March 2020, the VIX hit 82.69 — an all-time record.</div><h4>Why Should You Track This?</h4><p>The VIX is one of the best real-time sentiment gauges available for free. When it spikes, it often signals a potential buying opportunity — markets tend to recover after fear peaks. Many professional investors use VIX spikes as a contrarian signal.</p>`},
-];
-
-const WORLD_STORIES=[
-  {cat:'Economy',catClass:'tag-world',time:'1h ago',title:'New Tariffs on Steel: What It Means for Prices',summary:'The US announced new 25% tariffs on imported steel. Tariffs are taxes on foreign goods — they protect US companies but raise prices for consumers. Think higher car and appliance costs in 6–12 months.',mins:'3 min read',featured:false,fullContent:`<p>The administration announced this week that 25% tariffs on imported steel will take effect next month, targeting imports primarily from China, Brazil, and South Korea.</p><h4>What's a Tariff, Simply?</h4><p>A tariff is a tax your government charges on goods imported from other countries. That cost almost always gets passed on to whoever buys the steel — which means manufacturers, which means eventually you.</p><div class="highlight">Protect American steel workers by making foreign steel more expensive. The counterargument: it raises costs for every industry that uses steel — cars, appliances, construction, and more.</div><h4>The Bigger Economic Picture</h4><p>Tariffs are fundamentally inflationary — they raise prices. At a moment when the Federal Reserve is already battling 2.8% inflation, new tariffs could complicate the path to rate cuts.</p>`},
-  {cat:'Global',catClass:'tag-world',time:'5h ago',title:"China's Economy Is Slowing — Should You Care?",summary:"China's GDP growth fell to 4.5%, below the 5% target. Since China makes a massive share of global goods, a slowdown there ripples into supply chains, tech hardware, and commodity prices worldwide.",mins:'4 min read',featured:false,fullContent:`<p>China's National Bureau of Statistics reported this week that GDP grew at 4.5% in the most recent quarter, missing the government's official 5% target and marking the slowest expansion in three years.</p><h4>Why China's Growth Rate Matters Globally</h4><p>China is the world's second-largest economy and the planet's largest manufacturer. When Chinese factories slow down, it affects supply chains from semiconductors to solar panels to consumer electronics.</p><div class="highlight">China produces roughly 30% of global manufactured goods — more than the US, Germany, and Japan combined. A slowdown there doesn't stay in China.</div><h4>How This Affects US Investors</h4><p>A slowing China typically means lower demand for commodities like oil, copper, and iron ore. It also puts pressure on multinational companies with heavy China exposure like Apple and Qualcomm.</p>`},
-  {cat:'Economy',catClass:'tag-world',time:'6h ago',title:'US Unemployment Holds at 4.1% — Is That Good?',summary:'The job market remains resilient despite high rates. Full employment is typically considered around 4–5%. The key question: if jobs stay strong, will the Fed feel pressure to cut rates at all?',mins:'2 min read',featured:false,fullContent:`<p>The Bureau of Labor Statistics reported Friday that US unemployment remained at 4.1% in March, essentially unchanged from the previous month and broadly in line with what economists consider "full employment."</p><h4>What Does 4.1% Actually Mean?</h4><p>Economists consider 4–5% unemployment to represent full employment — not because everyone has a job, but because some level of unemployment is normal and healthy. People quit jobs, move cities, graduate, or change careers.</p><div class="highlight">At 4.1%, there are roughly 6.8 million unemployed Americans. In a workforce of 168 million, that represents a historically strong labor market.</div><h4>The Fed's Dilemma</h4><p>If jobs remain strong at 4.1%, the Fed has less urgency to cut rates. A strong labor market means people have money to spend, which can keep inflation elevated. This is why a "too good" jobs report can sometimes send stock markets lower.</p>`},
-];
-
-const PERSONAL_STORIES=[
-  {cat:'Personal Finance',catClass:'tag-personal',time:'Today',title:'How to Open Your First Brokerage Account at 17',summary:'You can start investing before 18 with a custodial account — a brokerage account a parent opens on your behalf. Fidelity and Charles Schwab both offer these for free. Here is exactly how to do it.',mins:'5 min read',featured:false,fullContent:`<p>One of the most common questions from high school investors: "Can I even invest if I'm under 18?" The answer is yes — and starting now gives you a massive advantage.</p><h4>What's a Custodial Account?</h4><p>A custodial account is a brokerage account that a parent or guardian opens on your behalf. You're the beneficiary — it's your money — but a legal adult controls it until you turn 18.</p><div class="highlight">Fidelity's Youth Account lets teens 13–17 open and manage their own account directly, with parental oversight. It's one of the best options available and takes about 10 minutes to set up.</div><h4>What Should You Buy First?</h4><p>Most financial experts recommend starting with a broad market index fund like VTI or VOO. These give you instant exposure to hundreds of companies with a single purchase, charge almost zero fees, and historically return around 7–10% annually.</p>`},
-  {cat:'Personal Finance',catClass:'tag-personal',time:'Today',title:'The Roth IRA: The Best Tax Hack Teenagers Have Access To',summary:'If you have a part-time job, you can contribute to a Roth IRA — money grows tax-free for life. Starting at 16 vs 25 can mean $200,000+ more at retirement. This is the single best financial move a teenager can make.',mins:'4 min read',featured:false,fullContent:`<p>If you have any earned income — a part-time job, babysitting, lawn mowing, freelance work — you are eligible to contribute to a Roth IRA. Contributing as a teenager is one of the most powerful financial moves available.</p><h4>What Is a Roth IRA?</h4><p>A Roth IRA is a retirement account where you contribute money you've already paid taxes on, and then everything inside it grows completely tax-free — forever. When you withdraw at retirement, you pay zero taxes on any of the gains.</p><div class="highlight">You can contribute up to $7,000 per year to a Roth IRA in 2026, but only up to the amount you actually earned. If you made $3,000 working this summer, you can contribute up to $3,000.</div><h4>The Numbers That Should Motivate You</h4><p>If you contribute $3,000 per year from age 16 to 22 then stop, you'll have more at retirement than someone who contributes $3,000 per year from age 22 to 65 without stopping. That's the power of starting now.</p>`},
-];
-
-const TECH_STORIES=[
-  {cat:'Tech',catClass:'tag-tech',time:'3h ago',title:"Nvidia's AI Chips Are Behind Everything Right Now",summary:"From ChatGPT to self-driving cars, Nvidia's GPUs power most modern AI. The company's market cap just crossed $2 trillion again — meaning investors bet AI is here to stay.",mins:'3 min read',featured:false,fullContent:`<p>Nvidia's market capitalization crossed $2 trillion again this week, making it one of the most valuable companies on Earth — larger than the entire GDP of most countries.</p><h4>GPUs: The Engine of the AI Revolution</h4><p>Nvidia makes Graphics Processing Units — GPUs. Originally designed to render video game graphics, GPUs turned out to be extraordinarily good at the parallel math calculations that AI systems require.</p><div class="highlight">Nvidia's H100 chip costs around $30,000–40,000 per unit. Microsoft, Google, Amazon, and Meta are each buying tens of thousands of them. The waiting list has stretched to months.</div><h4>The Risk</h4><p>At $2 trillion, Nvidia is priced for perfection. Several competitors — AMD, Intel, and custom chips from Google and Amazon — are working to eat into Nvidia's market share. If any succeed, or if AI investment slows, the stock could fall dramatically.</p>`},
-  {cat:'Tech',catClass:'tag-tech',time:'5h ago',title:"Apple's AI Strategy Is Finally Taking Shape",summary:"Apple Intelligence rolled out globally this quarter, integrating AI into every iPhone. Unlike Nvidia which sells the infrastructure of AI, Apple bets on AI as a reason to buy new hardware.",mins:'3 min read',featured:false,fullContent:`<p>Apple Intelligence finished its global rollout this quarter, reaching over 100 countries after a phased launch that began in late 2024. For Apple, AI isn't a standalone product — it's a hardware upgrade cycle driver.</p><h4>What Apple Intelligence Actually Does</h4><p>The features span writing tools that clean up emails, a redesigned Siri that understands context, photo editing that can remove objects from images, and notification summaries. Many features require an iPhone 15 Pro or newer — which is by design.</p><div class="highlight">Apple processes most AI features directly on-device rather than sending your data to remote servers. This is their key privacy differentiator versus Google and Microsoft.</div><h4>Apple vs Nvidia: Two Ways to Win on AI</h4><p>Nvidia profits by selling infrastructure — the shovels every AI company needs. Apple profits by using AI to sell consumer devices. Both can win simultaneously. Understanding the difference between infrastructure plays and application plays is one of the most useful frameworks for analyzing any tech investment.</p>`},
-  {cat:'Tech',catClass:'tag-tech',time:'7h ago',title:'What Is a Valuation — And Why Does Every Startup Claim Billions?',summary:"When a startup says it's valued at $10 billion, that number comes from the last funding round, not actual revenue. Valuation is what investors agree a company is worth — and it can be wildly wrong.",mins:'2 min read',featured:false,fullContent:`<p>Every week, a headline announces a startup has achieved "unicorn" status — a valuation of $1 billion or more. But what does that actually mean?</p><h4>How Startup Valuations Work</h4><p>When a startup raises money from venture capital investors, both sides negotiate a valuation as part of the deal. That number isn't based on revenue or profit — it's based on what both parties agreed the company could be worth in the future.</p><div class="highlight">This is called a "paper valuation" — it only becomes real money when the company goes public (IPO) or gets acquired. Many unicorn valuations evaporate entirely before that happens.</div><h4>The Metric That Actually Matters</h4><p>For most businesses, what ultimately matters is revenue growth, path to profitability, and unit economics — how much it costs to acquire each customer versus how much that customer is worth over time. Learning to ask "what justifies this valuation?" is one of the most important skills in investing.</p>`},
-];
-
-const QUIZ={
-  q:'If the Federal Reserve raises interest rates, what typically happens to the stock market?',
-  opts:[
-    {text:'A. Stocks usually go up immediately',correct:false},
-    {text:'B. Stocks often fall because borrowing becomes more expensive for companies',correct:true},
-    {text:'C. Nothing — rates and stocks are unrelated',correct:false},
-    {text:'D. The stock market closes for the day',correct:false},
-  ],
-  exp:"When the Fed raises rates, companies pay more to borrow money, which reduces profits. Investors also earn more from safe bonds, making risky stocks less attractive. Both effects push stock prices down — though the relationship isn't perfectly consistent."
-};
-
-const WATCHLIST=[
-  {sym:'NVDA',name:'Nvidia',price:'$881',chg:'+1.12%',up:true,spark:[60,65,62,70,68,75,80,78,85,88]},
-  {sym:'AAPL',name:'Apple',price:'$214',chg:'-0.23%',up:false,spark:[90,88,85,87,84,82,80,83,81,79]},
-  {sym:'MSFT',name:'Microsoft',price:'$418',chg:'+0.34%',up:true,spark:[70,72,71,73,74,72,75,74,76,77]},
-  {sym:'TSLA',name:'Tesla',price:'$175',chg:'-0.88%',up:false,spark:[80,75,70,72,68,65,67,63,60,58]},
-  {sym:'META',name:'Meta',price:'$560',chg:'+1.02%',up:true,spark:[50,53,55,52,57,60,58,62,64,67]},
-];
+// ── HELPERS ─────────────────────────────────────────────────────────────────
+const $=id=>document.getElementById(id);
+const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(String(u||''))?String(u):'';
+const tz={timeZone:'America/Los_Angeles'};
+function fmtDateTime(iso){
+  const d=new Date(iso); if(!iso||isNaN(d))return '';
+  return d.toLocaleString('en-US',{...tz,month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' PT';
+}
+function fmtDay(iso){
+  const d=new Date(iso); if(!iso||isNaN(d))return '';
+  return d.toLocaleDateString('en-US',{...tz,month:'short',day:'numeric'});
+}
+function fmtPrice(m){
+  if(typeof m.price!=='number')return '—';
+  if(m.group==='fx')return m.price.toFixed(4);
+  return '$'+m.price.toLocaleString('en-US',m.price>=10000?{maximumFractionDigits:0}:{minimumFractionDigits:2,maximumFractionDigits:2});
+}
+function fmtPct(m){
+  return typeof m.change_pct==='number'?(m.change_pct>=0?'+':'')+m.change_pct.toFixed(2)+'%':'';
+}
+// Most recent weekday in Pacific time, as YYYY-MM-DD.
+function latestWeekdayPT(){
+  const parts=new Intl.DateTimeFormat('en-CA',{...tz,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  const d=new Date(parts+'T12:00:00Z');
+  while(d.getUTCDay()===0||d.getUTCDay()===6)d.setUTCDate(d.getUTCDate()-1);
+  return d.toISOString().slice(0,10);
+}
 
 // ── MODAL ───────────────────────────────────────────────────────────────────
+function sourceLine(src,cls){
+  const url=src&&safeUrl(src.url);
+  if(!url)return '';
+  return `<div class="${cls}">Source: <a href="${esc(url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(src.source)} ↗</a>${src.published?' · '+esc(fmtDateTime(src.published)):''}</div>`;
+}
 function openModal(story){
-  document.getElementById('modalTitle').textContent=story.title;
-  document.getElementById('modalTime').textContent=story.time+' · '+story.mins;
-  document.getElementById('modalMeta').innerHTML=`<span class="card-cat sec-tag ${story.catClass}">${story.cat}</span>`;
-  document.getElementById('modalBody').innerHTML=story.fullContent;
-  document.getElementById('articleModal').classList.add('open');
+  if(!story)return;
+  $('modalTitle').textContent=story.title||'';
+  $('modalTime').textContent=[story.time,story.mins].filter(Boolean).join(' · ');
+  $('modalMeta').innerHTML=`<span class="card-cat sec-tag ${esc(story.catClass)}">${esc(story.cat)}</span>`;
+  // fullContent is sanitized server-side in update_content.py
+  $('modalBody').innerHTML=(story.fullContent||`<p>${esc(story.summary)}</p>`)+sourceLine(story.source,'modal-source');
+  $('articleModal').classList.add('open');
   document.body.style.overflow='hidden';
 }
 function closeModal(){
-  document.getElementById('articleModal').classList.remove('open');
+  $('articleModal').classList.remove('open');
   document.body.style.overflow='';
 }
 function closeModalOnOverlay(e){
-  if(e.target===document.getElementById('articleModal'))closeModal();
+  if(e.target===$('articleModal'))closeModal();
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
 
-// ── RENDER ──────────────────────────────────────────────────────────────────
-function buildTicker(){
-  const t=document.getElementById('ticker');
-  const items=[...TICKER_DATA,...TICKER_DATA];
-  t.innerHTML=items.map(d=>`
-    <div class="tick">
-      <span class="tick-sym">${d.sym}</span>
-      <span class="tick-val">${d.val}</span>
-      <span class="${d.up?'tick-up':'tick-dn'}">${d.chg}</span>
-    </div>
-    <div class="tick-sep"></div>
-  `).join('');
+// ── STORIES ─────────────────────────────────────────────────────────────────
+const CAT_CLASSES=['tag-market','tag-world','tag-personal','tag-tech'];
+function normalizeStory(s){
+  s=s&&typeof s==='object'?s:{};
+  const cls=s.catClass||s.cat_class;
+  return {
+    ...s,
+    title:s.title||'Untitled story',
+    summary:s.summary||'',
+    cat:s.cat||'News',
+    catClass:CAT_CLASSES.includes(cls)?cls:'tag-market',
+    mins:s.mins||'',
+    time:s.source&&s.source.published?fmtDay(s.source.published):(s.source===null?'Evergreen':''),
+  };
 }
-
-function buildMarketGrid(){
-  const g=document.getElementById('mktGrid');
-  g.innerHTML=MARKET_DATA.map((m,i)=>`
-    ${i===4?'<div class="mkt-divider"></div>':''}
-    <div class="mkt-item">
-      <div class="mkt-item-name">${m.name}</div>
-      <div class="mkt-item-val">${m.val}</div>
-      <div class="mkt-item-chg ${m.up?'up':'dn'}">${m.chg} ${m.pct}</div>
-    </div>
-  `).join('');
-}
-
+const STORE={};
 function buildStories(elId,stories){
-  const el=document.getElementById(elId);
-  el.innerHTML=stories.map((s,i)=>`
-    <div class="story-card${s.featured?' featured':''}" onclick="openModal(window._stories_${elId}[${i}])">
+  const el=$(elId); if(!el)return;
+  const list=(Array.isArray(stories)?stories:[]).map(normalizeStory);
+  STORE[elId]=list;
+  if(!list.length){el.innerHTML='<div class="loading-msg">No stories in this section today.</div>';return;}
+  el.innerHTML=list.map((s,i)=>`
+    <div class="story-card${s.featured?' featured':''}" role="button" tabindex="0"
+         onclick="openModal(STORE['${elId}'][${i}])"
+         onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal(STORE['${elId}'][${i}])}">
       <div class="card-top">
-        <span class="card-cat sec-tag ${s.catClass}">${s.cat}</span>
-        <span class="card-time">${s.time}</span>
+        <span class="card-cat sec-tag ${esc(s.catClass)}">${esc(s.cat)}</span>
+        <span class="card-time">${esc(s.time)}</span>
       </div>
-      <div class="card-title">${s.title}</div>
-      <div class="card-summary">${s.summary}</div>
+      <div class="card-title">${esc(s.title)}</div>
+      <div class="card-summary">${esc(s.summary)}</div>
+      ${sourceLine(s.source,'card-source')}
       <div class="card-footer">
         <span class="card-read">Read more →</span>
         <div style="display:flex;align-items:center;gap:8px">
           <span class="ai-tag">AI Written</span>
-          <span class="card-mins">${s.mins}</span>
+          <span class="card-mins">${esc(s.mins)}</span>
         </div>
       </div>
-    </div>
-  `).join('');
-  window[`_stories_${elId}`]=stories;
+    </div>`).join('');
 }
 
-function buildQuiz(){
-  document.getElementById('quizQ').textContent=QUIZ.q;
-  const opts=document.getElementById('quizOpts');
-  opts.innerHTML=QUIZ.opts.map((o,i)=>`
-    <button class="quiz-opt" onclick="answerQuiz(this,${o.correct},${i})">${o.text}</button>
-  `).join('');
-  document.getElementById('quizExp').textContent=QUIZ.exp;
+// ── QUIZ ────────────────────────────────────────────────────────────────────
+let QUIZ=null;
+function buildQuiz(q){
+  const box=document.querySelector('.quiz-section');
+  if(!q||!q.question||!Array.isArray(q.options)||!q.options.length){if(box)box.hidden=true;return;}
+  QUIZ=q;
+  $('quizQ').textContent=q.question;
+  $('quizOpts').innerHTML=q.options.map((o,i)=>
+    `<button class="quiz-opt" onclick="answerQuiz(this,${i})">${esc(o&&o.text)}</button>`).join('');
+  $('quizExp').textContent=q.explanation||'';
 }
-
-function answerQuiz(btn,correct,i){
+function answerQuiz(btn,i){
   const all=document.querySelectorAll('.quiz-opt');
+  const correctIdx=QUIZ.options.findIndex(o=>o&&o.correct===true);
+  const right=i===correctIdx;
   all.forEach(b=>b.disabled=true);
-  btn.classList.add(correct?'correct':'wrong');
-  if(!correct)all[1].classList.add('correct');
-  document.getElementById('quizExp').classList.add('show');
-  document.getElementById('quizScore').textContent=correct?'✓ Correct! You understand market mechanics.':'Not quite — but now you do.';
+  btn.classList.add(right?'correct':'wrong');
+  if(!right&&all[correctIdx])all[correctIdx].classList.add('correct'); // used to always highlight B
+  $('quizExp').classList.add('show');
+  $('quizScore').textContent=right?'✓ Correct! Nice work.':'Not quite, but now you know.';
 }
 
-function buildWatchlist(){
-  const el=document.getElementById('watchlist');
-  el.innerHTML=WATCHLIST.map(w=>{
-    const mn=Math.min(...w.spark),mx=Math.max(...w.spark);
-    const pts=w.spark.map((v,i)=>{
-      const x=(i/(w.spark.length-1))*100;
-      const y=100-((v-mn)/(mx-mn))*100;
-      return`${x},${y}`;
-    }).join(' ');
-    return`
-    <div class="port-item">
-      <div class="port-sym">${w.sym}</div>
-      <div class="port-name">${w.name}</div>
-      <div class="port-price ${w.up?'up':'dn'}">${w.price}</div>
-      <div class="port-chg ${w.up?'up':'dn'}">${w.chg}</div>
-      <div class="sparkline">
-        <svg viewBox="0 0 100 100" preserveAspectRatio="none">
-          <polyline points="${pts}" fill="none"
-            stroke="${w.up?'#00e5a0':'#ff4d6d'}" stroke-width="3"
-            stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </div>
-    </div>`;
+// ── MARKETS (Tier A: daily snapshot from content.json) ──────────────────────
+// The badge can only say "Live" if the data really is under 2 minutes old.
+// A once-a-day snapshot never is, so it shows its true "as of" time instead.
+const LIVE_MAX_AGE_SEC=120;
+function renderBadge(m){
+  const b=$('mktBadge'); if(!b)return;
+  const t=m&&Date.parse(m.as_of);
+  if(!t){b.className='live-badge off';b.textContent='No data';return;}
+  const age=(Date.now()-t)/1000;
+  if(age>=0&&age<=LIVE_MAX_AGE_SEC){b.className='live-badge';b.textContent='Live';}
+  else{b.className='live-badge off';b.textContent='As of '+fmtDateTime(m.as_of);}
+}
+const GRID_ORDER=['SPY','QQQ','DIA','BTC','ETH','GLD'];
+function renderMarkets(m){
+  renderBadge(m);
+  const grid=$('mktGrid'),note=$('mktNote');
+  const inst=m&&Array.isArray(m.instruments)?m.instruments.filter(x=>x&&typeof x.price==='number'):[];
+  const watch=m&&Array.isArray(m.watchlist)?m.watchlist.filter(x=>x&&typeof x.price==='number'):[];
+  if(!inst.length){
+    grid.innerHTML='<div class="mkt-empty">Market data is unavailable right now.</div>';
+    note.textContent='';
+  }else{
+    const pick=GRID_ORDER.map(s=>inst.find(x=>x.symbol===s)).filter(Boolean).slice(0,6);
+    grid.innerHTML=pick.map((x,i)=>`
+      ${i===3?'<div class="mkt-divider"></div>':''}
+      <div class="mkt-item" title="${esc(x.note)} · ${esc(x.source)} · ${esc(fmtDateTime(x.quote_time))}">
+        <div class="mkt-item-name">${esc(x.label)} <span class="mkt-sym">${esc(x.symbol)}</span></div>
+        <div class="mkt-item-val">${fmtPrice(x)}</div>
+        <div class="mkt-item-chg ${x.change_pct>=0?'up':'dn'}">${fmtPct(x)}</div>
+      </div>`).join('');
+    const stock=inst.find(x=>x.group==='etf');
+    const sources=[...new Set(inst.concat(watch).map(x=>x.source).filter(Boolean))];
+    note.textContent=
+      (stock?`Stocks & ETFs: latest regular-session price as of ${fmtDateTime(stock.quote_time)}. `:'')+
+      'Crypto: 24h change at snapshot time. Index rows are ETFs that track the index, not index levels. '+
+      'Sources: '+sources.join(', ')+'.';
+  }
+  // Ticker: real numbers only. Hidden entirely if there are none.
+  const all=inst.concat(watch);
+  const bar=$('tickerBar');
+  if(all.length&&bar){
+    $('ticker').innerHTML=all.concat(all).map(x=>`
+      <div class="tick"><span class="tick-sym">${esc(x.symbol)}</span>
+      <span class="tick-val">${fmtPrice(x)}</span>
+      <span class="${x.change_pct>=0?'tick-up':'tick-dn'}">${fmtPct(x)}</span></div>
+      <div class="tick-sep"></div>`).join('');
+    bar.hidden=false;
+  }
+  renderWatchlist(watch);
+}
+function renderWatchlist(watch){
+  const el=$('watchlist'),note=$('watchNote');
+  if(!watch.length){el.innerHTML='<div class="mkt-empty">Watchlist data is unavailable right now.</div>';note.textContent='';return;}
+  el.innerHTML=watch.map(w=>{
+    let svg='';
+    if(Array.isArray(w.spark)&&w.spark.length>1){
+      const mn=Math.min(...w.spark),mx=Math.max(...w.spark),span=(mx-mn)||1;
+      const pts=w.spark.map((v,i)=>`${(i/(w.spark.length-1))*100},${100-((v-mn)/span)*100}`).join(' ');
+      const upTrend=w.spark[w.spark.length-1]>=w.spark[0];
+      svg=`<div class="sparkline" title="Daily closes, last ${w.spark.length} trading days">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <polyline points="${pts}" fill="none" stroke="${upTrend?'#00e5a0':'#ff4d6d'}" stroke-width="3"
+          stroke-linecap="round" stroke-linejoin="round"/></svg></div>`;
+    }
+    return `<div class="port-item" title="${esc(w.source)} · ${esc(fmtDateTime(w.quote_time))}">
+      <div class="port-sym">${esc(w.symbol)}</div>
+      <div class="port-name">${esc(w.label)}</div>
+      <div class="port-price ${w.change_pct>=0?'up':'dn'}">${fmtPrice(w)}</div>
+      <div class="port-chg ${w.change_pct>=0?'up':'dn'}">${fmtPct(w)}</div>${svg}</div>`;
   }).join('');
+  note.textContent=`Prices as of ${fmtDateTime(watch[0].quote_time)}. Lines show about one month of daily closes. Not investment advice.`;
 }
 
-function setDate(){
-  const d=new Date();
-  const opts={weekday:'long',year:'numeric',month:'long',day:'numeric'};
-  document.getElementById('hero-date').textContent=d.toLocaleDateString('en-US',opts);
+// ── PAGE ────────────────────────────────────────────────────────────────────
+function toggleNav(){ $('nav').classList.toggle('open'); }
+
+function applyContent(data){
+  // Date: show the brief's own date, and flag it if it isn't the latest weekday's.
+  $('hero-date').textContent=data.date||'Date unknown';
+  let iso=data.date_iso||'';
+  if(!iso&&data.date){const d=new Date(data.date+' 12:00 UTC');if(!isNaN(d))iso=d.toISOString().slice(0,10);}
+  if(iso&&iso<latestWeekdayPT()){
+    const n=$('staleNote');
+    n.textContent=`Heads up: this is the brief from ${data.date}. A newer edition hasn't been published yet.`;
+    n.classList.add('show');
+  }
+  const bn=data.breaking_news;
+  if(bn&&bn.text){
+    document.querySelector('.breaking-text').innerHTML=`<strong>${esc(bn.text)}</strong>`;
+    $('breaking').hidden=false;
+  }
+  const strip=Array.isArray(data.explainer_strip)?data.explainer_strip:[];
+  if(strip.length){
+    document.querySelectorAll('.explain-item').forEach((el,i)=>{
+      const it=strip[i];
+      if(it&&it.term&&it.def){
+        el.querySelector('.explain-term').textContent=it.term;
+        el.querySelector('.explain-def').innerHTML=it.def; // sanitized server-side
+      }else el.hidden=true;
+    });
+  }else{const s=document.querySelector('.explainer-strip');if(s)s.hidden=true;}
+  buildStories('marketStories',data.market_stories);
+  buildStories('worldStories',data.world_stories);
+  buildStories('personalStories',data.personal_stories);
+  buildStories('techStories',data.tech_stories);
+  const w=data.word_of_day;
+  if(w&&w.word){
+    $('wodWord').textContent=w.word;
+    $('wodType').textContent=w.type||'';
+    $('wodDef').textContent=w.definition||'';
+    $('wodExample').textContent=w.example||'';
+    $('wodTags').innerHTML=(Array.isArray(w.tags)?w.tags:[]).map(t=>`<span class="wod-tag">${esc(t)}</span>`).join('');
+  }else{const c=document.querySelector('.wod-card');if(c)c.hidden=true;}
+  buildQuiz(data.quiz);
+  renderMarkets(data.markets);
+}
+
+function showLoadError(){
+  $('hero-date').textContent="Couldn't load today's brief";
+  ['marketStories','worldStories','personalStories','techStories'].forEach(id=>{
+    const el=$(id); if(el)el.innerHTML='<div class="loading-msg">Couldn\'t load today\'s brief. Please refresh in a minute.</div>';
+  });
+  ['.explainer-strip','.wod-card','.quiz-section'].forEach(sel=>{const e=document.querySelector(sel);if(e)e.hidden=true;});
+  renderMarkets(null);
 }
 
 // ── SUBSCRIBE ───────────────────────────────────────────────────────────────
@@ -1164,68 +1223,15 @@ const SUBSCRIBE_ENDPOINT='';
   });
 })();
 
-function toggleNav(){
-  document.getElementById('nav').classList.toggle('open');
-}
-
-// ── ENRICH & APPLY CONTENT.JSON ─────────────────────────────────────────────
-function enrichStories(stories){
-  return stories.map(s=>({
-    ...s,
-    catClass:s.catClass||s.cat_class||'tag-market',
-    fullContent:s.fullContent||`<p>${s.summary}</p>`
-  }));
-}
-
-function applyContent(data){
-  if(data.breaking_news){
-    document.querySelector('.breaking-text').innerHTML=
-      `<strong>Breaking</strong> — ${data.breaking_news.text}`;
-  }
-  if(data.explainer_strip){
-    document.querySelectorAll('.explain-item').forEach((el,i)=>{
-      if(data.explainer_strip[i]){
-        el.querySelector('.explain-term').textContent=data.explainer_strip[i].term;
-        el.querySelector('.explain-def').innerHTML=data.explainer_strip[i].def;
-      }
-    });
-  }
-  if(data.market_stories)buildStories('marketStories',enrichStories(data.market_stories));
-  if(data.world_stories)buildStories('worldStories',enrichStories(data.world_stories));
-  if(data.personal_stories)buildStories('personalStories',enrichStories(data.personal_stories));
-  if(data.tech_stories)buildStories('techStories',enrichStories(data.tech_stories));
-  if(data.word_of_day){
-    const w=data.word_of_day;
-    document.getElementById('wodWord').textContent=w.word;
-    document.getElementById('wodType').textContent=w.type;
-    document.getElementById('wodDef').textContent=w.definition;
-    document.getElementById('wodExample').textContent=w.example;
-    if(w.tags)document.getElementById('wodTags').innerHTML=
-      w.tags.map(t=>`<span class="wod-tag">${t}</span>`).join('');
-  }
-  if(data.quiz){
-    QUIZ.q=data.quiz.question;
-    QUIZ.opts=data.quiz.options.map(o=>({text:o.text,correct:o.correct}));
-    QUIZ.exp=data.quiz.explanation;
-    buildQuiz();
-  }
-}
-
 // ── INIT ────────────────────────────────────────────────────────────────────
-buildTicker();
-buildMarketGrid();
-buildStories('marketStories',MARKET_STORIES);
-buildStories('worldStories',WORLD_STORIES);
-buildStories('personalStories',PERSONAL_STORIES);
-buildStories('techStories',TECH_STORIES);
-buildQuiz();
-buildWatchlist();
-setDate();
-
-fetch('content.json')
-  .then(r=>r.ok?r.json():null)
-  .then(data=>{if(data)applyContent(data);})
-  .catch(()=>{});
+// cache:'no-store' so a returning visitor never sees yesterday's cached file.
+fetch('content.json',{cache:'no-store'})
+  .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
+  .then(data=>{
+    if(!data||typeof data!=='object')throw new Error('empty content.json');
+    try{applyContent(data);}catch(err){console.error('Render error',err);}
+  })
+  .catch(err=>{console.error('Could not load content.json',err);showLoadError();});
 </script>
 </body>
 </html>
