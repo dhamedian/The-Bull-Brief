@@ -4,6 +4,12 @@ from groq import Groq
 TODAY = datetime.date.today().strftime("%B %d, %Y")
 HISTORY_FILE = "content_history.json"
 
+# Groq retires models without much warning (llama-3.3-70b-versatile was shut
+# down Aug 16, 2026 and broke this pipeline for months). Keeping the model ID in
+# an env var means the next swap is a GitHub secret/variable change, not a code
+# change. The default is Groq's recommended replacement.
+GROQ_MODEL = os.environ.get("GROQ_MODEL", "").strip() or "openai/gpt-oss-120b"
+
 client = Groq(api_key=os.environ["GROQ_API_KEY"])
 
 
@@ -260,11 +266,16 @@ def update():
         AVOID_TEXT=avoid_text
     )
 
+    print(f"Using Groq model: {GROQ_MODEL}")
     response = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model=GROQ_MODEL,
         messages=[{"role": "user", "content": prompt}],
         temperature=0.8,
-        max_tokens=8000
+        # gpt-oss is a reasoning model: its hidden "thinking" tokens count
+        # against this limit too, so it needs more room than llama did.
+        max_completion_tokens=16000,
+        # JSON mode: Groq guarantees syntactically valid JSON back.
+        response_format={"type": "json_object"},
     )
 
     raw = response.choices[0].message.content.strip()
