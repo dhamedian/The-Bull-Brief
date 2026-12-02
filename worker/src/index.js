@@ -14,6 +14,8 @@
  *   BREVO_LIST_ID          (var) defaults to 2
  *   BREVO_DOI_TEMPLATE_ID  (var, optional) turns on double opt-in
  *   DOI_REDIRECT_URL       (var, optional) where the confirm link lands
+ *   BREVO_UTM_ATTRIBUTES   (var, optional) "true" once the UTM_SOURCE / UTM_MEDIUM /
+ *                          UTM_CAMPAIGN / UTM_CONTENT contact attributes exist in Brevo
  */
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -78,6 +80,15 @@ export default {
     }
 
     const listId = parseInt(env.BREVO_LIST_ID || "2", 10);
+    // Which post brought this subscriber (only stored if the attributes exist in Brevo).
+    const attributes = {};
+    if (env.BREVO_UTM_ATTRIBUTES === "true" && body.utm && typeof body.utm === "object") {
+      for (const k of ["utm_source", "utm_medium", "utm_campaign", "utm_content"]) {
+        const v = String(body.utm[k] || "").replace(/[^\w.-]/g, "").slice(0, 60);
+        if (v) attributes[k.toUpperCase()] = v;
+      }
+    }
+    const extra = Object.keys(attributes).length ? { attributes } : {};
     const doiTemplate = parseInt(env.BREVO_DOI_TEMPLATE_ID || "", 10);
 
     let res;
@@ -86,12 +97,13 @@ export default {
       res = await brevo(env, "/contacts/doubleOptinConfirmation", {
         email,
         includeListIds: [listId],
+        ...extra,
         templateId: doiTemplate,
         redirectionUrl: env.DOI_REDIRECT_URL || allowed[0],
       });
     } else {
       // listIds must be a real JSON array of integers, e.g. [2].
-      res = await brevo(env, "/contacts", { email, listIds: [listId], updateEnabled: true });
+      res = await brevo(env, "/contacts", { email, listIds: [listId], updateEnabled: true, ...extra });
     }
 
     if (res.status === 201 || res.status === 204) {

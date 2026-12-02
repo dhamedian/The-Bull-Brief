@@ -301,6 +301,20 @@ function showLoadError(){
 // never claim a confirmed signup in that mode.
 const SUBSCRIBE_ENDPOINT='';
 
+// Remember which tagged link (utm_*) brought this visitor, so a signup can be
+// credited to the post that earned it (growth attribution). Session only, no cookies.
+const UTM=(()=>{
+  const keys=['utm_source','utm_medium','utm_campaign','utm_content'];
+  let u={};
+  try{
+    const p=new URLSearchParams(location.search);
+    keys.forEach(k=>{const v=p.get(k);if(v)u[k]=v.slice(0,60);});
+    if(Object.keys(u).length)sessionStorage.setItem('bb_utm',JSON.stringify(u));
+    else u=JSON.parse(sessionStorage.getItem('bb_utm')||'{}');
+  }catch(e){}
+  return u;
+})();
+
 (function setupSubscribe(){
   const form=document.getElementById('sib-form');
   if(!form)return; // a missing form must never stop the rest of the page's JS
@@ -322,7 +336,7 @@ const SUBSCRIBE_ENDPOINT='';
       if(SUBSCRIBE_ENDPOINT){
         const hp=form.querySelector('input[name="email_address_check"]');
         const r=await fetch(SUBSCRIBE_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},
-          body:JSON.stringify({email,website:hp?hp.value:''})});
+          body:JSON.stringify({email,website:hp?hp.value:'',utm:UTM})});
         const d=await r.json().catch(()=>({}));
         if(r.ok&&d.ok){
           form.style.display='none';
