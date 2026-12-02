@@ -1,16 +1,22 @@
 # .github/workflows/daily-update.yml
-# This runs every weekday at 6:30 AM Pacific Time (13:30 UTC)
-# It calls the Groq AI, updates content.json, and rebuilds the site
+# Runs every weekday at 13:30 UTC (6:30 AM Pacific in summer, 5:30 AM in winter).
+# Pulls real headlines, asks Groq to write the brief, commits content.json,
+# which redeploys GitHub Pages and (via the push webhook) triggers the email.
 name: Daily AI Content Update
 on:
   schedule:
-    - cron: '30 13 * * 1-5'   # 6:30 AM PT, Mon-Fri
-  workflow_dispatch:             # Also lets you trigger it manually anytime
+    - cron: '30 13 * * 1-5'   # Mon-Fri
+  workflow_dispatch:             # "Run workflow" button in the Actions tab
 permissions:
-  contents: write
+  contents: write   # commit content.json
+  issues: write     # open an issue when a run fails
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
 jobs:
   update-content:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -26,11 +32,39 @@ jobs:
           # Optional override. Set under Settings > Secrets and variables >
           # Actions > Variables. Empty = script default (openai/gpt-oss-120b).
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
         run: python update_content.py
       - name: Commit and push updated content
         run: |
-          git config --global user.name "Bull Brief Bot"
-          git config --global user.email "bot@bullbrief.com"
-          git add content.json content_history.json
-          git diff --staged --quiet || git commit -m "Daily content update: $(date +'%B %d, %Y')"
+          git config user.name "Bull Brief Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content.json content_history.json archive/
+          if git diff --staged --quiet; then
+            echo "Nothing changed, nothing to commit."
+            exit 0
+          fi
+          git commit -m "Daily content update: $(TZ=America/Los_Angeles date +'%B %d, %Y')"
+          # If someone pushed while this ran, replay on top instead of failing.
+          git pull --rebase origin main
           git push
+
+      # Backstop alarm. GitHub emails the repo owner about new issues, so a broken
+      # run can't go unnoticed for months again.
+      - name: Open an issue if this run failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="Daily update failed"
+          EXISTING=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body "Failed again on $(date -u +%F): $RUN_URL"
+          else
+            gh issue create --title "$TITLE" --body "The daily content run failed on $(date -u +%F).
+
+          Logs: $RUN_URL
+
+          Today's content.json was NOT changed, so the site still shows the last good brief.
+          Close this issue once a run succeeds again."
+          fi
