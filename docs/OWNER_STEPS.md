@@ -127,24 +127,18 @@ Simpler, no 1,000-ops/month limit, and it refuses to send stale or duplicate ema
    the **JSON string** output of the Create JSON module.
 4. Turn the scenario ON, then run the GitHub workflow (Step 6).
 
-## Step 8: Make the subscribe form real (Cloudflare Worker)  (15 min)
+## Step 8: Make the subscribe form real (Cloudflare Worker)  (5 min left)
 
-1. Go to https://dash.cloudflare.com/sign-up → create a free account.
-2. Left sidebar → **Workers & Pages** → **Create** → **Create Worker** → name it `bull-brief` →
-   **Deploy**.
-3. Click **Edit code** → delete everything → paste the whole of `worker/src/index.js` from the
-   repo → **Deploy**.
-4. Back on the Worker → **Settings** → **Variables and Secrets** → **Add**:
-   - Type **Secret**, name `BREVO_API_KEY`, value = a Brevo API key (Brevo → SMTP & API →
-     API Keys → generate one called `bull-brief-worker`).
-   - Type **Text**, name `ALLOWED_ORIGINS`, value `https://dhamedian.github.io`
-   - Type **Text**, name `BREVO_LIST_ID`, value `2`
-   → **Deploy**.
-5. Copy the Worker URL from the top of its page (like `https://bull-brief.YOURNAME.workers.dev`).
-   Open `that-URL/health` in a browser. ✅ You should see `{"ok":true}`.
-6. Tell Claude the URL (or edit `index.html`: find `const SUBSCRIBE_ENDPOINT='';` and put
-   `'https://bull-brief.YOURNAME.workers.dev/subscribe'` between the quotes), commit, push.
-7. **Real test (required):** on the live site, subscribe with a real address of yours. You should
+Already done: the Worker `bull-brief` is deployed at https://bull-brief.dhamedian1.workers.dev
+(`/health` shows `{"ok":true}`), with `ALLOWED_ORIGINS` and `BREVO_LIST_ID` set, and the site's
+form points at it. Until the Brevo key is added, the form quietly falls back to Brevo's old form.
+
+The one thing left is the Brevo key (only you can create and paste keys):
+1. Brevo → top-right your name → **SMTP & API** → **API Keys** → **Generate a new API key** →
+   name `bull-brief-worker` → copy it.
+2. https://dash.cloudflare.com → **Workers & Pages** → **bull-brief** → **Settings** →
+   **Variables and Secrets** → **Add** → Type **Secret**, name `BREVO_API_KEY`, paste → **Deploy**.
+3. **Real test (required):** on the live site, subscribe with a real address of yours. You should
    see "✓ You're subscribed!". Then Brevo → **Contacts** → search that email → it must be in
    list #2. Not fixed until you've seen it there.
 

@@ -299,7 +299,7 @@ function showLoadError(){
 // 'https://bull-brief.YOUR-NAME.workers.dev/subscribe'. Until then the form
 // falls back to Brevo's hosted form, whose reply the browser cannot read, so we
 // never claim a confirmed signup in that mode.
-const SUBSCRIBE_ENDPOINT='';
+const SUBSCRIBE_ENDPOINT='https://bull-brief.dhamedian1.workers.dev/subscribe';
 
 // Remember which tagged link (utm_*) brought this visitor, so a signup can be
 // credited to the post that earned it (growth attribution). Session only, no cookies.
@@ -333,11 +333,17 @@ const UTM=(()=>{
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){show('Please enter a valid email address.',false);return;}
     if(btn){btn.disabled=true;btn.textContent='Subscribing…';}
     try{
+      let r=null,d={};
       if(SUBSCRIBE_ENDPOINT){
         const hp=form.querySelector('input[name="email_address_check"]');
-        const r=await fetch(SUBSCRIBE_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},
-          body:JSON.stringify({email,website:hp?hp.value:'',utm:UTM})});
-        const d=await r.json().catch(()=>({}));
+        try{
+          r=await fetch(SUBSCRIBE_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},
+            body:JSON.stringify({email,website:hp?hp.value:'',utm:UTM})});
+          d=await r.json().catch(()=>({}));
+        }catch(_){r=null;}
+      }
+      // Worker unreachable or not set up yet (no Brevo key): use Brevo's own form instead.
+      if(r&&d.error!=='not_configured'){
         if(r.ok&&d.ok){
           form.style.display='none';
           show(d.confirm?'Almost done: check your inbox and click the confirm link.'
