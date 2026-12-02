@@ -459,6 +459,20 @@ def add_market_snapshot(data):
         data["markets"] = snap
 
 
+def add_email_fields(data):
+    """Ready-made fields for the Make.com -> Brevo email (subject, preheader, market block)."""
+    lead = data["market_stories"][0]["title"].strip()
+    subject = lead if len(lead) <= 50 else lead[:49].rsplit(" ", 1)[0].rstrip(",:;-") + "…"
+    preheader = data["market_stories"][0]["summary"].strip()
+    preheader = preheader if len(preheader) <= 110 else preheader[:109].rsplit(" ", 1)[0] + "…"
+    markets = data.get("markets") or {}
+    data["email"] = {
+        "subject": subject,
+        "preheader": preheader,
+        "market_html": markets.get("email_html", ""),
+    }
+
+
 def update():
     log(f"Generating The Bull Brief for {TODAY}")
     headlines = get_real_headlines()
@@ -466,6 +480,7 @@ def update():
     prompt = build_prompt(headlines, build_avoid_text(history))
     data = generate(prompt, headlines)
     add_market_snapshot(data)
+    add_email_fields(data)
 
     # Only now, with a complete and valid brief in hand, touch the files.
     write_json(CONTENT_FILE, data)
