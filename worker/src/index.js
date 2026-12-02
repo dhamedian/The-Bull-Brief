@@ -26,6 +26,10 @@
  *   - never sends twice: skips if a campaign named "Bull Brief YYYY-MM-DD" already exists
  *     (so it also can't double up with the GitHub Actions sender if that's ever turned on)
  * GET /email-status shows what it would do right now, without sending anything.
+ *
+ * Backup trigger: GitHub's own cron sometimes doesn't fire. If the brief still isn't today's
+ * when this Worker's schedule runs, it starts the GitHub workflow itself. Needs the optional
+ * secret GITHUB_TOKEN (fine-grained token, this repo only, "Actions: Read and write").
  */
 
 const SITE = "https://dhamedian.github.io/The-Bull-Brief/";
@@ -141,6 +145,22 @@ export default {
   async scheduled(event, env, ctx) {
     const result = await dailyEmail(env, true);
     console.log(`Daily email (${event.cron}): ${JSON.stringify(result)}`);
+    if (env.GITHUB_TOKEN && /^brief is dated /.test(result.reason || "")) {
+      // Today's brief is missing: ask GitHub to run the daily workflow now.
+      const r = await fetch(
+        "https://api.github.com/repos/dhamedian/The-Bull-Brief/actions/workflows/daily-update.yml/dispatches",
+        {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+            Accept: "application/vnd.github+json",
+            "User-Agent": "bull-brief-worker",
+            "X-GitHub-Api-Version": "2022-11-28",
+          },
+          body: JSON.stringify({ ref: "main" }),
+        });
+      console.log(`Brief missing, started GitHub workflow: HTTP ${r.status}`);
+    }
   },
 
   async fetch(request, env, ctx) {

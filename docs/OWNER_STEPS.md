@@ -3,6 +3,29 @@
 Everything here needs your logins, so the code can't do it for you. Do them **in order**.
 Each step says how you'll know it worked.
 
+## Right now (Dec 2): three quick things
+
+**A. Restart GitHub's schedule (3 min).** On Dec 2 neither scheduled workflow fired (daily run at
+10:30 UTC, health check at 16:00 UTC), even though both show as active.
+1. Repo → **Actions** → left sidebar **Daily AI Content Update** → the **⋯** button (top right) →
+   **Disable workflow**. Then the same **⋯** → **Enable workflow**. This re-registers the schedule.
+2. Do the same for **Health Check**.
+3. **Daily AI Content Update** → **Run workflow** → `main` → **Run workflow**, to publish today's brief.
+
+**B. Let the Worker restart a missed run (5 min).** So a missed GitHub schedule can't take the
+brief down again:
+1. https://github.com/settings/personal-access-tokens/new (Fine-grained token).
+2. Name `bull-brief-worker`, Expiration **1 year**, Repository access **Only select repositories**
+   → `The-Bull-Brief`.
+3. Permissions → Repository permissions → **Actions: Read and write** (nothing else) →
+   **Generate token** → copy it.
+4. Cloudflare → **Workers & Pages** → **bull-brief** → **Settings** → **Variables and Secrets** →
+   **Add** → Type **Secret**, name `GITHUB_TOKEN`, paste → **Deploy**.
+   (Set a calendar reminder to renew it in a year.)
+
+**C. Sign in to Cloudflare in Claude's browser pane** (or tell Claude you're signed in) so the new
+Worker code can be deployed: it adds the daily email, the welcome email and the backup trigger.
+
 ---
 
 ## Step 1: Pause Make.com BEFORE pushing  (2 min)

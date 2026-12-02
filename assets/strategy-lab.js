@@ -115,7 +115,7 @@ if(typeof document!=='undefined'){
         </table>
         <p class="takeaway">${esc(data.name)} from ${esc(res.start)} to ${esc(res.end)}: the crossover
           ${better?'beat':'trailed'} buying and holding by ${Math.abs(res.s.cagr-res.h.cagr).toFixed(2)} percentage points a year,
-          ${res.s.mdd>res.h.mdd?'with a smaller':'with a bigger'} worst drop.
+          ${Math.abs(res.s.mdd-res.h.mdd)<0.05?'with about the same':res.s.mdd>res.h.mdd?'with a smaller':'with a bigger'} worst drop.
           ${better?'':'Missing a few big up-days while in cash usually costs more than the crashes it avoids.'}</p>
         <p class="meta">Data: ${esc(data.source)}, updated ${esc(data.fetched_at.slice(0,10))}.</p>`;
     }catch(e){
