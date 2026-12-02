@@ -1,297 +1,481 @@
-import os, json, datetime, re, urllib.request
-from groq import Groq
+"""
+The Bull Brief - daily content generator.
 
-TODAY = datetime.date.today().strftime("%B %d, %Y")
+Runs every weekday morning from GitHub Actions:
+  1. Pull today's real headlines from RSS feeds (with their links).
+  2. Ask a Groq-hosted LLM to write the day's brief from those headlines.
+  3. Check the result is complete and well-formed.
+  4. Write content.json + content_history.json (+ a market snapshot if available).
+
+Design rule: if anything important fails, exit with an error and DO NOT touch
+content.json. Yesterday's brief staying up is fine; a broken or invented one is not.
+A red X in the Actions tab is how we find out something broke.
+"""
+import datetime
+import email.utils
+import json
+import os
+import re
+import sys
+import time
+import urllib.request
+import xml.etree.ElementTree as ET
+from zoneinfo import ZoneInfo
+
+PT = ZoneInfo("America/Los_Angeles")
+NOW_UTC = datetime.datetime.now(datetime.timezone.utc)
+NOW_PT = NOW_UTC.astimezone(PT)
+TODAY = NOW_PT.strftime("%B %d, %Y")
+TODAY_ISO = NOW_PT.date().isoformat()
+
+CONTENT_FILE = "content.json"
 HISTORY_FILE = "content_history.json"
 
 # Groq retires models without much warning (llama-3.3-70b-versatile was shut
 # down Aug 16, 2026 and broke this pipeline for months). Keeping the model ID in
-# an env var means the next swap is a GitHub secret/variable change, not a code
-# change. The default is Groq's recommended replacement.
+# an env var means the next swap is a GitHub variable change, not a code change.
 GROQ_MODEL = os.environ.get("GROQ_MODEL", "").strip() or "openai/gpt-oss-120b"
+GROQ_ATTEMPTS = 3
 
-client = Groq(api_key=os.environ["GROQ_API_KEY"])
+# Checked 2026-12-01. Yahoo's old topfinstories feed now returns 404, and some
+# Dow Jones feeds still answer "200 OK" but stopped updating in 2025 - which is
+# why every headline's own date is checked below, not just whether the feed loads.
+FEEDS = [
+    ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
+    ("CNBC", "https://www.cnbc.com/id/100003114/device/rss/rss.html"),
+    ("CNBC Finance", "https://www.cnbc.com/id/10000664/device/rss/rss.html"),
+    ("CNBC Tech", "https://www.cnbc.com/id/19854910/device/rss/rss.html"),
+]
+MAX_HEADLINE_AGE_HOURS = 72   # covers Monday runs picking up weekend news
+PER_FEED = 8
+MAX_HEADLINES = 24
+WARN_BELOW = 6
+
+NEWS_SECTIONS = {"market_stories": ("Markets", "tag-market"),
+                 "world_stories": ("Economy", "tag-world"),
+                 "tech_stories": ("Tech", "tag-tech")}
+ALL_SECTIONS = {**NEWS_SECTIONS, "personal_stories": ("Personal Finance", "tag-personal")}
 
 
-# ── HISTORY TRACKING ────────────────────────────────────────────────────────
+def log(msg):
+    print(msg, flush=True)
+
+
+def fail(msg):
+    # "::error::" makes GitHub show the message as a red annotation on the run.
+    print(f"::error::{msg}", flush=True)
+    sys.exit(1)
+
+
+# ── HISTORY ──────────────────────────────────────────────────────────────────
 
 def load_history():
     if os.path.exists(HISTORY_FILE):
-        with open(HISTORY_FILE) as f:
+        with open(HISTORY_FILE, encoding="utf-8") as f:
             return json.load(f)
     return {"quiz_questions": [], "words_of_day": [], "story_titles": []}
 
-def save_history(data):
+
+def updated_history(data):
     history = load_history()
-    history["quiz_questions"].append(data.get("quiz", {}).get("question", ""))
-    history["words_of_day"].append(data.get("word_of_day", {}).get("word", ""))
-    for section in ["market_stories", "world_stories", "personal_stories", "tech_stories"]:
+    history["quiz_questions"].append(data["quiz"]["question"])
+    history["words_of_day"].append(data["word_of_day"]["word"])
+    for section in ALL_SECTIONS:
         for story in data.get(section, []):
-            history["story_titles"].append(story.get("title", ""))
-    # Keep only last 30 days worth
+            history["story_titles"].append(story["title"])
     for key in history:
         history[key] = history[key][-30:]
-    with open(HISTORY_FILE, "w") as f:
-        json.dump(history, f, indent=2)
+    return history
+
+
+def write_json(path, obj):
+    """Write to a temp file then rename, so a crash never leaves half a file."""
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+    os.replace(tmp, path)
 
 
 # ── REAL HEADLINES ───────────────────────────────────────────────────────────
 
+def _text(el, tag):
+    found = el.find(tag)
+    return (found.text or "").strip() if found is not None and found.text else ""
+
+
+def _clean(s, limit):
+    s = re.sub(r"<[^>]+>", " ", s)          # descriptions sometimes contain HTML
+    s = re.sub(r"\s+", " ", s).strip()
+    return s if len(s) <= limit else s[: limit - 1].rsplit(" ", 1)[0] + "…"
+
+
+def fetch_feed(name, url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (TheBullBrief daily build)"})
+    with urllib.request.urlopen(req, timeout=15) as r:
+        root = ET.fromstring(r.read())
+    items = []
+    cutoff = NOW_UTC - datetime.timedelta(hours=MAX_HEADLINE_AGE_HOURS)
+    stale = 0
+    for item in root.iter("item"):
+        title = _clean(_text(item, "title"), 200)
+        link = _text(item, "link")
+        if len(title) < 20 or not link.startswith("http"):
+            continue
+        published = None
+        pub = _text(item, "pubDate")
+        if pub:
+            try:
+                published = email.utils.parsedate_to_datetime(pub)
+                if published.tzinfo is None:
+                    published = published.replace(tzinfo=datetime.timezone.utc)
+            except (TypeError, ValueError):
+                published = None
+        if published is None or published < cutoff:
+            stale += 1
+            continue
+        items.append({
+            "source": name,
+            "title": title,
+            "description": _clean(_text(item, "description"), 280),
+            "url": link,
+            "published": published.astimezone(datetime.timezone.utc).isoformat(),
+        })
+        if len(items) >= PER_FEED:
+            break
+    log(f"  {name}: {len(items)} fresh headlines ({stale} skipped as old/undated)")
+    return items
+
+
 def get_real_headlines():
-    sources = [
-        ("Yahoo Finance", "https://finance.yahoo.com/rss/topfinstories"),
-        ("MarketWatch",   "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
-    ]
-    all_titles = []
-    for name, url in sources:
+    log("Fetching headlines...")
+    headlines, seen = [], set()
+    for name, url in FEEDS:
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-            with urllib.request.urlopen(req, timeout=10) as r:
-                content = r.read().decode("utf-8", errors="ignore")
-            titles = re.findall(r'<title><!\[CDATA\[(.*?)\]\]></title>', content)
-            if not titles:
-                titles = re.findall(r'<title>(.*?)</title>', content)
-            titles = [t.strip() for t in titles if len(t.strip()) > 20][:5]
-            all_titles.extend(titles)
-            print(f"Got {len(titles)} headlines from {name}")
-        except Exception as e:
-            print(f"Could not fetch {name}: {e}")
-    if not all_titles:
-        return "No live headlines available — use your knowledge of recent financial news."
-    return "\n".join(f"- {t}" for t in all_titles[:10])
+            for h in fetch_feed(name, url):
+                key = re.sub(r"\W+", "", h["title"].lower())
+                if key not in seen:
+                    seen.add(key)
+                    headlines.append(h)
+        except Exception as e:  # one dead feed shouldn't kill the run...
+            print(f"::warning::Feed {name} failed: {e}", flush=True)
+    headlines = headlines[:MAX_HEADLINES]
+    if not headlines:  # ...but zero real headlines must.
+        fail("No fresh headlines from ANY feed. Refusing to let the model invent today's news. "
+             "Check the FEEDS list in update_content.py.")
+    if len(headlines) < WARN_BELOW:
+        print(f"::warning::Only {len(headlines)} fresh headlines today - feeds may be failing.", flush=True)
+    for i, h in enumerate(headlines, 1):
+        h["id"] = f"H{i}"
+    return headlines
+
+
+def headlines_for_prompt(headlines):
+    lines = []
+    for h in headlines:
+        line = f"[{h['id']}] ({h['source']}) {h['title']}"
+        if h["description"]:
+            line += f"\n      {h['description']}"
+        lines.append(line)
+    return "\n".join(lines)
 
 
 # ── PROMPT ───────────────────────────────────────────────────────────────────
 
-BASE_PROMPT = """
-You are the editor of "The Bull Brief," a daily finance newsletter written specifically
-for high school students (ages 14-18) in the US. Today is {TODAY}.
+STORY_NEWS = """{{
+      "source_id": "{sid}",
+      "title": "{title}",
+      "summary": "3-4 sentences in plain language a high schooler understands. End with why it matters to them personally.",
+      "fullContent": "<p>Opening paragraph with the real context from the headline.</p><h4>Subheading</h4><p>Go deeper. Explain any financial term you use.</p><div class='highlight'>One key fact from the headline, pulled out as a callout.</div><h4>What This Means For You</h4><p>Connect it to a high schooler's life, savings, or future.</p>",
+      "mins": "3 min read"
+    }}"""
 
-TODAY'S REAL HEADLINES (use these as your primary source material):
-{HEADLINES}
+STORY_PERSONAL = """{{
+      "source_id": null,
+      "title": "{title}",
+      "summary": "3-4 sentence practical summary a teen can act on.",
+      "fullContent": "<p>Opening paragraph.</p><h4>Subheading</h4><p>Deeper explanation with specific steps.</p><div class='highlight'>Key rule, limit, or principle.</div><h4>Action Step</h4><p>One specific thing the student can do this week.</p>",
+      "mins": "4 min read"
+    }}"""
 
-{AVOID_TEXT}
 
-Generate today's content as a JSON object with this EXACT structure.
-Return ONLY the JSON, no markdown, no backticks, no extra text.
+def build_prompt(headlines, avoid_text):
+    def news(n, what):
+        return ",\n    ".join(STORY_NEWS.format(sid="H#", title=what) for _ in range(n))
+
+    def personal(n):
+        return ",\n    ".join(STORY_PERSONAL.format(
+            title="Actionable personal finance topic for teens - different from recent ones") for _ in range(n))
+
+    return f"""
+You are the editor of "The Bull Brief," a free daily finance newsletter written for
+US high school students (ages 14-18). Today is {TODAY}.
+
+TODAY'S REAL HEADLINES. These are your ONLY source of news. Each has an ID like [H3].
+{headlines_for_prompt(headlines)}
+
+{avoid_text}
+
+Return ONE JSON object with exactly this structure:
 
 {{
-  "date": "{TODAY}",
-  "breaking_news": {{
-    "text": "One sentence breaking financial news headline based on today's real headlines above",
-    "is_breaking": true
-  }},
+  "breaking_news": {{ "text": "One sentence summarizing the single biggest headline above", "source_id": "H#" }},
   "market_stories": [
-    {{
-      "cat": "Markets",
-      "catClass": "tag-market",
-      "time": "2h ago",
-      "title": "Specific headline directly tied to today's real news above",
-      "summary": "3-4 sentences in plain language a high schooler understands. Be specific — use real company names, real numbers, real events from today's headlines. End with why it matters to them personally.",
-      "fullContent": "<p>Opening paragraph with real context and specific details from today's news.</p><h4>Subheading One</h4><p>Second paragraph going deeper. Explain any financial terms used.</p><div class='highlight'>A specific stat, number, or quote from today's news pulled out as a callout.</div><h4>What This Means For You</h4><p>Final paragraph connecting this directly to a high schooler's life, savings, or future.</p>",
-      "mins": "3 min read",
-      "featured": true
-    }},
-    {{
-      "cat": "Markets",
-      "catClass": "tag-market",
-      "time": "3h ago",
-      "title": "Second specific market story from today's headlines",
-      "summary": "3-4 sentence specific summary with real numbers and names.",
-      "fullContent": "<p>Opening paragraph with real details.</p><h4>Subheading</h4><p>Deeper explanation with real context.</p><div class='highlight'>Specific fact or number from today.</div><h4>What This Means For You</h4><p>Student relevance.</p>",
-      "mins": "2 min read",
-      "featured": false
-    }},
-    {{
-      "cat": "Markets",
-      "catClass": "tag-market",
-      "time": "4h ago",
-      "title": "Third specific market story",
-      "summary": "3-4 sentence specific summary.",
-      "fullContent": "<p>Opening paragraph.</p><h4>Subheading</h4><p>Deeper explanation.</p><div class='highlight'>Key fact or stat.</div><h4>What This Means For You</h4><p>Student relevance.</p>",
-      "mins": "2 min read",
-      "featured": false
-    }}
+    {news(3, "Market story based on ONE headline above")}
   ],
   "world_stories": [
-    {{
-      "cat": "Economy",
-      "catClass": "tag-world",
-      "time": "1h ago",
-      "title": "Economy or global story tied to today's news",
-      "summary": "3-4 sentence specific summary with real details.",
-      "fullContent": "<p>Opening paragraph.</p><h4>Subheading</h4><p>Deeper explanation.</p><div class='highlight'>Key fact or stat.</div><h4>What This Means For You</h4><p>Student relevance.</p>",
-      "mins": "3 min read",
-      "featured": false
-    }},
-    {{
-      "cat": "Global",
-      "catClass": "tag-world",
-      "time": "5h ago",
-      "title": "Second world story",
-      "summary": "3-4 sentence specific summary.",
-      "fullContent": "<p>Opening paragraph.</p><h4>Subheading</h4><p>Deeper explanation.</p><div class='highlight'>Key fact or stat.</div><h4>What This Means For You</h4><p>Student relevance.</p>",
-      "mins": "4 min read",
-      "featured": false
-    }},
-    {{
-      "cat": "Economy",
-      "catClass": "tag-world",
-      "time": "6h ago",
-      "title": "Third world story",
-      "summary": "3-4 sentence specific summary.",
-      "fullContent": "<p>Opening paragraph.</p><h4>Subheading</h4><p>Deeper explanation.</p><div class='highlight'>Key fact or stat.</div><h4>What This Means For You</h4><p>Student relevance.</p>",
-      "mins": "2 min read",
-      "featured": false
-    }}
+    {news(3, "Economy or world story based on ONE headline above")}
   ],
   "personal_stories": [
-    {{
-      "cat": "Personal Finance",
-      "catClass": "tag-personal",
-      "time": "Today",
-      "title": "Actionable personal finance topic for teens — must be different from recent ones",
-      "summary": "3-4 sentence practical summary a teen can act on.",
-      "fullContent": "<p>Opening paragraph.</p><h4>Subheading</h4><p>Deeper explanation with specific steps.</p><div class='highlight'>Key number or fact.</div><h4>Action Step</h4><p>One specific thing the student can do this week.</p>",
-      "mins": "5 min read",
-      "featured": false
-    }},
-    {{
-      "cat": "Personal Finance",
-      "catClass": "tag-personal",
-      "time": "Today",
-      "title": "Second personal finance topic — must be different from recent ones",
-      "summary": "3-4 sentence practical summary.",
-      "fullContent": "<p>Opening paragraph.</p><h4>Subheading</h4><p>Deeper explanation.</p><div class='highlight'>Key fact.</div><h4>Action Step</h4><p>Specific action item.</p>",
-      "mins": "4 min read",
-      "featured": false
-    }}
+    {personal(2)}
   ],
   "tech_stories": [
-    {{
-      "cat": "Tech",
-      "catClass": "tag-tech",
-      "time": "3h ago",
-      "title": "Tech or AI story from today's headlines",
-      "summary": "3-4 sentence specific summary.",
-      "fullContent": "<p>Opening paragraph.</p><h4>Subheading</h4><p>Deeper explanation.</p><div class='highlight'>Key fact or stat.</div><h4>What This Means For You</h4><p>Student relevance.</p>",
-      "mins": "3 min read",
-      "featured": false
-    }},
-    {{
-      "cat": "Tech",
-      "catClass": "tag-tech",
-      "time": "5h ago",
-      "title": "Second tech story",
-      "summary": "3-4 sentence specific summary.",
-      "fullContent": "<p>Opening paragraph.</p><h4>Subheading</h4><p>Deeper explanation.</p><div class='highlight'>Key fact or stat.</div><h4>What This Means For You</h4><p>Student relevance.</p>",
-      "mins": "3 min read",
-      "featured": false
-    }},
-    {{
-      "cat": "Tech",
-      "catClass": "tag-tech",
-      "time": "7h ago",
-      "title": "Third tech story",
-      "summary": "3-4 sentence specific summary.",
-      "fullContent": "<p>Opening paragraph.</p><h4>Subheading</h4><p>Deeper explanation.</p><div class='highlight'>Key fact or stat.</div><h4>What This Means For You</h4><p>Student relevance.</p>",
-      "mins": "2 min read",
-      "featured": false
-    }}
+    {news(3, "Tech or AI business story based on ONE headline above")}
   ],
   "word_of_day": {{
-    "word": "A financial term relevant to today's news — must not be a recently used word",
+    "word": "A financial term relevant to today's news, not recently used",
     "type": "noun / finance",
     "definition": "Clear 2-sentence definition a high schooler understands",
-    "example": "A realistic quote using the word in today's news context",
+    "example": "A realistic sentence using the word in today's news context",
     "tags": ["related", "terms", "here"]
   }},
   "quiz": {{
-    "question": "A specific multiple choice question about today's actual news stories — must not repeat recent questions",
+    "question": "Multiple-choice question about one of today's stories, not a repeat of recent ones",
     "options": [
-      {{"text": "A. Option one", "correct": false}},
-      {{"text": "B. Correct answer", "correct": true}},
-      {{"text": "C. Option three", "correct": false}},
-      {{"text": "D. Option four", "correct": false}}
+      {{"text": "A. ...", "correct": false}},
+      {{"text": "B. ...", "correct": true}},
+      {{"text": "C. ...", "correct": false}},
+      {{"text": "D. ...", "correct": false}}
     ],
-    "explanation": "2-sentence explanation of why the correct answer is right, referencing today's specific news"
+    "explanation": "2 sentences on why the correct answer is right"
   }},
   "explainer_strip": [
-    {{"term": "Today's Context", "def": "One key concept from today's specific news explained simply with a real number or name"}},
-    {{"term": "Why It Matters", "def": "Why today's specific news affects students personally — be concrete"}},
-    {{"term": "Key Number", "def": "One important specific number from today's actual news with full context"}},
-    {{"term": "Quick Tip", "def": "One actionable personal finance tip tied to today's specific theme"}}
+    {{"term": "Today's Context", "def": "One key concept from today's news, explained simply"}},
+    {{"term": "Why It Matters", "def": "Why today's news affects students personally"}},
+    {{"term": "Key Number", "def": "One number that appears in today's headlines, with context"}},
+    {{"term": "Quick Tip", "def": "One actionable personal finance tip tied to today's theme"}}
   ]
 }}
 
 Rules:
-- Write at an 8th-10th grade reading level
-- Explain every financial term the first time you use it
-- Always connect news to what it means for students lives, savings, or future
-- Be SPECIFIC — use real company names, real dollar amounts, real percentages from today's headlines
-- Sound like a smart older student, not a corporate newsletter
-- For fullContent: write real full article content, not placeholder text
-- IMPORTANT: catClass must use camelCase exactly as shown
-- IMPORTANT: Every story, quiz question, and word of the day must feel fresh and different from recent content
+- Every market, world, and tech story MUST be based on a different headline above, and its
+  "source_id" MUST be that headline's ID (for example "H4"). Personal finance stories use null.
+- Put the correct answer in a random position (A, B, C, or D), not always B. Exactly one is correct.
+- ACCURACY IS THE TOP PRIORITY. Only state a specific number (price, percentage, index level,
+  dollar amount) if it appears in the headline text above, or is a long-standing rule or fact
+  (e.g. a Roth IRA contribution limit). Never guess today's stock prices or index levels.
+  If you don't have a number, explain the idea without one.
+- Do not invent quotes, people, or events that are not in the headlines.
+- Write at an 8th-10th grade reading level and explain every financial term the first time.
+- Sound like a smart older student, not a corporate newsletter.
+- fullContent is real article HTML using only <p>, <h4>, <strong>, <em>, <ul>, <li>, and
+  <div class='highlight'>. No placeholder text.
 """
+
+
+def build_avoid_text(history):
+    lines = []
+    recent_q = [q for q in history.get("quiz_questions", [])[-7:] if q]
+    if recent_q:
+        lines.append("AVOID these recent quiz questions: " + " | ".join(recent_q))
+    recent_w = [w for w in history.get("words_of_day", [])[-14:] if w]
+    if recent_w:
+        lines.append("AVOID these recent words of the day: " + ", ".join(recent_w))
+    recent_s = [s for s in history.get("story_titles", [])[-15:] if s]
+    if recent_s:
+        lines.append("AVOID repeating these recent story angles: " + " | ".join(recent_s))
+    return "\n".join(lines)
+
+
+# ── VALIDATION ───────────────────────────────────────────────────────────────
+
+ALLOWED_TAGS = {"p", "h4", "strong", "em", "b", "i", "ul", "ol", "li", "div", "br"}
+
+
+def sanitize_html(html):
+    """The site inserts fullContent as HTML, so strip anything that could run code."""
+    html = re.sub(r"<(script|style|iframe|object|embed)[\s\S]*?</\1\s*>", "", html, flags=re.I)
+
+    def fix_tag(m):
+        closing, name = m.group(1), m.group(2).lower()
+        if name not in ALLOWED_TAGS:
+            return ""
+        if name == "div" and not closing and "highlight" in m.group(0):
+            return "<div class='highlight'>"
+        return f"<{closing}{name}>"
+
+    return re.sub(r"<(/?)([a-zA-Z0-9]+)[^>]*>", fix_tag, html)
+
+
+class InvalidContent(Exception):
+    pass
+
+
+def require(cond, msg):
+    if not cond:
+        raise InvalidContent(msg)
+
+
+def is_text(v, min_len=1):
+    return isinstance(v, str) and len(v.strip()) >= min_len
+
+
+def validate_and_finish(data, headlines):
+    """Check the model's JSON has everything the site needs, then attach real sources."""
+    by_id = {h["id"]: h for h in headlines}
+    require(isinstance(data, dict), "response is not a JSON object")
+
+    used_sources = set()
+    for section, (cat, cat_class) in ALL_SECTIONS.items():
+        stories = data.get(section)
+        require(isinstance(stories, list) and len(stories) >= 1, f"{section} missing or empty")
+        for i, s in enumerate(stories):
+            where = f"{section}[{i}]"
+            require(isinstance(s, dict), f"{where} is not an object")
+            require(is_text(s.get("title"), 10), f"{where}.title missing")
+            require(is_text(s.get("summary"), 40), f"{where}.summary missing")
+            require(is_text(s.get("fullContent"), 100), f"{where}.fullContent missing")
+            # Don't trust the model with display fields; set them ourselves.
+            s["cat"] = s.get("cat") if section == "world_stories" and s.get("cat") in ("Economy", "Global") else cat
+            s["catClass"] = cat_class
+            s["mins"] = s.get("mins") if is_text(s.get("mins")) else "3 min read"
+            s["featured"] = section == "market_stories" and i == 0
+            s["fullContent"] = sanitize_html(s["fullContent"])
+            s.pop("time", None)
+            if section in NEWS_SECTIONS:
+                src = by_id.get(str(s.get("source_id", "")).strip())
+                require(src is not None, f"{where} has no valid source_id ({s.get('source_id')!r})")
+                used_sources.add(src["id"])
+                s["source"] = {k: src[k] for k in ("source", "title", "url", "published")}
+            else:
+                s["source"] = None
+            s.pop("source_id", None)
+
+    news_count = sum(len(data[sec]) for sec in NEWS_SECTIONS)
+    if len(used_sources) < news_count:
+        print(f"::warning::{news_count} news stories share only {len(used_sources)} headlines.", flush=True)
+
+    bn = data.get("breaking_news")
+    require(isinstance(bn, dict) and is_text(bn.get("text"), 15), "breaking_news.text missing")
+    src = by_id.get(str(bn.get("source_id", "")).strip())
+    data["breaking_news"] = {
+        "text": bn["text"].strip(),
+        "source": {k: src[k] for k in ("source", "title", "url", "published")} if src else None,
+    }
+
+    w = data.get("word_of_day")
+    require(isinstance(w, dict) and all(is_text(w.get(k)) for k in ("word", "definition", "example")),
+            "word_of_day incomplete")
+    w.setdefault("type", "noun / finance")
+    w["tags"] = [t for t in w.get("tags", []) if is_text(t)][:6]
+
+    q = data.get("quiz")
+    require(isinstance(q, dict) and is_text(q.get("question"), 10), "quiz.question missing")
+    opts = q.get("options")
+    require(isinstance(opts, list) and len(opts) == 4, "quiz needs exactly 4 options")
+    require(all(isinstance(o, dict) and is_text(o.get("text")) for o in opts), "quiz option missing text")
+    require(sum(1 for o in opts if o.get("correct") is True) == 1, "quiz needs exactly one correct answer")
+    require(is_text(q.get("explanation"), 10), "quiz.explanation missing")
+
+    strip = data.get("explainer_strip")
+    require(isinstance(strip, list) and len(strip) >= 4, "explainer_strip needs 4 items")
+    for item in strip:
+        require(isinstance(item, dict) and is_text(item.get("term")) and is_text(item.get("def")),
+                "explainer_strip item incomplete")
+        item["def"] = sanitize_html(item["def"])
+    data["explainer_strip"] = strip[:4]
+
+    # Fields we control, not the model.
+    data["date"] = TODAY
+    data["date_iso"] = TODAY_ISO
+    data["generated_at"] = NOW_UTC.isoformat(timespec="seconds")
+    data["model"] = GROQ_MODEL
+    data["headline_count"] = len(headlines)
+    return data
+
+
+# ── GROQ ─────────────────────────────────────────────────────────────────────
+
+def generate(prompt, headlines):
+    from groq import Groq  # imported here so the rest of the file is testable without it
+
+    key = os.environ.get("GROQ_API_KEY", "").strip()
+    if not key:
+        fail("GROQ_API_KEY is not set.")
+    client = Groq(api_key=key)
+
+    last_error = None
+    for attempt in range(1, GROQ_ATTEMPTS + 1):
+        try:
+            log(f"Calling Groq ({GROQ_MODEL}), attempt {attempt}/{GROQ_ATTEMPTS}...")
+            response = client.chat.completions.create(
+                model=GROQ_MODEL,
+                messages=[{"role": "user", "content": prompt}],
+                temperature=0.8,
+                # gpt-oss is a reasoning model: its hidden "thinking" tokens count
+                # against this limit too, so it needs more room than llama did.
+                max_completion_tokens=16000,
+                # JSON mode: Groq guarantees syntactically valid JSON back.
+                response_format={"type": "json_object"},
+            )
+            raw = (response.choices[0].message.content or "").strip()
+            raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw)
+            return validate_and_finish(json.loads(raw), headlines)
+        except InvalidContent as e:
+            last_error = f"model returned incomplete content: {e}"
+        except json.JSONDecodeError as e:
+            last_error = f"model returned invalid JSON: {e}"
+        except Exception as e:  # network errors, rate limits, decommissioned model...
+            last_error = f"{type(e).__name__}: {e}"
+            if "decommissioned" in str(e) or "model_not_found" in str(e):
+                fail(f"Groq model '{GROQ_MODEL}' is no longer available. Set the GROQ_MODEL "
+                     f"repository variable to a current model. Details: {e}")
+        print(f"::warning::Attempt {attempt} failed - {last_error}", flush=True)
+        if attempt < GROQ_ATTEMPTS:
+            time.sleep(10 * attempt)
+    fail(f"All {GROQ_ATTEMPTS} Groq attempts failed. Last error: {last_error}. "
+         f"content.json was NOT changed.")
 
 
 # ── MAIN ─────────────────────────────────────────────────────────────────────
 
+def add_market_snapshot(data):
+    """Markets data is a bonus: if it fails, the stories still publish."""
+    try:
+        import market_data
+        snap = market_data.build_snapshot()
+    except Exception as e:
+        print(f"::warning::Market snapshot failed, keeping previous one: {e}", flush=True)
+        snap = None
+    if not snap or not snap.get("instruments"):
+        # Keep the last good snapshot (with its real, older timestamp) rather than nothing.
+        try:
+            with open(CONTENT_FILE, encoding="utf-8") as f:
+                snap = json.load(f).get("markets")
+        except Exception:
+            snap = None
+    if snap:
+        data["markets"] = snap
+
+
 def update():
-    print(f"Generating content for {TODAY}...")
-
+    log(f"Generating The Bull Brief for {TODAY}")
     headlines = get_real_headlines()
-    print(f"\nHeadlines fetched:\n{headlines}\n")
-
     history = load_history()
-    avoid_lines = []
-    if history["quiz_questions"]:
-        recent_q = [q for q in history["quiz_questions"][-7:] if q]
-        if recent_q:
-            avoid_lines.append(f"AVOID these recent quiz questions (do not repeat or closely resemble them): {' | '.join(recent_q)}")
-    if history["words_of_day"]:
-        recent_w = [w for w in history["words_of_day"][-14:] if w]
-        if recent_w:
-            avoid_lines.append(f"AVOID these recent words of the day (pick something completely different): {', '.join(recent_w)}")
-    if history["story_titles"]:
-        recent_s = [s for s in history["story_titles"][-15:] if s]
-        if recent_s:
-            avoid_lines.append(f"AVOID topics similar to these recent story titles: {' | '.join(recent_s)}")
-    avoid_text = "\n".join(avoid_lines) if avoid_lines else ""
+    prompt = build_prompt(headlines, build_avoid_text(history))
+    data = generate(prompt, headlines)
+    add_market_snapshot(data)
 
-    prompt = BASE_PROMPT.format(
-        TODAY=TODAY,
-        HEADLINES=headlines,
-        AVOID_TEXT=avoid_text
-    )
+    # Only now, with a complete and valid brief in hand, touch the files.
+    write_json(CONTENT_FILE, data)
+    write_json(HISTORY_FILE, updated_history(data))
+    write_json(os.path.join("archive", f"{TODAY_ISO}.json"), data)
 
-    print(f"Using Groq model: {GROQ_MODEL}")
-    response = client.chat.completions.create(
-        model=GROQ_MODEL,
-        messages=[{"role": "user", "content": prompt}],
-        temperature=0.8,
-        # gpt-oss is a reasoning model: its hidden "thinking" tokens count
-        # against this limit too, so it needs more room than llama did.
-        max_completion_tokens=16000,
-        # JSON mode: Groq guarantees syntactically valid JSON back.
-        response_format={"type": "json_object"},
-    )
-
-    raw = response.choices[0].message.content.strip()
-    raw = re.sub(r'^```json\s*', '', raw)
-    raw = re.sub(r'\s*```$', '', raw)
-
-    data = json.loads(raw)
-
-    with open("content.json", "w") as f:
-        json.dump(data, f, indent=2)
-
-    save_history(data)
-
-    print(f"Done! content.json written for {TODAY}")
-    print(f"Word of the day: {data.get('word_of_day', {}).get('word', 'N/A')}")
-    print(f"Quiz: {data.get('quiz', {}).get('question', 'N/A')[:80]}...")
+    log(f"Done! content.json written for {TODAY}")
+    log(f"  Word of the day: {data['word_of_day']['word']}")
+    log(f"  Quiz: {data['quiz']['question'][:80]}")
+    log(f"  Market snapshot: {'yes' if data.get('markets') else 'none'}")
 
 
 if __name__ == "__main__":
