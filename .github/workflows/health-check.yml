@@ -1,0 +1,59 @@
+# .github/workflows/health-check.yml
+# Every weekday ~2.5h after the daily run, plus weekly on Sunday:
+# pings every outside service (Groq model list, RSS feeds, Finnhub, CoinGecko,
+# ECB rates, Brevo, Google Fonts) and checks the live brief isn't stale.
+# Any failure turns the run red and opens/updates a "Health check failed" issue,
+# which GitHub emails to the repo owner.
+name: Health Check
+on:
+  schedule:
+    - cron: '0 16 * * 1-5'   # weekdays 16:00 UTC (after the 13:30 daily run)
+    - cron: '0 17 * * 0'     # Sundays: catch dependency breakage before Monday
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+  actions: read
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+      - name: Run health check
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: python scripts/health_check.py
+      - name: Check the last daily run didn't fail
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          LAST=$(gh run list --workflow daily-update.yml --limit 1 --json conclusion,createdAt,url \
+                 --jq '.[0] | "\(.conclusion) \(.createdAt) \(.url)"')
+          echo "Last daily run: $LAST"
+          case "$LAST" in
+            failure*|cancelled*|timed_out*) echo "::error::Last daily run did not succeed: $LAST"; exit 1;;
+          esac
+      - name: Open an issue if anything failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="Health check failed"
+          EXISTING=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body "Failed again on $(date -u +%F): $RUN_URL"
+          else
+            gh issue create --title "$TITLE" --body "Something The Bull Brief depends on is broken or stale.
+
+          See the summary table on the run page for which check failed: $RUN_URL
+
+          Close this issue once the health check passes again."
+          fi
