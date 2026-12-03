@@ -16,7 +16,7 @@ import json
 import os
 import re
 
-SITE = "https://dhamedian.github.io/The-Bull-Brief/"
+SITE = "https://thebullbrief.pages.dev/"
 SECTIONS = ["market_stories", "world_stories", "tech_stories", "personal_stories"]
 ROOT = os.path.dirname(os.path.abspath(__file__))
 

@@ -5,7 +5,7 @@ analytics can tell you which post actually brought people in. Always lowercase, 
 hyphens, never spaces. If a value isn't in these tables, add it here first, then use it.
 
 ```
-https://dhamedian.github.io/The-Bull-Brief/?utm_source=SOURCE&utm_medium=MEDIUM&utm_campaign=CAMPAIGN
+https://thebullbrief.pages.dev/?utm_source=SOURCE&utm_medium=MEDIUM&utm_campaign=CAMPAIGN
 ```
 
 Optional fourth tag `utm_content=` tells apart two links in the same campaign
@@ -48,11 +48,11 @@ Optional fourth tag `utm_content=` tells apart two links in the same campaign
 
 ```
 Reddit post in r/teenagers:
-https://dhamedian.github.io/The-Bull-Brief/?utm_source=reddit&utm_medium=community&utm_campaign=launch&utm_content=r-teenagers
+https://thebullbrief.pages.dev/?utm_source=reddit&utm_medium=community&utm_campaign=launch&utm_content=r-teenagers
 
 Your LinkedIn post:
-https://dhamedian.github.io/The-Bull-Brief/?utm_source=linkedin&utm_medium=social&utm_campaign=launch
+https://thebullbrief.pages.dev/?utm_source=linkedin&utm_medium=social&utm_campaign=launch
 
 Flyer QR code at school:
-https://dhamedian.github.io/The-Bull-Brief/?utm_source=qr&utm_medium=print&utm_campaign=launch&utm_content=library-flyer
+https://thebullbrief.pages.dev/?utm_source=qr&utm_medium=print&utm_campaign=launch&utm_content=library-flyer
 ```

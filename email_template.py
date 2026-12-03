@@ -9,7 +9,7 @@ scripts/send_email.py) only has to pass one ready-made field to Brevo.
 import html
 import re
 
-SITE = "https://dhamedian.github.io/The-Bull-Brief/"
+SITE = "https://thebullbrief.pages.dev/"
 UTM = "utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief"
 FONT = "font-family:Arial,Helvetica,sans-serif;"
 ACCENT = "#00a375"

@@ -41,7 +41,7 @@ Built-in honesty guards (in code, not just the prompt):
      (remake them with `python scripts/make_social_images.py`)
    - Bio (the disclosure that this is automated):
      *Automated daily feed of The Bull Brief: real financial news explained for high schoolers.
-     Free newsletter: dhamedian.github.io/The-Bull-Brief · Built by a high school student · Not financial advice*
+     Free newsletter: thebullbrief.pages.dev · Built by a high school student · Not financial advice*
 3. **Settings → Privacy and security → App passwords → Add App Password** → name `github-actions`
    → copy it. (An app password can post but can't change the account's password or settings.)
 4. GitHub repo → Settings → Secrets and variables → Actions:

@@ -6,10 +6,10 @@ main = "src/index.js"
 compatibility_date = "2026-12-01"
 
 [vars]
-ALLOWED_ORIGINS = "https://dhamedian.github.io"
+ALLOWED_ORIGINS = "https://dhamedian.github.io,https://thebullbrief.pages.dev"
 BREVO_LIST_ID = "2"
 # BREVO_DOI_TEMPLATE_ID = ""   # uncomment + set to turn on double opt-in
-# DOI_REDIRECT_URL = "https://dhamedian.github.io/The-Bull-Brief/?confirmed=1"
+# DOI_REDIRECT_URL = "https://thebullbrief.pages.dev/?confirmed=1"
 
 # Daily email: tries several times each weekday morning (UTC) after the 10:30 UTC
 # GitHub run. Sends only once per day (see dailyEmail in src/index.js).

@@ -102,7 +102,7 @@ redo Step 3. "model ... no longer available" → Groq retired another model; go 
 https://console.groq.com/docs/deprecations, pick the recommended replacement, then repo →
 Settings → Secrets and variables → Actions → **Variables** tab → New variable `GROQ_MODEL`.
 
-5. Wait ~1 more minute for GitHub Pages, then open https://dhamedian.github.io/The-Bull-Brief/
+5. Wait ~1 more minute for GitHub Pages, then open https://thebullbrief.pages.dev/
    and hard-refresh (Ctrl+Shift+R). Check:
    - the date under the logo is today's, and there's **no** yellow "this is the brief from…" box
    - every story card opens and has real text plus a "Source:" link; nothing says `undefined`

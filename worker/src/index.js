@@ -32,7 +32,7 @@
  * secret GITHUB_TOKEN (fine-grained token, this repo only, "Actions: Read and write").
  */
 
-const SITE = "https://dhamedian.github.io/The-Bull-Brief/";
+const SITE = "https://thebullbrief.pages.dev/";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 

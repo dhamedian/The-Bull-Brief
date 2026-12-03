@@ -8,7 +8,7 @@ automated pipeline reads that day's real financial headlines, has an LLM explain
 plain English (with a word of the day and a quiz), snapshots real market data, publishes
 it to the website and emails it to subscribers.
 
-**Live site:** https://dhamedian.github.io/The-Bull-Brief/
+**Live site:** https://thebullbrief.pages.dev/
 
 Built and maintained by a high school student. Total running cost: **$0** (all free tiers).
 

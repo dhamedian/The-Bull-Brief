@@ -20,7 +20,7 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 PDS = "https://bsky.social/xrpc"
-SITE = "https://dhamedian.github.io/The-Bull-Brief/"
+SITE = "https://thebullbrief.pages.dev/"
 UTM = "utm_source=bluesky&utm_medium=social&utm_campaign=daily-brief"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CARD_IMAGE = os.path.join(ROOT, "og-image.png")   # 1200x630, shown on the link card
