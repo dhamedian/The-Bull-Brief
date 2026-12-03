@@ -266,7 +266,10 @@ Rules:
   dollar amount) if it appears in the headline text above, or is a long-standing rule or fact
   (e.g. a Roth IRA contribution limit). Never guess today's stock prices or index levels.
   If you don't have a number, explain the idea without one.
-- Do not invent quotes, people, or events that are not in the headlines.
+- Do not invent quotes, people, or events that are not in the headlines. Only name a person
+  (analyst, executive, official) if their full name is in that headline's text, and never
+  turn a company or firm name into a person ("Rosenblatt analyst" is fine; "Michael
+  Rosenblatt" is invented). Every name and quote is checked against the source by code.
 - Write at an 8th-10th grade reading level and explain every financial term the first time.
 - Sound like a smart older student, not a corporate newsletter.
 - fullContent is real article HTML using only <p>, <h4>, <strong>, <em>, <ul>, <li>, and
@@ -435,10 +438,189 @@ def grounding_report(data, headlines):
                     flagged.append({"story": s["title"], "figure": tok.strip()})
     for f in flagged:
         print(f"::warning::Unverified figure in \"{f['story'][:60]}\": {f['figure']}", flush=True)
+    names = (data.get("grounding") or {}).get("names")
     data["grounding"] = {"checked_at": NOW_UTC.isoformat(timespec="seconds"),
                          "unverified_count": len(flagged), "unverified": flagged[:40]}
+    if names is not None:
+        data["grounding"]["names"] = names
     return flagged
 
+
+# ── D2b: NAME + QUOTE GROUNDING ──────────────────────────────────────────────
+# The numbers check can't see invented PEOPLE. On Dec 2 the model turned the research
+# firm "Rosenblatt" into an analyst called "Michael Rosenblatt". So every multi-word
+# name and every quote in a news story must be backed by that story's own source
+# headline (title + description). Unsupported ones get one targeted rewrite; a news
+# story that still has them is dropped rather than published.
+
+# People are the dangerous case: an invented analyst or spokesperson reads as fact.
+# A "person" is 2-3 capitalized words right after a role word ("analyst Michael
+# Rosenblatt", "CEO Jensen Huang") or right before a speech verb ("... Gu said").
+# Every word of that name must appear in the story's source. Quotes of 4+ words
+# must appear in the source verbatim. (Well-known background facts like "Google's
+# Waymo" are left alone: they're usually right, and flagging them is mostly noise.)
+ROLE_WORDS = set("""analyst analysts economist economists strategist ceo cfo cto coo chief executive president
+founder co-founder chairman chairwoman chair director secretary senator sen. representative rep. governor gov.
+mayor spokesperson spokesman spokeswoman investor manager professor minister officer head partner trader
+expert researcher reporter commissioner treasurer adviser advisor""".split())
+SPEECH_WORDS = set("""said says believes believed told predicts predicted argues argued warns warned thinks thought
+expects expected noted explained added wrote claims claimed stated estimates estimated forecasts forecast""".split())
+ORG_WORDS = set("""reserve bank banks street journal times post department commission agency office board
+committee council inc corp corporation co company group holdings association institute university college
+fund funds index exchange administration congress senate house court ministry government capital securities
+partners research news network""".split())
+NAME_TOKEN_RE = re.compile(r"^[A-Z][a-zA-Z'’-]+$")
+
+
+def _person_names(text):
+    toks = re.findall(r"[\w'’.&-]+|[^\w\s]", text)
+    found, i = [], 0
+    while i < len(toks):
+        j = i
+        while j < len(toks) and NAME_TOKEN_RE.match(re.sub(r"(['’]s)$", "", toks[j])) and len(toks[j]) > 1:
+            j += 1
+        if j - i >= 2:  # a run of capitalized words: toks[i:j]
+            run = [re.sub(r"(['’]s)$", "", t) for t in toks[i:j]]
+            roles = [k for k, t in enumerate(run) if t.lower() in ROLE_WORDS]
+            after_role = bool(roles)
+            if roles:  # "Nvidia CEO Jensen Huang" / "Representative Ro Khanna" -> the name after the role
+                run = run[roles[-1] + 1:]
+            prev = toks[i - 1].lower() if i else ""
+            nxt = toks[j].lower() if j < len(toks) else ""
+            is_org = run and (run[0].lower() in ("the", "a", "an") or any(w.lower() in ORG_WORDS for w in run))
+            if 2 <= len(run) <= 3 and not is_org and (after_role or prev in ROLE_WORDS or nxt in SPEECH_WORDS):
+                found.append(" ".join(run))
+        i = max(j, i + 1)
+    return found
+
+
+QUOTE_RE = re.compile(r"[“\"]([^”\"]{12,300})[”\"]")
+
+
+def _words(text):
+    return {re.sub(r"(['’]s)$", "", w.lower().strip(".,;:!?()[]")) for w in re.split(r"[\s/—–-]+", text) if w}
+
+
+def _story_text(s):
+    """Summary + body; headings aren't claims, and the Title Case title adds only noise."""
+    html_ = re.sub(r"<h4>.*?</h4>", " ", s.get("fullContent", ""), flags=re.S)
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s.get("summary", "") + " " + html_))
+
+
+def _evidence(s, by_url, markets):
+    src = by_url.get((s.get("source") or {}).get("url"))
+    text = (src["title"] + " " + src["description"]) if src else ""
+    names = " ".join(str(i.get("name", "")) + " " + str(i.get("symbol", "")) for i in markets)
+    return text, _words(text + " " + names)
+
+
+def names_report(data, headlines):
+    """Return [{section, index, story, item, kind}] for unsupported names/quotes in news stories."""
+    by_url = {h["url"]: h for h in headlines}
+    m = data.get("markets") or {}
+    markets = (m.get("instruments") or []) + (m.get("watchlist") or [])
+    flagged = []
+    for section in NEWS_SECTIONS:
+        for i, s in enumerate(data.get(section, [])):
+            ev_text, ev_words = _evidence(s, by_url, markets)
+            text = _story_text(s)
+            for name in set(_person_names(text)):
+                if any(w not in ev_words for w in _words(name)):
+                    flagged.append({"section": section, "index": i, "story": s["title"], "item": name, "kind": "person"})
+            norm_ev = re.sub(r"\W+", " ", ev_text.lower())
+            for q in QUOTE_RE.findall(text):
+                if len(q.split()) >= 4 and re.sub(r"\W+", " ", q.lower()).strip() not in norm_ev:
+                    flagged.append({"section": section, "index": i, "story": s["title"], "item": q, "kind": "quote"})
+    return flagged
+
+
+NAMES_FIX_PROMPT = """You are the fact-checker of "The Bull Brief", a finance newsletter for US high
+school students. The story below names people/organizations or quotes words that do NOT appear
+in its only source, the headline below. Rewrite the story so it no longer contains any of the
+listed items: drop the name (e.g. "an analyst at Rosenblatt Securities" becomes "an analyst"
+only if the firm is in the source, otherwise "analysts"), or turn a quote into a plain summary
+of what the source says. Do not add any new names, quotes, or numbers. Keep the topic, length,
+structure, and HTML rules (only <p>, <h4>, <strong>, <em>, <ul>, <ol>, <li>, <div class='highlight'>).
+
+SOURCE HEADLINE:
+{source}
+
+REMOVE THESE (not in the source):
+{items}
+
+STORY (JSON):
+{story}
+
+Return JSON: {{"title": "...", "summary": "...", "fullContent": "..."}}"""
+
+
+def _groq_json(client, prompt, max_tokens=3000, wait_first=True):
+    """One Groq JSON call that waits out the free tier's per-minute token limit."""
+    for attempt in range(3):
+        if wait_first or attempt:
+            time.sleep(61)
+        try:
+            resp = client.chat.completions.create(
+                model=GROQ_MODEL, messages=[{"role": "user", "content": prompt}], temperature=0.2,
+                max_completion_tokens=max_tokens, response_format={"type": "json_object"})
+            return json.loads(resp.choices[0].message.content or "{}")
+        except Exception as e:
+            if not any(k in str(e) for k in ("rate_limit", "413", "429")):
+                print(f"::warning::Fact-check call failed: {e}", flush=True)
+                return None
+    return None
+
+
+def enforce_names(data, headlines, client=None):
+    """Find unsupported names/quotes, ask Groq to fix those stories, drop what still fails."""
+    flagged = names_report(data, headlines)
+    fixed = dropped = 0
+    if flagged:
+        for f in flagged:
+            print(f"::warning::Unsupported {f['kind']} in \"{f['story'][:60]}\": {f['item'][:80]}", flush=True)
+        by_url = {h["url"]: h for h in headlines}
+        try:
+            if client is None:
+                from groq import Groq
+                client = Groq(api_key=os.environ["GROQ_API_KEY"])
+        except Exception as e:
+            print(f"::warning::Fact-check fixes skipped: {e}", flush=True)
+            client = None
+        stories = sorted({(f["section"], f["index"]) for f in flagged})
+        for n, (section, idx) in enumerate(stories):
+            if client is None:
+                break
+            s = data[section][idx]
+            src = by_url.get((s.get("source") or {}).get("url"))
+            items = [f["item"] for f in flagged if (f["section"], f["index"]) == (section, idx)]
+            log(f"Fact-check: rewriting \"{s['title'][:60]}\" without {items}")
+            r = _groq_json(client, NAMES_FIX_PROMPT.format(
+                source=(src["title"] + " - " + src["description"]) if src else "(none)",
+                items="\n".join(f"- {i}" for i in items),
+                story=json.dumps({k: s[k] for k in ("title", "summary", "fullContent")}, ensure_ascii=False)),
+                wait_first=True)
+            if (isinstance(r, dict) and is_text(r.get("title"), 10) and is_text(r.get("summary"), 40)
+                    and is_text(r.get("fullContent"), 100) and len(r["fullContent"]) >= 0.5 * len(s["fullContent"])):
+                s["title"], s["summary"] = r["title"].strip(), r["summary"].strip()
+                s["fullContent"] = sanitize_html(r["fullContent"])
+        # Anything still unsupported: drop the story (keep at least one per section).
+        still = names_report(data, headlines)
+        fixed = len(set(stories) - {(f["section"], f["index"]) for f in still})
+        for section in NEWS_SECTIONS:
+            bad = sorted({f["index"] for f in still if f["section"] == section}, reverse=True)
+            for idx in bad:
+                if len(data[section]) > 1:
+                    gone = data[section].pop(idx)
+                    dropped += 1
+                    print(f"::warning::Dropped \"{gone['title'][:60]}\": still had unsupported names/quotes.",
+                          flush=True)
+            for i, s in enumerate(data[section]):
+                s["featured"] = section == "market_stories" and i == 0
+        flagged = names_report(data, headlines)
+    data.setdefault("grounding", {})["names"] = {
+        "fixed_stories": fixed, "dropped_stories": dropped,
+        "unverified": [{"story": f["story"], "item": f["item"], "kind": f["kind"]} for f in flagged][:20]}
+    return data
 
 # ── GROQ ─────────────────────────────────────────────────────────────────────
 
@@ -532,7 +714,7 @@ school students. Below are today's draft stories and the real headlines they wer
 Improve each story's title, summary, and fullContent:
 - Clarity and an 8th-10th grade reading level. Short sentences. Define jargon once.
 - Factual coherence: nothing may contradict its source headline. Remove any claim, quote,
-  person, or event that is not supported by the headlines.
+  person, or event that is not supported by the headlines. Never add a person's name or a quote.
 - REMOVE every figure listed under UNVERIFIED FIGURES (rephrase without the number),
   and do not add any new numbers.
 - Keep the same HTML rules: only <p>, <h4>, <strong>, <em>, <ul>, <li>, <div class='highlight'>.
@@ -628,7 +810,8 @@ def update():
     add_market_snapshot(data)
     grounding_report(data, headlines)   # D2: find numbers not backed by a source...
     critique(data, headlines)           # D4: ...an editor pass tightens and removes them
-    grounding_report(data, headlines)   # re-check what's left after the edit
+    enforce_names(data, headlines)      # D2b: no invented people or quotes (fix, else drop)
+    grounding_report(data, headlines)   # final numbers check on what will be published
     try:
         import build_pages
         build_pages.assign_permalinks(data)
