@@ -6,7 +6,95 @@
   <atom:link href="https://thebullbrief.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Daily finance news explained for high school students. AI-written from real headlines.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 03 Dec 2026 06:34:15 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 12:48:29 +0000</lastBuildDate>
+  <item>
+    <title>Stocks Calm After AI Scare, Bonds Remain Stressed</title>
+    <link>https://thebullbrief.pages.dev/story/2026-12-03/stocks-calm-after-ai-scare-bonds-remain-stressed.html</link>
+    <guid isPermaLink="true">https://thebullbrief.pages.dev/story/2026-12-03/stocks-calm-after-ai-scare-bonds-remain-stressed.html</guid>
+    <pubDate>Thu, 03 Dec 2026 12:45:00 +0000</pubDate>
+    <category>Markets</category>
+    <description>Stocks have steadied after November’s AI worries. Bond yields are still high, showing market nerves. Analysts say credit markets must stay calm or the Fed could act harshly. High bond yields can raise loan rates for cars or school.</description>
+  </item>
+  <item>
+    <title>Snowflake Stock Rises on Strong Sales Outlook</title>
+    <link>https://thebullbrief.pages.dev/story/2026-12-03/snowflake-stock-rises-on-strong-sales-outlook.html</link>
+    <guid isPermaLink="true">https://thebullbrief.pages.dev/story/2026-12-03/snowflake-stock-rises-on-strong-sales-outlook.html</guid>
+    <pubDate>Thu, 03 Dec 2026 12:45:00 +0000</pubDate>
+    <category>Markets</category>
+    <description>Snowflake lifted its share price after giving a very strong sales forecast, even though earnings fell short. Product‑revenue grew for a fourth quarter in a row. The growth shows demand for cloud data services.</description>
+  </item>
+  <item>
+    <title>Salesforce Shares Drop After Weak Outlook</title>
+    <link>https://thebullbrief.pages.dev/story/2026-12-03/salesforce-shares-drop-after-weak-outlook.html</link>
+    <guid isPermaLink="true">https://thebullbrief.pages.dev/story/2026-12-03/salesforce-shares-drop-after-weak-outlook.html</guid>
+    <pubDate>Thu, 03 Dec 2026 12:45:00 +0000</pubDate>
+    <category>Markets</category>
+    <description>Salesforce’s stock fell sharply after the company warned that next‑quarter sales will be lighter than expected. Investors worry the slowdown could hurt the tech sector’s momentum.</description>
+  </item>
+  <item>
+    <title>Lockheed Martin unveils cheaper long‑range strike missile</title>
+    <link>https://thebullbrief.pages.dev/story/2026-12-03/lockheed-martin-unveils-cheaper-long-range-strike-missile.html</link>
+    <guid isPermaLink="true">https://thebullbrief.pages.dev/story/2026-12-03/lockheed-martin-unveils-cheaper-long-range-strike-missile.html</guid>
+    <pubDate>Thu, 03 Dec 2026 12:45:00 +0000</pubDate>
+    <category>Economy</category>
+    <description>Lockheed Martin announced a new long‑range strike missile that costs far less than its predecessor. The weapon can launch from ground, air, or sea platforms. The move reflects growing demand for defense equipment.</description>
+  </item>
+  <item>
+    <title>Russia urges diplomats to leave Kyiv after embassy attacks</title>
+    <link>https://thebullbrief.pages.dev/story/2026-12-03/russia-urges-diplomats-to-leave-kyiv-after-embassy-attacks.html</link>
+    <guid isPermaLink="true">https://thebullbrief.pages.dev/story/2026-12-03/russia-urges-diplomats-to-leave-kyiv-after-embassy-attacks.html</guid>
+    <pubDate>Thu, 03 Dec 2026 12:45:00 +0000</pubDate>
+    <category>Economy</category>
+    <description>Russia asked foreign diplomats to evacuate Kyiv after strikes damaged the German embassy and the UK envoy’s residence. The request adds tension to an already volatile region. Understanding diplomatic risk helps you see how world events can influence markets.</description>
+  </item>
+  <item>
+    <title>U.S. lawmakers consider ban on Chinese automakers</title>
+    <link>https://thebullbrief.pages.dev/story/2026-12-03/u-s-lawmakers-consider-ban-on-chinese-automakers.html</link>
+    <guid isPermaLink="true">https://thebullbrief.pages.dev/story/2026-12-03/u-s-lawmakers-consider-ban-on-chinese-automakers.html</guid>
+    <pubDate>Thu, 03 Dec 2026 12:45:00 +0000</pubDate>
+    <category>Economy</category>
+    <description>Congress is set to vote on a bill that would block Chinese car makers from selling in the United States. The proposal reflects rising trade tensions with China. Knowing about trade policy can help you anticipate changes in the auto industry.</description>
+  </item>
+  <item>
+    <title>Nvidia chips trained AI for a Chinese satellite, later used by Iran against U.S. bases</title>
+    <link>https://thebullbrief.pages.dev/story/2026-12-03/nvidia-chips-trained-ai-for-a-chinese-satellite-later-used-b.html</link>
+    <guid isPermaLink="true">https://thebullbrief.pages.dev/story/2026-12-03/nvidia-chips-trained-ai-for-a-chinese-satellite-later-used-b.html</guid>
+    <pubDate>Thu, 03 Dec 2026 12:45:00 +0000</pubDate>
+    <category>Tech</category>
+    <description>Documents show Nvidia GPUs were used to teach an AI system on a Chinese satellite. Iran later used that satellite to target U.S. military bases. The case shows how powerful chips can serve both civilian and military purposes.</description>
+  </item>
+  <item>
+    <title>Tech giants call for post‑quantum encryption after NSA warning</title>
+    <link>https://thebullbrief.pages.dev/story/2026-12-03/tech-giants-call-for-post-quantum-encryption-after-nsa-warni.html</link>
+    <guid isPermaLink="true">https://thebullbrief.pages.dev/story/2026-12-03/tech-giants-call-for-post-quantum-encryption-after-nsa-warni.html</guid>
+    <pubDate>Thu, 03 Dec 2026 12:45:00 +0000</pubDate>
+    <category>Tech</category>
+    <description>Major tech firms asked companies to adopt encryption that can resist quantum computers. They made the appeal after the NSA warned that future quantum attacks could break today’s codes. Stronger encryption helps keep personal data safe.</description>
+  </item>
+  <item>
+    <title>Nvidia CEO Jensen Huang rejects claims of chip diversion to China</title>
+    <link>https://thebullbrief.pages.dev/story/2026-12-03/nvidia-ceo-jensen-huang-rejects-claims-of-chip-diversion-to.html</link>
+    <guid isPermaLink="true">https://thebullbrief.pages.dev/story/2026-12-03/nvidia-ceo-jensen-huang-rejects-claims-of-chip-diversion-to.html</guid>
+    <pubDate>Thu, 03 Dec 2026 12:45:00 +0000</pubDate>
+    <category>Tech</category>
+    <description>At a Senate hearing, Jensen Huang said he never believed the partner Megaspeed was sending chips to China. He called the accusations unfounded. The hearing reflects ongoing U.S.–China tensions over tech exports.</description>
+  </item>
+  <item>
+    <title>Use the 50/30/20 Rule to Build a Simple Monthly Budget</title>
+    <link>https://thebullbrief.pages.dev/story/2026-12-03/use-the-50-30-20-rule-to-build-a-simple-monthly-budget.html</link>
+    <guid isPermaLink="true">https://thebullbrief.pages.dev/story/2026-12-03/use-the-50-30-20-rule-to-build-a-simple-monthly-budget.html</guid>
+    <pubDate>Thu, 03 Dec 2026 12:45:00 +0000</pubDate>
+    <category>Personal Finance</category>
+    <description>The 50/30/20 rule splits your after‑tax income into three parts: needs, wants, and savings. It helps you see where every dollar goes. Follow the rule now to start saving for college or future goals.</description>
+  </item>
+  <item>
+    <title>Start a Custodial Brokerage Account for Teen Investing</title>
+    <link>https://thebullbrief.pages.dev/story/2026-12-03/start-a-custodial-brokerage-account-for-teen-investing.html</link>
+    <guid isPermaLink="true">https://thebullbrief.pages.dev/story/2026-12-03/start-a-custodial-brokerage-account-for-teen-investing.html</guid>
+    <pubDate>Thu, 03 Dec 2026 12:45:00 +0000</pubDate>
+    <category>Personal Finance</category>
+    <description>A custodial brokerage account lets a parent open an investment account in a teen’s name. It offers a safe way to learn about stocks and ETFs while an adult oversees the account. Starting early lets you benefit from compounding growth over time.</description>
+  </item>
   <item>
     <title>Analyst Says SanDisk Stock Still Underestimated After This Year’s Rally</title>
     <link>https://thebullbrief.pages.dev/story/2026-12-02/analyst-says-sandisk-stock-still-underestimated-after-this-y.html</link>

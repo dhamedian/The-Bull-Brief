@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the primary driver of the AI bubble concerns in the tech industry?",
     "What is the main reason behind the rise in MARA stock?",
     "What is the main reason for the Federal Reserve's decision to release minutes from its latest meeting?",
     "What is the main reason for the recent increase in oil prices?",
@@ -29,10 +28,10 @@
     "What is the main reason for the surge in Lockheed Martin and Northrop Grumman's stock prices?",
     "What is the main reason for the recent surge in Big Tech companies' AI spending?",
     "What does it usually indicate when corporate insiders buy large amounts of their own company’s stock?",
-    "According to the estate‑planning advice linked to Warren Buffett, which of the following is a key step families should take?"
+    "According to the estate‑planning advice linked to Warren Buffett, which of the following is a key step families should take?",
+    "Which company announced a new missile that costs up to half as much as its predecessor?"
   ],
   "words_of_day": [
-    "Arbitrage",
     "Bubble",
     "Liquidity",
     "Blockade",
@@ -61,20 +60,10 @@
     "Fiduciary",
     "Asset",
     "yield curve",
-    "Margin"
+    "Margin",
+    "Quantum‑resistant"
   ],
   "story_titles": [
-    "Congress Changes Rules Around Charitable Giving",
-    "Patients Take Health Insurance Battles to Social Media",
-    "Medicaid and Family Homes",
-    "The 50/30/20 Rule: A Simple Budgeting Solution",
-    "The Importance of Emergency Savings",
-    "Big Tech Companies Ramp Up AI Spending",
-    "The Future of Tech Careers",
-    "The Impact of AI on the Job Market",
-    "Insiders buying the dip signals confidence in stocks",
-    "Rising Treasury yields and oil prices could be good news for the economy",
-    "Bill Ackman predicts a strong bull run to end 2026",
     "Senate Democrats propose limits on Iran war funding",
     "China clamps down on exports of advanced humanoid robots",
     "Ukrainian‑American groups push back against SpaceX’s Starlink spectrum request",
@@ -93,6 +82,17 @@
     "Xpeng Predicts Home Robots Could Arrive Within a Few Years",
     "Nvidia CEO’s Return Highlights U.S.–China AI Competition Beyond Chips",
     "Start a Side Hustle and Learn to Budget",
-    "Kick‑Start College Savings with a 529 Plan"
+    "Kick‑Start College Savings with a 529 Plan",
+    "Stocks Calm After AI Scare, Bonds Remain Stressed",
+    "Snowflake Stock Rises on Strong Sales Outlook",
+    "Salesforce Shares Drop After Weak Outlook",
+    "Lockheed Martin unveils cheaper long‑range strike missile",
+    "Russia urges diplomats to leave Kyiv after embassy attacks",
+    "U.S. lawmakers consider ban on Chinese automakers",
+    "Nvidia chips trained AI for a Chinese satellite, later used by Iran against U.S. bases",
+    "Tech giants call for post‑quantum encryption after NSA warning",
+    "Nvidia CEO Jensen Huang rejects claims of chip diversion to China",
+    "Use the 50/30/20 Rule to Build a Simple Monthly Budget",
+    "Start a Custodial Brokerage Account for Teen Investing"
   ]
 }
