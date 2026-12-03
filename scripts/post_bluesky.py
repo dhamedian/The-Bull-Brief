@@ -64,19 +64,24 @@ def main():
     handle = os.environ.get("BLUESKY_HANDLE", "").strip()
     pw = os.environ.get("BLUESKY_APP_PASSWORD", "").strip()
     if not handle or not pw:
-        sys.exit("BLUESKY_HANDLE and BLUESKY_APP_PASSWORD are required.")
+        print("::error::Bluesky not set up: the BLUESKY_HANDLE variable and BLUESKY_APP_PASSWORD secret are both required.")
+        sys.exit(1)
     if data.get("date_iso") != today:
-        print(f"Brief is dated {data.get('date_iso')}, not {today}; not posting stale news.")
+        print(f"::notice::Bluesky: brief is dated {data.get('date_iso')}, not {today}; not posting stale news.")
         return
 
-    session = xrpc("com.atproto.server.createSession", {"identifier": handle, "password": pw})
+    try:
+        session = xrpc("com.atproto.server.createSession", {"identifier": handle, "password": pw})
+    except urllib.error.HTTPError as e:
+        print(f"::error::Bluesky login failed for {handle}: HTTP {e.code} (check the handle and the app password)")
+        sys.exit(1)
     tok, did = session["accessJwt"], session["did"]
 
     feed = xrpc("app.bsky.feed.getAuthorFeed", token=tok, params=f"?actor={did}&limit=10")
     for item in feed.get("feed", []):
         ext = (item.get("post", {}).get("record", {}).get("embed") or {}).get("external") or {}
         if lead.get("permalink") and lead["permalink"] in ext.get("uri", ""):
-            print("Already posted today's brief; skipping.")
+            print("::notice::Bluesky: already posted today's brief; skipping.")
             return
 
     external = {"uri": url, "title": lead["title"][:300],
@@ -98,8 +103,9 @@ def main():
     try:
         res = xrpc("com.atproto.repo.createRecord", {"repo": did, "collection": "app.bsky.feed.post", "record": record}, token=tok)
     except urllib.error.HTTPError as e:
-        sys.exit(f"Bluesky post failed: HTTP {e.code} {e.read().decode('utf-8', 'replace')}")
-    print(f"Posted to Bluesky: {res.get('uri')}")
+        print(f"::error::Bluesky post failed: HTTP {e.code} {e.read().decode('utf-8', 'replace')[:300]}")
+        sys.exit(1)
+    print(f"::notice::Posted to Bluesky as {handle}: {res.get('uri')}")
 
 
 if __name__ == "__main__":

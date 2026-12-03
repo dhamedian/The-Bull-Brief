@@ -1,0 +1,25 @@
+# Posts today's lead story to the Bull Brief's own Bluesky account, on demand.
+# (The daily run already does this automatically; this is for testing the setup
+# or re-posting after a fix.) Safe: never posts a stale brief, never double-posts.
+name: Bluesky post (manual)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/run-bluesky']
+permissions:
+  contents: read
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+      - name: Post to Bluesky
+        env:
+          BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+        run: python scripts/post_bluesky.py
