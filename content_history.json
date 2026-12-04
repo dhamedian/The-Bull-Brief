@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the main reason behind the rise in MARA stock?",
     "What is the main reason for the Federal Reserve's decision to release minutes from its latest meeting?",
     "What is the main reason for the recent increase in oil prices?",
     "What is the main reason for IBM's stock price decline?",
@@ -29,10 +28,10 @@
     "What is the main reason for the recent surge in Big Tech companies' AI spending?",
     "What does it usually indicate when corporate insiders buy large amounts of their own company’s stock?",
     "According to the estate‑planning advice linked to Warren Buffett, which of the following is a key step families should take?",
-    "Which company announced a new missile that costs up to half as much as its predecessor?"
+    "Which company announced a new missile that costs up to half as much as its predecessor?",
+    "Which company’s stock fell about 30% after the SEC filed fraud charges?"
   ],
   "words_of_day": [
-    "Bubble",
     "Liquidity",
     "Blockade",
     "Insolvency",
@@ -61,20 +60,10 @@
     "Asset",
     "yield curve",
     "Margin",
-    "Quantum‑resistant"
+    "Quantum‑resistant",
+    "inflation"
   ],
   "story_titles": [
-    "Senate Democrats propose limits on Iran war funding",
-    "China clamps down on exports of advanced humanoid robots",
-    "Ukrainian‑American groups push back against SpaceX’s Starlink spectrum request",
-    "Nvidia under scrutiny for export‑control compliance",
-    "Allegiant Air adds Amazon Leo Wi‑Fi, finally getting onboard",
-    "Cerebras partners with Nvidia to boost AI inference performance",
-    "How to start building credit early",
-    "Earn cash‑back on everyday purchases with apps",
-    "Analyst Says SanDisk Stock Still Underestimated After This Year’s Rally",
-    "Transportation Stocks Earn Top Analyst Ratings in a Banner Year",
-    "VIX Falls to Its Lowest Level in Four Decades",
     "Tesla, Waymo, and Zoox Test Robotaxis in Miami",
     "Trump Administration Says It Will Ease Block on Renewable Energy",
     "China Limits Export of Advanced Humanoid Robots",
@@ -93,6 +82,17 @@
     "Tech giants call for post‑quantum encryption after NSA warning",
     "Nvidia CEO Jensen Huang rejects claims of chip diversion to China",
     "Use the 50/30/20 Rule to Build a Simple Monthly Budget",
-    "Start a Custodial Brokerage Account for Teen Investing"
+    "Start a Custodial Brokerage Account for Teen Investing",
+    "Why the Market’s Top Predictor Missed",
+    "Treasury Yields Fall on Friday, Not Due to Jobs Report",
+    "Cheniere, Astera Labs, and Atlassian May Join the S&P 500",
+    "SEC accuses Kazakh billionaire and his firm of fraud, stock drops sharply",
+    "U.S. proposes new definition for ultra‑processed foods",
+    "Potential government shutdown could disrupt holiday travel",
+    "Two Stocks May Lead the AI Boom, Says Hedge‑Fund Manager",
+    "Congressional Testimony Raises Chances Jensen Huang May Leave Nvidia",
+    "OpenAI Revenue Concerns Drag Down Nasdaq Futures",
+    "Start a Simple Savings Jar for Your Allowance",
+    "Check Your Credit Report Before You Turn 18"
   ]
 }
