@@ -107,6 +107,8 @@ def brevo():
     # The Cloudflare Worker sends the emails with its own Brevo key, so test that key.
     _, body = get("https://bull-brief.dhamedian1.workers.dev/health")
     ok = json.loads(body).get("brevo")
+    if ok is None:
+        return ("WARN", "Brevo API", "worker is an older version without the Brevo check")
     if ok is not True:
         return ("FAIL", "Brevo API", f"the worker's Brevo key does not work ({ok})")
     return "worker's Brevo key OK"
