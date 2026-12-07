@@ -410,8 +410,23 @@ NUM_RE = re.compile(r"(\$\s?\d[\d,]*(?:\.\d+)?(?:\s?(?:trillion|billion|million)
 
 
 def _norm(tok):
-    t = tok.lower().replace(",", "").replace(" ", "").replace("$", "")
+    t = re.sub(r"\s", "", tok.lower()).replace(",", "").replace("$", "")  # \s: also thin/no-break spaces
     return re.sub(r"(trillion|billion|million)$", lambda m: m.group(1)[0], t)
+
+
+def numeric_core(tok):
+    m = re.search(r"\d+(?:\.\d+)?", tok.replace(",", ""))
+    return m.group(0) if m else ""
+
+
+def market_numbers(data):
+    """Every price / % change in today's market snapshot, as the strings a story might print."""
+    known = set()
+    for item in (data.get("markets") or {}).get("instruments", []) + (data.get("markets") or {}).get("watchlist", []):
+        for v in (item.get("price"), item.get("change_pct")):
+            if isinstance(v, (int, float)):
+                known.update({f"{abs(v):.2f}", f"{abs(v):.1f}", f"{abs(v):.0f}"})
+    return known
 
 
 def grounding_report(data, headlines):
@@ -419,15 +434,7 @@ def grounding_report(data, headlines):
     for h in headlines:
         for tok in NUM_RE.findall(h["title"] + " " + h["description"]):
             known.add(_norm(tok))
-    for item in (data.get("markets") or {}).get("instruments", []) + (data.get("markets") or {}).get("watchlist", []):
-        for v in (item.get("price"), item.get("change_pct")):
-            if isinstance(v, (int, float)):
-                known.update({f"{abs(v):.2f}", f"{abs(v):.1f}", f"{abs(v):.0f}"})
-
-    def numeric_core(tok):
-        m = re.search(r"\d+(?:\.\d+)?", tok.replace(",", ""))
-        return m.group(0) if m else ""
-
+    known |= market_numbers(data)
     known_cores = {numeric_core(k) for k in known}
     flagged = []
     for section in NEWS_SECTIONS:
@@ -515,10 +522,14 @@ def _evidence(s, by_url, markets):
 
 
 def names_report(data, headlines):
-    """Return [{section, index, story, item, kind}] for unsupported names/quotes in news stories."""
+    """Return [{section, index, story, item, kind}] for unsupported names, quotes and numbers in news stories.
+
+    Strict: a $ amount or % in a story must appear in THAT story's own source headline or in today's
+    market snapshot. Made-up examples ("if you borrow $10,000...") count as unsupported too."""
     by_url = {h["url"]: h for h in headlines}
     m = data.get("markets") or {}
     markets = (m.get("instruments") or []) + (m.get("watchlist") or [])
+    market_known = market_numbers(data)
     flagged = []
     for section in NEWS_SECTIONS:
         for i, s in enumerate(data.get(section, [])):
@@ -531,15 +542,23 @@ def names_report(data, headlines):
             for q in QUOTE_RE.findall(text):
                 if len(q.split()) >= 4 and re.sub(r"\W+", " ", q.lower()).strip() not in norm_ev:
                     flagged.append({"section": section, "index": i, "story": s["title"], "item": q, "kind": "quote"})
+            known = {_norm(t) for t in NUM_RE.findall(ev_text)} | market_known
+            cores = {numeric_core(k) for k in known}
+            full = re.sub(r"<[^>]+>", " ", s.get("title", "") + " " + s.get("summary", "") + " " + s.get("fullContent", ""))
+            for tok in sorted(set(t.strip() for t in NUM_RE.findall(full))):
+                if _norm(tok) not in known and numeric_core(tok) not in cores:
+                    flagged.append({"section": section, "index": i, "story": s["title"], "item": tok, "kind": "number"})
     return flagged
 
 
 NAMES_FIX_PROMPT = """You are the fact-checker of "The Bull Brief", a finance newsletter for US high
-school students. The story below names people/organizations or quotes words that do NOT appear
-in its only source, the headline below. Rewrite the story so it no longer contains any of the
-listed items: drop the name (e.g. "an analyst at Rosenblatt Securities" becomes "an analyst"
-only if the firm is in the source, otherwise "analysts"), or turn a quote into a plain summary
-of what the source says. Do not add any new names, quotes, or numbers. Keep the topic, length,
+school students. The story below contains names, quotes, or numbers ($ amounts, percentages) that
+do NOT appear in its only source, the headline below. Rewrite the story so it no longer contains
+any of the listed items: drop the name (e.g. "an analyst at Rosenblatt Securities" becomes "an
+analyst" only if the firm is in the source, otherwise "analysts"), turn a quote into a plain
+summary of what the source says, and replace a number with words that make no numeric claim
+("a big jump", "a few thousand dollars", "a small fee"). Do not make up example numbers. Do not
+add any new names, quotes, or numbers. Keep the topic, length,
 structure, and HTML rules (only <p>, <h4>, <strong>, <em>, <ul>, <ol>, <li>, <div class='highlight'>).
 
 SOURCE HEADLINE:
@@ -572,7 +591,7 @@ def _groq_json(client, prompt, max_tokens=3000, wait_first=True):
 
 
 def enforce_names(data, headlines, client=None):
-    """Find unsupported names/quotes, ask Groq to fix those stories, drop what still fails."""
+    """Find unsupported names/quotes/numbers, ask Groq to fix those stories, drop what still fails."""
     flagged = names_report(data, headlines)
     fixed = dropped = 0
     if flagged:
@@ -612,7 +631,7 @@ def enforce_names(data, headlines, client=None):
                 if len(data[section]) > 1:
                     gone = data[section].pop(idx)
                     dropped += 1
-                    print(f"::warning::Dropped \"{gone['title'][:60]}\": still had unsupported names/quotes.",
+                    print(f"::warning::Dropped \"{gone['title'][:60]}\": still had unsupported names/quotes/numbers.",
                           flush=True)
             for i, s in enumerate(data[section]):
                 s["featured"] = section == "market_stories" and i == 0

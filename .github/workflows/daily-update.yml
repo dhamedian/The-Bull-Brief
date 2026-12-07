@@ -23,7 +23,7 @@ concurrency:
 jobs:
   update-content:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30   # fact-check rewrites wait ~1 min each for the Groq free tier
     steps:
       - name: Checkout repo
         uses: actions/checkout@v7
