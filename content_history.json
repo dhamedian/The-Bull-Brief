@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the main reason for the Federal Reserve's decision to release minutes from its latest meeting?",
     "What is the main reason for the recent increase in oil prices?",
     "What is the main reason for IBM's stock price decline?",
     "What is the main reason for Bitcoin's recent price increase to $65,000?",
@@ -29,10 +28,10 @@
     "What does it usually indicate when corporate insiders buy large amounts of their own company’s stock?",
     "According to the estate‑planning advice linked to Warren Buffett, which of the following is a key step families should take?",
     "Which company announced a new missile that costs up to half as much as its predecessor?",
-    "Which company’s stock fell about 30% after the SEC filed fraud charges?"
+    "Which company’s stock fell about 30% after the SEC filed fraud charges?",
+    "According to the news, what action is the Federal Reserve most likely to take on Dec 9?"
   ],
   "words_of_day": [
-    "Liquidity",
     "Blockade",
     "Insolvency",
     "Dividend",
@@ -61,20 +60,10 @@
     "yield curve",
     "Margin",
     "Quantum‑resistant",
-    "inflation"
+    "inflation",
+    "Liquidity"
   ],
   "story_titles": [
-    "Tesla, Waymo, and Zoox Test Robotaxis in Miami",
-    "Trump Administration Says It Will Ease Block on Renewable Energy",
-    "China Limits Export of Advanced Humanoid Robots",
-    "Nvidia CEO Jensen Huang Returns to Panel, Shows Confidence",
-    "Xpeng Predicts Home Robots Could Arrive Within a Few Years",
-    "Nvidia CEO’s Return Highlights U.S.–China AI Competition Beyond Chips",
-    "Start a Side Hustle and Learn to Budget",
-    "Kick‑Start College Savings with a 529 Plan",
-    "Stocks Calm After AI Scare, Bonds Remain Stressed",
-    "Snowflake Stock Rises on Strong Sales Outlook",
-    "Salesforce Shares Drop After Weak Outlook",
     "Lockheed Martin unveils cheaper long‑range strike missile",
     "Russia urges diplomats to leave Kyiv after embassy attacks",
     "U.S. lawmakers consider ban on Chinese automakers",
@@ -93,6 +82,17 @@
     "Congressional Testimony Raises Chances Jensen Huang May Leave Nvidia",
     "OpenAI Revenue Concerns Drag Down Nasdaq Futures",
     "Start a Simple Savings Jar for Your Allowance",
-    "Check Your Credit Report Before You Turn 18"
+    "Check Your Credit Report Before You Turn 18",
+    "Is Selling Mutual Funds for Tax‑Loss Harvesting a Good Idea?",
+    "How a Couple with a Large 401(k) Can Reduce Future Taxes",
+    "Why Some Retirees Fear Using Their Savings Even When Income Is Stable",
+    "Government shutdown could happen this week, affecting travel and data",
+    "Fed likely to raise rates on Dec 9, what it means for borrowers",
+    "NY Times to buy Letterboxd, expanding into film‑social media",
+    "Nvidia CEO Jensen Huang appears humbled in Senate hearing",
+    "AMD faces China scrutiny, but not a rival to Nvidia",
+    "Micron becomes a battleground stock as AI memory debate heats up",
+    "Start a Teen Side‑Hustle and Keep Earnings Safe",
+    "Build a Credit Score Early with a Student Credit Card"
   ]
 }
