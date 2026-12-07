@@ -104,12 +104,12 @@ def frankfurter():
 
 
 def brevo():
-    key = os.environ.get("BREVO_API_KEY", "").strip()
-    if not key:
-        return ("WARN", "Brevo API", "BREVO_API_KEY not set, skipped")
-    _, body = get("https://api.brevo.com/v3/account", {"api-key": key, "Accept": "application/json"})
-    plan = json.loads(body).get("plan", [{}])
-    return f"v3 OK, plan: {plan[0].get('type', '?') if plan else '?'}"
+    # The Cloudflare Worker sends the emails with its own Brevo key, so test that key.
+    _, body = get("https://bull-brief.dhamedian1.workers.dev/health")
+    ok = json.loads(body).get("brevo")
+    if ok is not True:
+        return ("FAIL", "Brevo API", f"the worker's Brevo key does not work ({ok})")
+    return "worker's Brevo key OK"
 
 
 def site_assets():

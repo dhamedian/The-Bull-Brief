@@ -171,7 +171,11 @@ export default {
     const { pathname } = new URL(request.url);
 
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
-    if (pathname === "/health") return json({ ok: true }, 200, cors);
+    if (pathname === "/health") {
+      // Also confirms the Brevo key works (the GitHub health check reads this).
+      const r = env.BREVO_API_KEY ? await brevo(env, "/account", undefined, "GET") : null;
+      return json({ ok: true, brevo: r ? r.ok : "no key" }, 200, cors);
+    }
     if (pathname === "/email-status" && request.method === "GET") {
       return json(await dailyEmail(env, false), 200, cors);
     }

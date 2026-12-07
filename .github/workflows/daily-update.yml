@@ -1,11 +1,15 @@
 # .github/workflows/daily-update.yml
-# Runs every weekday at 10:30 UTC (5:30 AM Eastern in winter, 6:30 AM in summer), so the brief is out before first period.
+# Runs every weekday at 10:17 UTC (5:17 AM Eastern in winter). GitHub often starts scheduled runs
+# hours late or skips them, so three backup times follow; a backup does nothing if today's brief is already out.
 # Pulls real headlines, asks Groq to write the brief, commits content.json,
 # which redeploys GitHub Pages and (via the push webhook) triggers the email.
 name: Daily AI Content Update
 on:
   schedule:
-    - cron: '30 10 * * 1-5'   # Mon-Fri 10:30 UTC = 5:30 AM ET (6:30 in summer), so it's out before first period
+    - cron: '17 10 * * 1-5'   # main run: Mon-Fri 10:17 UTC = 5:17 AM ET (odd minute: less GitHub congestion)
+    - cron: '47 11 * * 1-5'   # backups, skipped if the brief is already out
+    - cron: '23 13 * * 1-5'
+    - cron: '7 15 * * 1-5'
   workflow_dispatch:             # "Run workflow" button in the Actions tab
   push:                          # backup: edit + push .github/run-daily to start a run from git
     branches: [main]
@@ -23,14 +27,25 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v7
+      - name: Skip if today's brief is already out (backup schedule runs only)
+        if: github.event_name == 'schedule'
+        run: |
+          TODAY=$(TZ=America/Los_Angeles date +%F)
+          if grep -q "\"date_iso\": *\"$TODAY\"" content.json; then
+            echo "::notice::Today's brief ($TODAY) is already published; nothing to do."
+            echo "SKIP=1" >> "$GITHUB_ENV"
+          fi
       - name: Set up Python
+        if: env.SKIP != '1'
         uses: actions/setup-python@v7
         with:
           python-version: '3.14'
           cache: pip
       - name: Install dependencies
+        if: env.SKIP != '1'
         run: pip install -r requirements.txt
       - name: Run AI content updater
+        if: env.SKIP != '1'
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           # Optional override. Set under Settings > Secrets and variables >
@@ -40,6 +55,7 @@ jobs:
           CRITIQUE: ${{ vars.CRITIQUE }}   # set to 'off' to skip the second editing pass
         run: python update_content.py
       - name: Commit and push updated content
+        if: env.SKIP != '1'
         run: |
           git config user.name "Bull Brief Bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -60,7 +76,7 @@ jobs:
       # Optional: send the email from here instead of Make.com. Off until the repo
       # variable EMAIL_VIA_ACTIONS is set to "true" (turn Make.com off first!).
       - name: Send today's email via Brevo
-        if: vars.EMAIL_VIA_ACTIONS == 'true'
+        if: env.SKIP != '1' && vars.EMAIL_VIA_ACTIONS == 'true'
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           BREVO_SENDER_EMAIL: ${{ vars.BREVO_SENDER_EMAIL }}
@@ -70,7 +86,7 @@ jobs:
       # Optional: post the lead story to the Bull Brief's OWN Bluesky account
       # (a labeled automated feed). Never posts into other people's communities.
       - name: Post to Bluesky
-        if: vars.BLUESKY_HANDLE != ''
+        if: env.SKIP != '1' && vars.BLUESKY_HANDLE != ''
         continue-on-error: true   # social posting must never fail the daily brief
         env:
           BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}

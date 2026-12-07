@@ -15,7 +15,7 @@ Built and maintained by a high school student. Total running cost: **$0** (all f
 ## How it works
 
 ```
- weekdays 10:30 UTC (GitHub Actions)
+ weekdays 10:17 UTC, with backup times if GitHub skips it (GitHub Actions)
    │
    ├─ update_content.py
    │    ├─ fetch real headlines (MarketWatch + CNBC RSS), drop anything older than 72h
