@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the main reason for the recent increase in oil prices?",
     "What is the main reason for IBM's stock price decline?",
     "What is the main reason for Bitcoin's recent price increase to $65,000?",
     "What is the main reason for the decline in McDonald's stock price?",
@@ -29,10 +28,10 @@
     "According to the estate‑planning advice linked to Warren Buffett, which of the following is a key step families should take?",
     "Which company announced a new missile that costs up to half as much as its predecessor?",
     "Which company’s stock fell about 30% after the SEC filed fraud charges?",
-    "According to the news, what action is the Federal Reserve most likely to take on Dec 9?"
+    "According to the news, what action is the Federal Reserve most likely to take on Dec 9?",
+    "Why have value stocks outperformed growth stocks in 2026?"
   ],
   "words_of_day": [
-    "Blockade",
     "Insolvency",
     "Dividend",
     "Futures",
@@ -61,20 +60,10 @@
     "Margin",
     "Quantum‑resistant",
     "inflation",
-    "Liquidity"
+    "Liquidity",
+    "dividend"
   ],
   "story_titles": [
-    "Lockheed Martin unveils cheaper long‑range strike missile",
-    "Russia urges diplomats to leave Kyiv after embassy attacks",
-    "U.S. lawmakers consider ban on Chinese automakers",
-    "Nvidia chips trained AI for a Chinese satellite, later used by Iran against U.S. bases",
-    "Tech giants call for post‑quantum encryption after NSA warning",
-    "Nvidia CEO Jensen Huang rejects claims of chip diversion to China",
-    "Use the 50/30/20 Rule to Build a Simple Monthly Budget",
-    "Start a Custodial Brokerage Account for Teen Investing",
-    "Why the Market’s Top Predictor Missed",
-    "Treasury Yields Fall on Friday, Not Due to Jobs Report",
-    "Cheniere, Astera Labs, and Atlassian May Join the S&P 500",
     "SEC accuses Kazakh billionaire and his firm of fraud, stock drops sharply",
     "U.S. proposes new definition for ultra‑processed foods",
     "Potential government shutdown could disrupt holiday travel",
@@ -93,6 +82,17 @@
     "AMD faces China scrutiny, but not a rival to Nvidia",
     "Micron becomes a battleground stock as AI memory debate heats up",
     "Start a Teen Side‑Hustle and Keep Earnings Safe",
-    "Build a Credit Score Early with a Student Credit Card"
+    "Build a Credit Score Early with a Student Credit Card",
+    "Value stocks beat growth in 2026, but 2027 is still unclear",
+    "Wall Street builds NBA team indexes to let investors hedge sports risk",
+    "Nvidia rebounds, but analysts say it’s still in a “penalty box”",
+    "High Trade Deficit Persists Even After Tariff Hikes",
+    "Iran Faces Economic Strain as U.S. Pressure Increases",
+    "China’s $3 Trillion Succession Test Challenges First‑Generation Entrepreneurs",
+    "Anthropic limits Claude AI from tackling cryptography",
+    "Amazon tests four‑legged delivery robots in Austin",
+    "Microsoft calls for AI safety rules as technology races ahead",
+    "Pick the Right Student Credit Card to Cut Fees",
+    "Estimate Your Tax Refund from a Summer Job"
   ]
 }
