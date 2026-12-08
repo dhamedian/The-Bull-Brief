@@ -161,6 +161,26 @@ export default {
         });
       console.log(`Brief missing, started GitHub workflow: HTTP ${r.status}`);
     }
+    // Last email slot of the day and nothing went out: tell the owner, so a missed day
+    // can never pass silently again (this alarm doesn't depend on GitHub at all).
+    if (event.cron === "0 17 * * 1-5" && !result.send && !/already exists/.test(result.reason || "")) {
+      const from = await sender(env);
+      if (from) {
+        const r = await brevo(env, "/smtp/email", {
+          sender: from, to: [{ email: from.email }], tags: ["alarm"],
+          subject: `Bull Brief alarm: no email went out today (${todayPT()})`,
+          textContent: `Today's daily email was not sent.
+
+Reason: ${result.reason}
+
+` +
+            `If today is a stock market holiday, ignore this. Otherwise: to publish today's brief now, ` +
+            `open https://github.com/dhamedian/The-Bull-Brief/actions/workflows/daily-update.yml and click ` +
+            `"Run workflow". Worker status: https://bull-brief.dhamedian1.workers.dev/health`,
+        });
+        console.log(`Owner alarm email: HTTP ${r.status}`);
+      }
+    }
   },
 
   async fetch(request, env, ctx) {
