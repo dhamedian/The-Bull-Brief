@@ -174,7 +174,12 @@ export default {
     if (pathname === "/health") {
       // Also confirms the Brevo key works (the GitHub health check reads this).
       const r = env.BREVO_API_KEY ? await brevo(env, "/account", undefined, "GET") : null;
-      return json({ ok: true, brevo: r ? r.ok : "no key" }, 200, cors);
+      // And that the backup trigger can start the daily GitHub run (read-only check).
+      const g = env.GITHUB_TOKEN ? await fetch(
+        "https://api.github.com/repos/dhamedian/The-Bull-Brief/actions/workflows/daily-update.yml",
+        { headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json",
+                     "User-Agent": "bull-brief-worker" } }) : null;
+      return json({ ok: true, brevo: r ? r.ok : "no key", github_backup: g ? g.ok : "no token" }, 200, cors);
     }
     if (pathname === "/email-status" && request.method === "GET") {
       return json(await dailyEmail(env, false), 200, cors);
