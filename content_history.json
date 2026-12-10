@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the main reason for IBM's stock price decline?",
     "What is the main reason for Bitcoin's recent price increase to $65,000?",
     "What is the main reason for the decline in McDonald's stock price?",
     "What is the main reason behind Warren Buffett's biggest bet surpassing Nvidia as the largest company in the world?",
@@ -29,10 +28,10 @@
     "Which company announced a new missile that costs up to half as much as its predecessor?",
     "Which company’s stock fell about 30% after the SEC filed fraud charges?",
     "According to the news, what action is the Federal Reserve most likely to take on Dec 9?",
-    "Why have value stocks outperformed growth stocks in 2026?"
+    "Why have value stocks outperformed growth stocks in 2026?",
+    "Which company reported a 245% increase in AI chip revenue this quarter?"
   ],
   "words_of_day": [
-    "Insolvency",
     "Dividend",
     "Futures",
     "Speculation",
@@ -61,20 +60,10 @@
     "Quantum‑resistant",
     "inflation",
     "Liquidity",
-    "dividend"
+    "dividend",
+    "volatility"
   ],
   "story_titles": [
-    "SEC accuses Kazakh billionaire and his firm of fraud, stock drops sharply",
-    "U.S. proposes new definition for ultra‑processed foods",
-    "Potential government shutdown could disrupt holiday travel",
-    "Two Stocks May Lead the AI Boom, Says Hedge‑Fund Manager",
-    "Congressional Testimony Raises Chances Jensen Huang May Leave Nvidia",
-    "OpenAI Revenue Concerns Drag Down Nasdaq Futures",
-    "Start a Simple Savings Jar for Your Allowance",
-    "Check Your Credit Report Before You Turn 18",
-    "Is Selling Mutual Funds for Tax‑Loss Harvesting a Good Idea?",
-    "How a Couple with a Large 401(k) Can Reduce Future Taxes",
-    "Why Some Retirees Fear Using Their Savings Even When Income Is Stable",
     "Government shutdown could happen this week, affecting travel and data",
     "Fed likely to raise rates on Dec 9, what it means for borrowers",
     "NY Times to buy Letterboxd, expanding into film‑social media",
@@ -93,6 +82,17 @@
     "Amazon tests four‑legged delivery robots in Austin",
     "Microsoft calls for AI safety rules as technology races ahead",
     "Pick the Right Student Credit Card to Cut Fees",
-    "Estimate Your Tax Refund from a Summer Job"
+    "Estimate Your Tax Refund from a Summer Job",
+    "Broadcom beats earnings and forecasts strong growth as AI chip sales soar 245%",
+    "Microsoft’s stock drops, worst day since June",
+    "House advances bill to curb congressional stock trading",
+    "Fed hikes rates again, warns three more hikes may be needed",
+    "Senate stalls on funding bill, shutdown looms",
+    "JPMorgan, Goldman Sachs, IBM CEOs join White House AI security roundtable",
+    "Nvidia files 10‑Q and warns of stock swings and lawsuits",
+    "OpenAI adds safety interventions to ChatGPT with Moonshot",
+    "Palo Alto CEO likens post‑quantum crypto shift to Y2K as AI raises cyber risk",
+    "Create a 3‑Month Emergency Fund",
+    "Open a Custodial Brokerage Account with Part‑Time Earnings"
   ]
 }
