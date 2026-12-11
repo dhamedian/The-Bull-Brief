@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the main reason for Bitcoin's recent price increase to $65,000?",
     "What is the main reason for the decline in McDonald's stock price?",
     "What is the main reason behind Warren Buffett's biggest bet surpassing Nvidia as the largest company in the world?",
     "What is the main reason behind the rise in chip stocks such as AMD, Micron, and SK Hynix?",
@@ -29,10 +28,10 @@
     "Which company’s stock fell about 30% after the SEC filed fraud charges?",
     "According to the news, what action is the Federal Reserve most likely to take on Dec 9?",
     "Why have value stocks outperformed growth stocks in 2026?",
-    "Which company reported a 245% increase in AI chip revenue this quarter?"
+    "Which company reported a 245% increase in AI chip revenue this quarter?",
+    "How much market value did Nvidia lose since Jensen Huang’s return as CEO?"
   ],
   "words_of_day": [
-    "Dividend",
     "Futures",
     "Speculation",
     "Volatility",
@@ -61,20 +60,10 @@
     "inflation",
     "Liquidity",
     "dividend",
-    "volatility"
+    "volatility",
+    "market cap"
   ],
   "story_titles": [
-    "Government shutdown could happen this week, affecting travel and data",
-    "Fed likely to raise rates on Dec 9, what it means for borrowers",
-    "NY Times to buy Letterboxd, expanding into film‑social media",
-    "Nvidia CEO Jensen Huang appears humbled in Senate hearing",
-    "AMD faces China scrutiny, but not a rival to Nvidia",
-    "Micron becomes a battleground stock as AI memory debate heats up",
-    "Start a Teen Side‑Hustle and Keep Earnings Safe",
-    "Build a Credit Score Early with a Student Credit Card",
-    "Value stocks beat growth in 2026, but 2027 is still unclear",
-    "Wall Street builds NBA team indexes to let investors hedge sports risk",
-    "Nvidia rebounds, but analysts say it’s still in a “penalty box”",
     "High Trade Deficit Persists Even After Tariff Hikes",
     "Iran Faces Economic Strain as U.S. Pressure Increases",
     "China’s $3 Trillion Succession Test Challenges First‑Generation Entrepreneurs",
@@ -93,6 +82,17 @@
     "OpenAI adds safety interventions to ChatGPT with Moonshot",
     "Palo Alto CEO likens post‑quantum crypto shift to Y2K as AI raises cyber risk",
     "Create a 3‑Month Emergency Fund",
-    "Open a Custodial Brokerage Account with Part‑Time Earnings"
+    "Open a Custodial Brokerage Account with Part‑Time Earnings",
+    "GameStop proposes to double shares, stock drops 13%",
+    "Costco uses $489 million in tariff refunds to cut steak and coffee prices",
+    "Trump supports private‑equity options in 401(k)s, Buffett opposes",
+    "Lawmakers slam Nvidia CEO Jensen Huang after private hearing",
+    "Nvidia’s China issue mapped by recent indictments",
+    "Fed raises rates and hints at more hikes",
+    "Nvidia CEO proposes tracking system to curb chip smuggling",
+    "U.S. AI models dominate benchmark, Chinese models miss top ten",
+    "Kalshi and S&P build NBA team indexes for risk hedging",
+    "Turn a Hobby into a Small Business to Boost Your Allowance",
+    "Build Credit Early, Even Before You Turn 18"
   ]
 }

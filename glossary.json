@@ -28,6 +28,13 @@
     "brief_url": "story/2026-12-02/analyst-says-sandisk-stock-still-underestimated-after-this-y.html"
   },
   {
+    "word": "market cap",
+    "definition": "The total dollar value of a company’s outstanding shares, calculated by multiplying the share price by the number of shares.",
+    "example": "Nvidia’s market cap fell by nearly $1 trillion after its stock lost value.",
+    "date_iso": "2026-12-10",
+    "brief_url": "story/2026-12-10/gamestop-proposes-to-double-shares-stock-drops-13.html"
+  },
+  {
     "word": "Quantum‑resistant",
     "definition": "A type of cryptographic security designed to stay safe even if powerful quantum computers are built. It replaces current codes that could be broken by such machines.",
     "example": "Companies are moving toward quantum‑resistant encryption after the NSA warned that current methods could become obsolete.",
