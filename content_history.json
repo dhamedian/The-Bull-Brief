@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the main reason for the decline in McDonald's stock price?",
     "What is the main reason behind Warren Buffett's biggest bet surpassing Nvidia as the largest company in the world?",
     "What is the main reason behind the rise in chip stocks such as AMD, Micron, and SK Hynix?",
     "What is the main reason for 3M's stock price increase?",
@@ -29,10 +28,10 @@
     "According to the news, what action is the Federal Reserve most likely to take on Dec 9?",
     "Why have value stocks outperformed growth stocks in 2026?",
     "Which company reported a 245% increase in AI chip revenue this quarter?",
-    "How much market value did Nvidia lose since Jensen Huang’s return as CEO?"
+    "How much market value did Nvidia lose since Jensen Huang’s return as CEO?",
+    "Which company announced a $3.5 billion payment for U.S. World Cup broadcast rights?"
   ],
   "words_of_day": [
-    "Futures",
     "Speculation",
     "Volatility",
     "Synergy",
@@ -61,20 +60,10 @@
     "Liquidity",
     "dividend",
     "volatility",
-    "market cap"
+    "market cap",
+    "compound interest"
   ],
   "story_titles": [
-    "High Trade Deficit Persists Even After Tariff Hikes",
-    "Iran Faces Economic Strain as U.S. Pressure Increases",
-    "China’s $3 Trillion Succession Test Challenges First‑Generation Entrepreneurs",
-    "Anthropic limits Claude AI from tackling cryptography",
-    "Amazon tests four‑legged delivery robots in Austin",
-    "Microsoft calls for AI safety rules as technology races ahead",
-    "Pick the Right Student Credit Card to Cut Fees",
-    "Estimate Your Tax Refund from a Summer Job",
-    "Broadcom beats earnings and forecasts strong growth as AI chip sales soar 245%",
-    "Microsoft’s stock drops, worst day since June",
-    "House advances bill to curb congressional stock trading",
     "Fed hikes rates again, warns three more hikes may be needed",
     "Senate stalls on funding bill, shutdown looms",
     "JPMorgan, Goldman Sachs, IBM CEOs join White House AI security roundtable",
@@ -93,6 +82,17 @@
     "U.S. AI models dominate benchmark, Chinese models miss top ten",
     "Kalshi and S&P build NBA team indexes for risk hedging",
     "Turn a Hobby into a Small Business to Boost Your Allowance",
-    "Build Credit Early, Even Before You Turn 18"
+    "Build Credit Early, Even Before You Turn 18",
+    "19 Stocks Rise 5% or More While S&P 500 Falls",
+    "Nvidia Changes Chip Shipping to Stop Diversion",
+    "Principal Financial Cyberattack Locks 401(k) Access",
+    "Senate passes funding bill just before deadline, averting shutdown",
+    "U.S. naval blockade on Iran could spark escalation and lift oil prices",
+    "Fed raises rates by a quarter point, borrowing costs rise",
+    "Trump’s involvement in Jensen Huang’s return faces new scrutiny as Nvidia troubles grow",
+    "OpenAI rolls out GPT‑6.3 Astra after lukewarm response to GPT‑6.2",
+    "Rep. Gottheimer says Nvidia CEO put cash ahead of geography in export‑control talk",
+    "Use the 50/30/20 Rule to Build a Simple Budget",
+    "Start Investing Early with a Custodial Brokerage Account"
   ]
 }
