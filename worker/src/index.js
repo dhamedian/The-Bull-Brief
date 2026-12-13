@@ -194,12 +194,19 @@ Reason: ${result.reason}
     if (pathname === "/health") {
       // Also confirms the Brevo key works (the GitHub health check reads this).
       const r = env.BREVO_API_KEY ? await brevo(env, "/account", undefined, "GET") : null;
-      // And that the backup trigger can start the daily GitHub run (read-only check).
-      const g = env.GITHUB_TOKEN ? await fetch(
-        "https://api.github.com/repos/dhamedian/The-Bull-Brief/actions/workflows/daily-update.yml",
-        { headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json",
-                     "User-Agent": "bull-brief-worker" } }) : null;
-      return json({ ok: true, brevo: r ? r.ok : "no key", github_backup: g ? g.ok : "no token" }, 200, cors);
+      // And that the backup trigger is allowed to start the daily GitHub run. We ask GitHub to
+      // run it on a branch that doesn't exist: 422 ("no such ref") proves the key has permission,
+      // and nothing actually runs. 401/403 means the key is wrong or missing the Actions permission.
+      let gh = "no token";
+      if (env.GITHUB_TOKEN) {
+        const g = await fetch(
+          "https://api.github.com/repos/dhamedian/The-Bull-Brief/actions/workflows/daily-update.yml/dispatches",
+          { method: "POST", body: JSON.stringify({ ref: "health-check-no-such-branch" }),
+            headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json",
+                       "User-Agent": "bull-brief-worker", "X-GitHub-Api-Version": "2022-11-28" } });
+        gh = g.status === 422 ? true : `HTTP ${g.status}`;
+      }
+      return json({ ok: true, brevo: r ? r.ok : "no key", github_backup: gh }, 200, cors);
     }
     if (pathname === "/email-status" && request.method === "GET") {
       return json(await dailyEmail(env, false), 200, cors);
