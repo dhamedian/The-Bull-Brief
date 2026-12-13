@@ -36,6 +36,11 @@ jobs:
         if: github.event_name != 'push' && !inputs.force
         run: |
           TODAY=$(TZ=America/Los_Angeles date +%F)
+          # GitHub's timer can run hours late: a Friday run landing after midnight is a Saturday run.
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=America/Los_Angeles date +%u)" -gt 5 ]; then
+            echo "::notice::Weekend in Pacific time; no brief today."
+            echo "SKIP=1" >> "$GITHUB_ENV"
+          fi
           if grep -q "\"date_iso\": *\"$TODAY\"" content.json; then
             echo "::notice::Today's brief ($TODAY) is already published; nothing to do."
             echo "SKIP=1" >> "$GITHUB_ENV"
