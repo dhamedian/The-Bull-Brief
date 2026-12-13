@@ -114,6 +114,16 @@ def brevo():
     return "worker's Brevo key OK"
 
 
+def github_backup():
+    # The Cloudflare Worker starts the daily run when GitHub's own timer is late. Its key expires
+    # eventually (GitHub fine-grained tokens): this check is what tells you to renew it.
+    _, body = get("https://bull-brief.dhamedian1.workers.dev/health")
+    ok = json.loads(body).get("github_backup")
+    if ok is not True:
+        return ("FAIL", "Backup trigger", f"the worker's GITHUB_TOKEN can't start runs ({ok}); make a new one")
+    return "worker can start the daily run"
+
+
 def site_assets():
     html = get(SITE)[1].decode("utf-8", "replace")
     fonts = re.findall(r'href="(https://fonts\.googleapis\.com/css2\?[^"]+)"', html)
@@ -170,6 +180,7 @@ def main():
     check("CoinGecko", coingecko)
     check("Frankfurter (ECB)", frankfurter)
     check("Brevo API", brevo)
+    check("Backup trigger", github_backup)
     check("Site assets", site_assets)
     check("Content freshness", freshness)
     check("NYSE holidays", holiday_calendar)
