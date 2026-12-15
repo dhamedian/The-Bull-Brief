@@ -41,6 +41,13 @@ jobs:
             echo "::notice::Weekend in Pacific time; no brief today."
             echo "SKIP=1" >> "$GITHUB_ENV"
           fi
+          # Same problem on weeknights: yesterday's run landing between midnight and 2 AM Pacific
+          # would build TODAY's brief from overnight headlines, and the 3 AM PT Worker trigger would
+          # then see "already out" and email that stale brief. Leave the morning to the Worker.
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=America/Los_Angeles date +%-H)" -lt 2 ]; then
+            echo "::notice::Late scheduled run after midnight Pacific; this morning's run will build today's brief."
+            echo "SKIP=1" >> "$GITHUB_ENV"
+          fi
           if grep -q "\"date_iso\": *\"$TODAY\"" content.json; then
             echo "::notice::Today's brief ($TODAY) is already published; nothing to do."
             echo "SKIP=1" >> "$GITHUB_ENV"

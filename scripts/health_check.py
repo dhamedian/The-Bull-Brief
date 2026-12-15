@@ -151,7 +151,12 @@ def freshness():
             iso = datetime.datetime.strptime(data["date"], "%B %d, %Y").date().isoformat()
         except Exception:
             return ("FAIL", "Content freshness", f"can't read date from content.json: {data.get('date')!r}")
-    today = datetime.datetime.now(market_data.PT_TZ).date()
+    now = datetime.datetime.now(market_data.PT_TZ)
+    today = now.date()
+    # GitHub often starts this check many hours late. Before 5 AM Pacific today's brief isn't due
+    # yet (the Worker starts it around 3 AM PT), so expect the previous weekday's instead.
+    if now.hour < 5:
+        today -= datetime.timedelta(days=1)
     latest = today
     while latest.weekday() >= 5:
         latest -= datetime.timedelta(days=1)

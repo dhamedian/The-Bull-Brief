@@ -15,7 +15,9 @@ Built and maintained by a high school student. Total running cost: **$0** (all f
 ## How it works
 
 ```
- weekdays 10:17 UTC, with backup times if GitHub skips it (GitHub Actions)
+ weekdays 10:17 UTC (GitHub Actions schedule) or, since GitHub's timer often fires
+ hours late, the Cloudflare Worker at 11:00 UTC (~3 AM PT / 6 AM ET) starts it if
+ today's brief isn't out yet. Late GitHub runs after midnight Pacific do nothing.
    │
    ├─ update_content.py
    │    ├─ fetch real headlines (MarketWatch + CNBC RSS), drop anything older than 72h
@@ -27,7 +29,8 @@ Built and maintained by a high school student. Total running cost: **$0** (all f
    │       (on any failure: exit red, leave yesterday's content untouched)
    │
    ├─ git commit + push ──► GitHub Pages redeploys index.html + content.json
-   │                   └──► webhook ► Make.com ► Brevo campaign ► subscribers' inboxes
+   │                   └──► Cloudflare Worker (weekday crons, 11:00-17:00 UTC) sends today's
+   │                        brief once as a Brevo campaign ► subscribers' inboxes
    │
    └─ on failure: opens a "Daily update failed" issue (GitHub emails the owner)
 
@@ -45,7 +48,7 @@ Built and maintained by a high school student. Total running cost: **$0** (all f
 | `build_pages.py` | Per-story permalink pages, archive, glossary and RSS feed. |
 | `strategy_lab.py` + `strategy-lab.html` | Backtests a moving-average strategy vs. buy-and-hold on 10 years of real data; the page runs the same math in JavaScript. |
 | `growth/` | Daily Growth Queue: read-only community research, drafts in the owner's voice, a local review page. **Never posts to communities automatically.** |
-| `worker/` | Cloudflare Worker that adds email subscribers to Brevo without exposing the API key. |
+| `worker/` | Cloudflare Worker: adds subscribers to Brevo without exposing the API key, sends the daily email, restarts a missed daily run, and emails the owner if no email went out by 9 AM PT. |
 | `.github/workflows/` | The daily run and the health check. |
 
 ## Engineering decisions
