@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the main reason behind the rise in chip stocks such as AMD, Micron, and SK Hynix?",
     "What is the main reason for 3M's stock price increase?",
     "What is the main reason for the recent increase in global oil prices?",
     "What was the main reason for Tesla's stock price drop today?",
@@ -29,10 +28,10 @@
     "Which company reported a 245% increase in AI chip revenue this quarter?",
     "How much market value did Nvidia lose since Jensen Huang’s return as CEO?",
     "Which company announced a $3.5 billion payment for U.S. World Cup broadcast rights?",
-    "What has historically happened after the rare Nasdaq‑100 pattern appeared?"
+    "What has historically happened after the rare Nasdaq‑100 pattern appeared?",
+    "Which company reported an 80% jump in cloud revenue in its latest earnings report?"
   ],
   "words_of_day": [
-    "Volatility",
     "Synergy",
     "Collateral",
     "Depreciation",
@@ -61,20 +60,10 @@
     "volatility",
     "market cap",
     "compound interest",
-    "underwriting"
+    "underwriting",
+    "Diversification"
   ],
   "story_titles": [
-    "Lawmakers slam Nvidia CEO Jensen Huang after private hearing",
-    "Nvidia’s China issue mapped by recent indictments",
-    "Fed raises rates and hints at more hikes",
-    "Nvidia CEO proposes tracking system to curb chip smuggling",
-    "U.S. AI models dominate benchmark, Chinese models miss top ten",
-    "Kalshi and S&P build NBA team indexes for risk hedging",
-    "Turn a Hobby into a Small Business to Boost Your Allowance",
-    "Build Credit Early, Even Before You Turn 18",
-    "19 Stocks Rise 5% or More While S&P 500 Falls",
-    "Nvidia Changes Chip Shipping to Stop Diversion",
-    "Principal Financial Cyberattack Locks 401(k) Access",
     "Senate passes funding bill just before deadline, averting shutdown",
     "U.S. naval blockade on Iran could spark escalation and lift oil prices",
     "Fed raises rates by a quarter point, borrowing costs rise",
@@ -93,6 +82,17 @@
     "Microsoft President Says Public Trust Is Key to AI Progress",
     "What Is “Neuralese”? AI’s Hidden Language Explained",
     "How to Build an Emergency Fund in Three Easy Steps",
-    "How to Compare Part‑Time Job Offers"
+    "How to Compare Part‑Time Job Offers",
+    "JPMorgan and Jefferies lower 2027 S&P 500 outlook",
+    "Oracle beats earnings expectations, boosting AI outlook",
+    "Nvidia stock falls, wiping out gains since CEO’s return",
+    "Sen. Merkley’s Social Security Plan Raises Taxes on High Earners, Boosts Benefits for Low‑Income Retirees",
+    "Western Leaders Challenge Russia at Trump‑Hosted G20 Summit",
+    "China’s November Economic Data Shows Ongoing Weakness",
+    "Oracle’s Cloud Revenue Jumps 80% and Beats Forecast",
+    "Cloudflare CEO Says AI Will Make the Internet Safer, but Disruption May Follow",
+    "Apple Delays AI Listening Features on Apple Watch to Gather Feedback",
+    "Use the 70‑20‑10 Rule to Budget Your Money",
+    "How Teens Can Start Building Credit Safely"
   ]
 }
