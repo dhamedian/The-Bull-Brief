@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the main reason for 3M's stock price increase?",
     "What is the main reason for the recent increase in global oil prices?",
     "What was the main reason for Tesla's stock price drop today?",
     "What is the main reason for the decline in SK Hynix and Micron stock prices?",
@@ -29,10 +28,10 @@
     "How much market value did Nvidia lose since Jensen Huang’s return as CEO?",
     "Which company announced a $3.5 billion payment for U.S. World Cup broadcast rights?",
     "What has historically happened after the rare Nasdaq‑100 pattern appeared?",
-    "Which company reported an 80% jump in cloud revenue in its latest earnings report?"
+    "Which company reported an 80% jump in cloud revenue in its latest earnings report?",
+    "According to the veteran strategist, why might a Santa Claus rally still happen despite the S&P 500’s recent pullback?"
   ],
   "words_of_day": [
-    "Synergy",
     "Collateral",
     "Depreciation",
     "Momentum",
@@ -61,20 +60,10 @@
     "market cap",
     "compound interest",
     "underwriting",
-    "Diversification"
+    "Diversification",
+    "beta"
   ],
   "story_titles": [
-    "Senate passes funding bill just before deadline, averting shutdown",
-    "U.S. naval blockade on Iran could spark escalation and lift oil prices",
-    "Fed raises rates by a quarter point, borrowing costs rise",
-    "Trump’s involvement in Jensen Huang’s return faces new scrutiny as Nvidia troubles grow",
-    "OpenAI rolls out GPT‑6.3 Astra after lukewarm response to GPT‑6.2",
-    "Rep. Gottheimer says Nvidia CEO put cash ahead of geography in export‑control talk",
-    "Use the 50/30/20 Rule to Build a Simple Budget",
-    "Start Investing Early with a Custodial Brokerage Account",
-    "Rare Nasdaq‑100 pattern reappears, Apple shows weakness",
-    "Destiny USA mall bond wiped out, Triple‑A rating not a guarantee",
-    "Buying an SUV can break your car‑insurance rate lock",
     "Former president says U.S. could go on the offensive against Iran",
     "Analysts say Nvidia should cut its guidance to help chip sector",
     "UK says Russia likely behind energy cyberattack",
@@ -93,6 +82,17 @@
     "Cloudflare CEO Says AI Will Make the Internet Safer, but Disruption May Follow",
     "Apple Delays AI Listening Features on Apple Watch to Gather Feedback",
     "Use the 70‑20‑10 Rule to Budget Your Money",
-    "How Teens Can Start Building Credit Safely"
+    "How Teens Can Start Building Credit Safely",
+    "Santa Claus rally could lift the S&P 500 despite an 11% drop",
+    "2027 market shocks: $50 oil, soaring silver, Japanese bond boom",
+    "Goldman expects only one more Fed rate hike next year",
+    "Australia's central bank sells a large portion of its gold reserves",
+    "China's November economic data shows ongoing weakness",
+    "G20 declaration uses Trump‑coined AI phrase and omits climate and Ukraine",
+    "Nvidia CEO Jensen Huang reveals relationships with foreign nationals",
+    "Coinbase adds 55 stock perpetual futures for U.S. traders",
+    "Trump says he discussed Nvidia CEO allegations with China’s Xi",
+    "Start Building Your Credit Score Early",
+    "Open a 529 College Savings Account"
   ]
 }

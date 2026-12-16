@@ -1,5 +1,12 @@
 [
   {
+    "word": "beta",
+    "definition": "Beta measures how much a stock’s price moves compared to the overall market. A beta above 1 means the stock is more volatile than the market, while below 1 means it’s less volatile.",
+    "example": "Nvidia’s beta of 1.3 shows it tends to rise and fall more sharply than the S&P 500.",
+    "date_iso": "2026-12-16",
+    "brief_url": "story/2026-12-16/santa-claus-rally-could-lift-the-s-p-500-despite-an-11-drop.html"
+  },
+  {
     "word": "compound interest",
     "definition": "Interest earned on both the original amount of money and any interest previously added, causing savings to grow faster over time.",
     "example": "Thanks to compound interest, the money you put into a savings account today could be worth much more in a few years.",
