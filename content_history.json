@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the main reason for the recent increase in global oil prices?",
     "What was the main reason for Tesla's stock price drop today?",
     "What is the main reason for the decline in SK Hynix and Micron stock prices?",
     "What is the main reason for the decline in the 63-year-old chain's financial performance?",
@@ -29,10 +28,10 @@
     "Which company announced a $3.5 billion payment for U.S. World Cup broadcast rights?",
     "What has historically happened after the rare Nasdaq‑100 pattern appeared?",
     "Which company reported an 80% jump in cloud revenue in its latest earnings report?",
-    "According to the veteran strategist, why might a Santa Claus rally still happen despite the S&P 500’s recent pullback?"
+    "According to the veteran strategist, why might a Santa Claus rally still happen despite the S&P 500’s recent pullback?",
+    "Which headline indicated that investors think recession risk is higher than economists do?"
   ],
   "words_of_day": [
-    "Collateral",
     "Depreciation",
     "Momentum",
     "Bankruptcy",
@@ -61,20 +60,10 @@
     "compound interest",
     "underwriting",
     "Diversification",
-    "beta"
+    "beta",
+    "rebalancing"
   ],
   "story_titles": [
-    "Former president says U.S. could go on the offensive against Iran",
-    "Analysts say Nvidia should cut its guidance to help chip sector",
-    "UK says Russia likely behind energy cyberattack",
-    "Meta Outage Halts Instagram, Facebook, and WhatsApp",
-    "Microsoft President Says Public Trust Is Key to AI Progress",
-    "What Is “Neuralese”? AI’s Hidden Language Explained",
-    "How to Build an Emergency Fund in Three Easy Steps",
-    "How to Compare Part‑Time Job Offers",
-    "JPMorgan and Jefferies lower 2027 S&P 500 outlook",
-    "Oracle beats earnings expectations, boosting AI outlook",
-    "Nvidia stock falls, wiping out gains since CEO’s return",
     "Sen. Merkley’s Social Security Plan Raises Taxes on High Earners, Boosts Benefits for Low‑Income Retirees",
     "Western Leaders Challenge Russia at Trump‑Hosted G20 Summit",
     "China’s November Economic Data Shows Ongoing Weakness",
@@ -93,6 +82,17 @@
     "Coinbase adds 55 stock perpetual futures for U.S. traders",
     "Trump says he discussed Nvidia CEO allegations with China’s Xi",
     "Start Building Your Credit Score Early",
-    "Open a 529 College Savings Account"
+    "Open a 529 College Savings Account",
+    "Investors price recession risk about double what economists expect",
+    "Thinkorswim outage disrupts options traders",
+    "AI spending could slow Salesforce growth",
+    "Senator Tim Scott to ask if U.S. slowed chip exports to China",
+    "India targets $2 trillion in exports",
+    "China’s November data shows weaker investment",
+    "Nvidia stock nudges higher as New York probe and CEO’s personal issues loom",
+    "Texas governor backs major TSMC expansion",
+    "Wall Street tightens AI financing but still funds data centers",
+    "Use the 50/30/20 Rule to Build a Simple Weekly Budget",
+    "Turn a Hobby into a Small Side‑Hustle for College Savings"
   ]
 }
