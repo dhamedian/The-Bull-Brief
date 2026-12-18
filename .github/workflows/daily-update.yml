@@ -1,6 +1,7 @@
 # .github/workflows/daily-update.yml
 # Runs every weekday at 10:17 UTC (5:17 AM Eastern in winter). GitHub often starts scheduled runs
 # hours late or skips them, so three backup times follow; a backup does nothing if today's brief is already out.
+# The Cloudflare Worker also starts this run at ~3 AM PT if the brief is missing. No brief on market holidays.
 # Pulls real headlines, asks Groq to write the brief, commits content.json,
 # which redeploys GitHub Pages and (via the push webhook) triggers the email.
 name: Daily AI Content Update
@@ -13,7 +14,7 @@ on:
   workflow_dispatch:             # "Run workflow" button; also how the Cloudflare Worker starts a missed run
     inputs:
       force:
-        description: 'Rebuild even if today''s brief is already out'
+        description: 'Build anyway (even on a weekend/holiday or if today''s brief is already out)'
         type: boolean
         default: false
   push:                          # backup: edit + push .github/run-daily to start a run from git
@@ -32,13 +33,18 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v7
-      - name: Skip if today's brief is already out (pushing .github/run-daily or ticking "force" always rebuilds)
+      - name: Skip weekends, market holidays, and days already published (pushing .github/run-daily or ticking "force" always rebuilds)
         if: github.event_name != 'push' && !inputs.force
         run: |
           TODAY=$(TZ=America/Los_Angeles date +%F)
-          # GitHub's timer can run hours late: a Friday run landing after midnight is a Saturday run.
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=America/Los_Angeles date +%u)" -gt 5 ]; then
+          # No brief on weekends or stock market holidays (holidays.json), whoever started the run:
+          # GitHub's timer can land a Friday run on Saturday, and the Worker can start one any day.
+          if [ "$(TZ=America/Los_Angeles date +%u)" -gt 5 ]; then
             echo "::notice::Weekend in Pacific time; no brief today."
+            echo "SKIP=1" >> "$GITHUB_ENV"
+          fi
+          if python3 -c "import json,sys; sys.exit(0 if sys.argv[1] in json.load(open('holidays.json'))['closed'] else 1)" "$TODAY"; then
+            echo "::notice::$TODAY is a stock market holiday; no brief today."
             echo "SKIP=1" >> "$GITHUB_ENV"
           fi
           # Same problem on weeknights: yesterday's run landing between midnight and 2 AM Pacific

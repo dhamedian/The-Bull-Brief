@@ -38,15 +38,12 @@ WATCHLIST = [("NVDA", "Nvidia"), ("AAPL", "Apple"), ("MSFT", "Microsoft"), ("TSL
              ("META", "Meta"), ("AMZN", "Amazon"), ("GOOGL", "Alphabet")]
 CRYPTO = [("bitcoin", "BTC", "Bitcoin"), ("ethereum", "ETH", "Ethereum")]
 
-# NYSE full-day closures. Update every December (the weekly health check warns
-# when this list runs out). Source: nyse.com/markets/hours-calendars
-NYSE_HOLIDAYS = {
-    "2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19",
-    "2026-07-03", "2026-09-07", "2026-11-26", "2026-12-25",
-    "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18",
-    "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24",
-}
-NYSE_EARLY_CLOSE = {"2026-11-27", "2026-12-24", "2027-11-26"}  # 1:00pm ET
+# NYSE full-day closures and early closes live in holidays.json, the one list the daily
+# workflow, the health check and the Cloudflare Worker also read (no brief on those days).
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "holidays.json"), encoding="utf-8") as _f:
+    _HOLIDAYS = json.load(_f)
+NYSE_HOLIDAYS = set(_HOLIDAYS["closed"])
+NYSE_EARLY_CLOSE = set(_HOLIDAYS["early_close"])  # 1:00pm ET
 
 
 def _get_json(url, timeout=15):

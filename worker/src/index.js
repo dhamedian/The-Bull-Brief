@@ -33,6 +33,9 @@
  */
 
 const SITE = "https://thebullbrief.pages.dev/";
+// Bumped whenever the scheduled behaviour changes; the GitHub health check fails until the
+// deployed Worker reports at least this version (so a forgotten deploy can't go unnoticed).
+const VERSION = 2;
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -68,6 +71,26 @@ async function brevo(env, path, payload, method = "POST") {
 const todayPT = () =>
   new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(new Date());
 
+// Is today (Pacific) a brief day? Weekdays that aren't stock market holidays. The Worker's
+// cron triggers fire every day on purpose: Cloudflare and GitHub don't number weekdays the same
+// way, and "1-5" in Cloudflare silently skipped Fridays. So the code decides, not the cron.
+async function briefDay() {
+  const today = todayPT();
+  const wd = new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", weekday: "short" })
+    .format(new Date());
+  if (wd === "Sat" || wd === "Sun") return { ok: false, reason: `no brief today (${wd}, weekend)` };
+  try {
+    const r = await fetch(`${SITE}holidays.json?t=${Date.now()}`, { cf: { cacheTtl: 0 } });
+    if (r.ok && ((await r.json()).closed || []).includes(today)) {
+      return { ok: false, reason: `no brief today (${today} is a stock market holiday)` };
+    }
+  } catch (e) {
+    // Can't read the holiday list: act like a normal weekday rather than miss a real one.
+    console.log(`holidays.json unreadable: ${e}`);
+  }
+  return { ok: true };
+}
+
 const clean = (t) => String(t || "").replace(/[<>&"]/g, "");
 
 async function sender(env) {
@@ -82,6 +105,8 @@ async function sender(env) {
 async function dailyEmail(env, send) {
   if (!env.BREVO_API_KEY) return { send: false, reason: "no Brevo key" };
   if ((env.DAILY_EMAIL || "").toLowerCase() === "off") return { send: false, reason: "DAILY_EMAIL is off" };
+  const day = await briefDay();
+  if (!day.ok) return { send: false, reason: day.reason };
   const today = todayPT();
   const r = await fetch(`${SITE}content.json?t=${Date.now()}`, { cf: { cacheTtl: 0 } });
   if (!r.ok) return { send: false, reason: `content.json HTTP ${r.status}` };
@@ -143,7 +168,13 @@ Didn't sign up? Just ignore this email. Every daily brief has a one-click unsubs
 
 export default {
   async scheduled(event, env, ctx) {
-    const result = await dailyEmail(env, true);
+    let result;
+    try {
+      result = await dailyEmail(env, true);
+    } catch (e) {
+      // A network error must not skip the backup trigger and the alarm below.
+      result = { send: false, reason: `error: ${e}` };
+    }
     console.log(`Daily email (${event.cron}): ${JSON.stringify(result)}`);
     if (env.GITHUB_TOKEN && /^brief is dated /.test(result.reason || "")) {
       // Today's brief is missing: ask GitHub to run the daily workflow now.
@@ -163,7 +194,8 @@ export default {
     }
     // Last email slot of the day and nothing went out: tell the owner, so a missed day
     // can never pass silently again (this alarm doesn't depend on GitHub at all).
-    if (event.cron === "0 17 * * 1-5" && !result.send && !/already exists/.test(result.reason || "")) {
+    const lastSlot = new Date(event.scheduledTime).getUTCHours() === 17;
+    if (lastSlot && !result.send && !/already exists|^no brief today/.test(result.reason || "")) {
       const from = await sender(env);
       if (from) {
         const r = await brevo(env, "/smtp/email", {
@@ -206,7 +238,7 @@ Reason: ${result.reason}
                        "User-Agent": "bull-brief-worker", "X-GitHub-Api-Version": "2022-11-28" } });
         gh = g.status === 422 ? true : `HTTP ${g.status}`;
       }
-      return json({ ok: true, brevo: r ? r.ok : "no key", github_backup: gh }, 200, cors);
+      return json({ ok: true, version: VERSION, brevo: r ? r.ok : "no key", github_backup: gh }, 200, cors);
     }
     if (pathname === "/email-status" && request.method === "GET") {
       return json(await dailyEmail(env, false), 200, cors);

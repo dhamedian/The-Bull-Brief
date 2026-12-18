@@ -124,6 +124,20 @@ def github_backup():
     return "worker can start the daily run"
 
 
+WORKER_VERSION = 2  # must match VERSION in worker/src/index.js
+
+
+def worker_version():
+    # Worker changes only take effect once deployed to Cloudflare. Fail until they are, so a
+    # fix sitting undeployed in git (like the Friday cron bug) can't be mistaken for a fix.
+    _, body = get("https://bull-brief.dhamedian1.workers.dev/health")
+    v = json.loads(body).get("version") or 1
+    if v < WORKER_VERSION:
+        return ("FAIL", "Worker deployed", f"Cloudflare is running worker v{v}, the repo has v{WORKER_VERSION}. "
+                "Deploy it: Actions > Deploy Cloudflare Worker > Run workflow (see docs/OWNER_STEPS.md)")
+    return f"worker v{v} is live"
+
+
 def site_assets():
     html = get(SITE)[1].decode("utf-8", "replace")
     fonts = re.findall(r'href="(https://fonts\.googleapis\.com/css2\?[^"]+)"', html)
@@ -158,7 +172,8 @@ def freshness():
     if now.hour < 5:
         today -= datetime.timedelta(days=1)
     latest = today
-    while latest.weekday() >= 5:
+    # The newest day that should have a brief: skip weekends and market holidays.
+    while latest.weekday() >= 5 or latest.isoformat() in market_data.NYSE_HOLIDAYS:
         latest -= datetime.timedelta(days=1)
     age = (latest - datetime.date.fromisoformat(iso)).days
     if age > 0:
@@ -186,6 +201,7 @@ def main():
     check("Frankfurter (ECB)", frankfurter)
     check("Brevo API", brevo)
     check("Backup trigger", github_backup)
+    check("Worker deployed", worker_version)
     check("Site assets", site_assets)
     check("Content freshness", freshness)
     check("NYSE holidays", holiday_calendar)

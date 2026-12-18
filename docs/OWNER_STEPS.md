@@ -3,6 +3,35 @@
 Everything here needs your logins, so the code can't do it for you. Do them **in order**.
 Each step says how you'll know it worked.
 
+## Right now (Dec 18): deploy the Worker fix (10 min, once)
+
+**Why:** on Friday Dec 18 the Worker did nothing all day (no 6 AM ET run, no email). Cloudflare
+numbers weekdays differently from GitHub, so its `1-5` schedule skipped Fridays (and would have
+fired on Sundays). The fix (Worker v2: runs every day, skips weekends and market holidays in code)
+is in git but only works once it's deployed to Cloudflare. Until then the health check fails with
+"Worker deployed".
+
+**Easiest: let GitHub deploy it for you (now and every future Worker change).**
+1. Cloudflare dashboard → top right profile icon → **My Profile** → **API Tokens** →
+   **Create Token** → template **Edit Cloudflare Workers** → **Use template**.
+2. Account Resources: **Include** → your account. Zone Resources: **All zones** (fine, you have
+   none). → **Continue to summary** → **Create Token** → copy it (shown once).
+3. GitHub repo → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**
+   → name `CLOUDFLARE_API_TOKEN`, paste → **Add secret**.
+4. Repo → **Actions** → **Deploy Cloudflare Worker** → **Run workflow** → `main` → **Run workflow**.
+   ✅ Worked when the run is green and its last step says "Worker reports version 2".
+   (If it says the token can see more than one account: also add secret `CLOUDFLARE_ACCOUNT_ID`,
+   copied from Cloudflare → Workers & Pages → right sidebar **Account ID**, and run it again.)
+
+Your Worker secrets (`BREVO_API_KEY`, `GITHUB_TOKEN`) and dashboard variables are kept.
+
+**Plan B, by hand:** Cloudflare → Workers & Pages → **bull-brief** → **Edit code** → replace
+everything with `worker/src/index.js` from the repo → **Deploy**. Then **Settings** → **Triggers**
+→ **Cron Triggers**: change all five to every day: `0 11 * * *`, `45 11 * * *`, `0 13 * * *`,
+`30 15 * * *`, `0 17 * * *`. ✅ https://bull-brief.dhamedian1.workers.dev/health shows `"version":2`.
+
+---
+
 ## Right now (Dec 2): three quick things
 
 **A. Restart GitHub's schedule (3 min).** On Dec 2 neither scheduled workflow fired (daily run at

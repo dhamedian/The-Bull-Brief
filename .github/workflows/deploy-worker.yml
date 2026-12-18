@@ -1,0 +1,48 @@
+# .github/workflows/deploy-worker.yml
+# Deploys the Cloudflare Worker (worker/) whenever its code or config changes on main, or on demand.
+# Needs the repo secret CLOUDFLARE_API_TOKEN (and CLOUDFLARE_ACCOUNT_ID if the token can see more
+# than one account). Setup: docs/OWNER_STEPS.md. Without the token this does nothing (no red run).
+# The Worker's own secrets (BREVO_API_KEY, GITHUB_TOKEN) and dashboard variables are kept.
+name: Deploy Cloudflare Worker
+on:
+  push:
+    branches: [main]
+    paths: ['worker/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: deploy-worker
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check the Cloudflare token is set
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::warning::CLOUDFLARE_API_TOKEN isn't set, so the Worker was NOT deployed. See docs/OWNER_STEPS.md."
+            echo "NO_TOKEN=1" >> "$GITHUB_ENV"
+          fi
+      - name: Deploy
+        if: env.NO_TOKEN != '1'
+        working-directory: worker
+        run: |
+          node --version   # GitHub's runner image ships Node; wrangler 4 needs a current LTS
+          npx --yes wrangler@4 deploy
+      - name: Confirm the new version is live
+        if: env.NO_TOKEN != '1'
+        run: |
+          WANT=$(grep -oP 'const VERSION = \K[0-9]+' worker/src/index.js)
+          for i in 1 2 3 4 5 6; do
+            GOT=$(curl -fsS https://bull-brief.dhamedian1.workers.dev/health | python3 -c "import json,sys; print(json.load(sys.stdin).get('version', 1))" || echo 0)
+            echo "Worker reports version $GOT (want $WANT)"
+            [ "$GOT" = "$WANT" ] && exit 0
+            sleep 10
+          done
+          echo "::error::Deployed, but the Worker still reports version $GOT"; exit 1
