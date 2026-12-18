@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What was the main reason for Tesla's stock price drop today?",
     "What is the main reason for the decline in SK Hynix and Micron stock prices?",
     "What is the main reason for the decline in the 63-year-old chain's financial performance?",
     "What is the main reason behind the 52-year-old international restaurant chain's decision to close all its locations?",
@@ -29,10 +28,10 @@
     "What has historically happened after the rare Nasdaq‑100 pattern appeared?",
     "Which company reported an 80% jump in cloud revenue in its latest earnings report?",
     "According to the veteran strategist, why might a Santa Claus rally still happen despite the S&P 500’s recent pullback?",
-    "Which headline indicated that investors think recession risk is higher than economists do?"
+    "Which headline indicated that investors think recession risk is higher than economists do?",
+    "By how much does Google claim its Gemini Helium AI model can cut coding costs?"
   ],
   "words_of_day": [
-    "Depreciation",
     "Momentum",
     "Bankruptcy",
     "Compound Interest",
@@ -61,20 +60,10 @@
     "underwriting",
     "Diversification",
     "beta",
-    "rebalancing"
+    "rebalancing",
+    "spread"
   ],
   "story_titles": [
-    "Sen. Merkley’s Social Security Plan Raises Taxes on High Earners, Boosts Benefits for Low‑Income Retirees",
-    "Western Leaders Challenge Russia at Trump‑Hosted G20 Summit",
-    "China’s November Economic Data Shows Ongoing Weakness",
-    "Oracle’s Cloud Revenue Jumps 80% and Beats Forecast",
-    "Cloudflare CEO Says AI Will Make the Internet Safer, but Disruption May Follow",
-    "Apple Delays AI Listening Features on Apple Watch to Gather Feedback",
-    "Use the 70‑20‑10 Rule to Budget Your Money",
-    "How Teens Can Start Building Credit Safely",
-    "Santa Claus rally could lift the S&P 500 despite an 11% drop",
-    "2027 market shocks: $50 oil, soaring silver, Japanese bond boom",
-    "Goldman expects only one more Fed rate hike next year",
     "Australia's central bank sells a large portion of its gold reserves",
     "China's November economic data shows ongoing weakness",
     "G20 declaration uses Trump‑coined AI phrase and omits climate and Ukraine",
@@ -93,6 +82,17 @@
     "Texas governor backs major TSMC expansion",
     "Wall Street tightens AI financing but still funds data centers",
     "Use the 50/30/20 Rule to Build a Simple Weekly Budget",
-    "Turn a Hobby into a Small Side‑Hustle for College Savings"
+    "Turn a Hobby into a Small Side‑Hustle for College Savings",
+    "Micron’s earnings miss pulls down AI‑related stocks",
+    "Micron’s streak of blowout earnings may be ending",
+    "Micron earnings put tech‑fuelled rally to the test",
+    "Fed May Replace Dot Plot with Narrative Guidance",
+    "NY Fed’s Williams Says AI‑Driven Inflation May Need Higher Rates",
+    "Chicago Fed’s Goolsbee Calls AI a Dangerous Inflation Threat",
+    "Google’s Gemini Helium AI can lower coding costs by up to 30%",
+    "Nvidia asks cloud providers to report export‑control violations",
+    "Micron invests $100 billion in AI chips for New York’s Rust Belt",
+    "How to Ask for a Higher Hourly Wage at Your Part‑Time Job",
+    "Earn Cash‑Back on Everyday Purchases"
   ]
 }
