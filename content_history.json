@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the main reason behind the 52-year-old international restaurant chain's decision to close all its locations?",
     "What is the main reason for the decline in SpaceX's stock price ahead of its Q2 earnings report?",
     "What is the main reason for the decline in US economic growth in the second quarter?",
     "What is the main reason for the recent increase in Amazon's stock price?",
@@ -29,10 +28,10 @@
     "Which headline indicated that investors think recession risk is higher than economists do?",
     "By how much does Google claim its Gemini Helium AI model can cut coding costs?",
     "Which headline noted that the U.S. defense spending bill failed for the first time in over six decades?",
-    "Which sector was most directly affected by the MATCH Act?"
+    "Which sector was most directly affected by the MATCH Act?",
+    "Which company announced a $70 billion investment plan for 2026 to deepen AI companies’ reliance on its chips?"
   ],
   "words_of_day": [
-    "Compound Interest",
     "Hedging",
     "Hyperinflation",
     "Liquidity",
@@ -61,20 +60,10 @@
     "rebalancing",
     "spread",
     "securitization",
-    "Yield curve"
+    "Yield curve",
+    "run rate"
   ],
   "story_titles": [
-    "Fed May Replace Dot Plot with Narrative Guidance",
-    "NY Fed’s Williams Says AI‑Driven Inflation May Need Higher Rates",
-    "Chicago Fed’s Goolsbee Calls AI a Dangerous Inflation Threat",
-    "Google’s Gemini Helium AI can lower coding costs by up to 30%",
-    "Nvidia asks cloud providers to report export‑control violations",
-    "Micron invests $100 billion in AI chips for New York’s Rust Belt",
-    "How to Ask for a Higher Hourly Wage at Your Part‑Time Job",
-    "Earn Cash‑Back on Everyday Purchases",
-    "Morgan Stanley says three stock hurdles are gone",
-    "Bond managers spot upside in 2027",
-    "Fed may replace the dot plot with a new guide",
     "Defense Bill Stalls for First Time in Over 60 Years",
     "Rubio Says U.S. Far From Ending Iran Conflict as Hormuz Attacks Continue",
     "Congress Looks at New Auto‑IRA Rules to Grow Retirement Savings",
@@ -93,6 +82,17 @@
     "Nvidia CEO Jensen Huang Promises Tireless Effort to Regain Trust",
     "Anthropic and OpenAI Release New AI Models Amid Safety Debate",
     "Create a Simple Emergency Fund",
-    "Pick a Part‑Time Job That Builds Skills"
+    "Pick a Part‑Time Job That Builds Skills",
+    "S&P 500 would drop to 3,290 without Fed decision days",
+    "Nvidia’s $70 billion 2026 plan deepens AI firms’ reliance on its chips",
+    "Treasury yields hold steady ahead of PCE inflation data",
+    "IMF says Ukraine’s debt is unsustainable",
+    "Bitcoin rises after AI study eases quantum‑security worries",
+    "Late‑season tree sales show shoppers are cautious",
+    "OpenAI’s ‘wedding’ report warns against treating AI like a person",
+    "SpaceX recovers Starship booster and spacecraft in first test‑flight catch",
+    "Jim Cramer sees real earnings potential in SpaceX",
+    "Build Credit with a Small Loan from a Community Bank",
+    "Start a Micro‑Portfolio with Fractional Shares"
   ]
 }
