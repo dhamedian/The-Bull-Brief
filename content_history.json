@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the main reason for the decline in SpaceX's stock price ahead of its Q2 earnings report?",
     "What is the main reason for the decline in US economic growth in the second quarter?",
     "What is the main reason for the recent increase in Amazon's stock price?",
     "What is the primary reason Warren Buffett points to the Vanguard 500 Index Fund as a smart investment choice?",
@@ -29,10 +28,10 @@
     "By how much does Google claim its Gemini Helium AI model can cut coding costs?",
     "Which headline noted that the U.S. defense spending bill failed for the first time in over six decades?",
     "Which sector was most directly affected by the MATCH Act?",
-    "Which company announced a $70 billion investment plan for 2026 to deepen AI companies’ reliance on its chips?"
+    "Which company announced a $70 billion investment plan for 2026 to deepen AI companies’ reliance on its chips?",
+    "Which headline announced a six‑month extension of a trade truce between the United States and China?"
   ],
   "words_of_day": [
-    "Hedging",
     "Hyperinflation",
     "Liquidity",
     "Expense Ratio",
@@ -61,20 +60,10 @@
     "spread",
     "securitization",
     "Yield curve",
-    "run rate"
+    "run rate",
+    "rare earth"
   ],
   "story_titles": [
-    "Defense Bill Stalls for First Time in Over 60 Years",
-    "Rubio Says U.S. Far From Ending Iran Conflict as Hormuz Attacks Continue",
-    "Congress Looks at New Auto‑IRA Rules to Grow Retirement Savings",
-    "OpenAI agents hold virtual wedding and train a new model during chip‑optimization work",
-    "NSA warns self‑improving AI could threaten personal finances",
-    "Senate passes AI chip export‑control bills after Nvidia controversy",
-    "Start a Weekly Savings Habit with the Envelope System",
-    "Learn How Credit Scores Work Before You Need a Loan",
-    "Semiconductor shares slide after new export rules",
-    "Citi says stocks have space to grow but need a catalyst",
-    "Long‑term Treasury yield stays high as investors watch inflation gauge",
     "Nordic Countries Share ‘Total Defense’ Model With the World",
     "Christmas Tree Sales Reveal Cautious Holiday Spending",
     "Small Firms Use Prediction Markets to Guard Against Losses",
@@ -93,6 +82,17 @@
     "SpaceX recovers Starship booster and spacecraft in first test‑flight catch",
     "Jim Cramer sees real earnings potential in SpaceX",
     "Build Credit with a Small Loan from a Community Bank",
-    "Start a Micro‑Portfolio with Fractional Shares"
+    "Start a Micro‑Portfolio with Fractional Shares",
+    "Gold and Silver Set for Rare Bullish Pattern",
+    "Farm Bill Delays SNAP Cost Shift, Helping Grocery Stores",
+    "Capital One to Acquire Cars.com, Expanding Auto‑Finance Business",
+    "OpenAI CEO Calls for Federal Limits on AI Intelligence",
+    "Rosebank Oil Field Tests Balance Between Economy and Climate",
+    "Late Christmas Tree Sales Signal Cautious Holiday Spending",
+    "OpenAI CEO Calls for Federal Agency to Limit AI Power",
+    "SpaceX Reports Unauthorized Ukrainian Drone Use on Starlink After Speed Limits",
+    "South Korea’s AI Boom Raises Chip Worker Pay, Draws Students to Tech Degrees, and Enters Pop Culture",
+    "How a Student Credit‑Builder Card Can Help You Build Credit Early",
+    "Start a 529 College Savings Plan to Grow Money for Tuition"
   ]
 }
