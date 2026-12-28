@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the main reason for the decline in US economic growth in the second quarter?",
     "What is the main reason for the recent increase in Amazon's stock price?",
     "What is the primary reason Warren Buffett points to the Vanguard 500 Index Fund as a smart investment choice?",
     "What is the potential impact of SpaceX's earnings on Tesla's stock price?",
@@ -29,10 +28,10 @@
     "Which headline noted that the U.S. defense spending bill failed for the first time in over six decades?",
     "Which sector was most directly affected by the MATCH Act?",
     "Which company announced a $70 billion investment plan for 2026 to deepen AI companies’ reliance on its chips?",
-    "Which headline announced a six‑month extension of a trade truce between the United States and China?"
+    "Which headline announced a six‑month extension of a trade truce between the United States and China?",
+    "Which headline warned that AI could outpace current security defenses?"
   ],
   "words_of_day": [
-    "Hyperinflation",
     "Liquidity",
     "Expense Ratio",
     "Valuation",
@@ -61,20 +60,10 @@
     "securitization",
     "Yield curve",
     "run rate",
-    "rare earth"
+    "rare earth",
+    "recession"
   ],
   "story_titles": [
-    "Nordic Countries Share ‘Total Defense’ Model With the World",
-    "Christmas Tree Sales Reveal Cautious Holiday Spending",
-    "Small Firms Use Prediction Markets to Guard Against Losses",
-    "Chip Stocks Drop After House Tightens AI Export Rules",
-    "Nvidia CEO Jensen Huang Promises Tireless Effort to Regain Trust",
-    "Anthropic and OpenAI Release New AI Models Amid Safety Debate",
-    "Create a Simple Emergency Fund",
-    "Pick a Part‑Time Job That Builds Skills",
-    "S&P 500 would drop to 3,290 without Fed decision days",
-    "Nvidia’s $70 billion 2026 plan deepens AI firms’ reliance on its chips",
-    "Treasury yields hold steady ahead of PCE inflation data",
     "IMF says Ukraine’s debt is unsustainable",
     "Bitcoin rises after AI study eases quantum‑security worries",
     "Late‑season tree sales show shoppers are cautious",
@@ -93,6 +82,17 @@
     "SpaceX Reports Unauthorized Ukrainian Drone Use on Starlink After Speed Limits",
     "South Korea’s AI Boom Raises Chip Worker Pay, Draws Students to Tech Degrees, and Enters Pop Culture",
     "How a Student Credit‑Builder Card Can Help You Build Credit Early",
-    "Start a 529 College Savings Plan to Grow Money for Tuition"
+    "Start a 529 College Savings Plan to Grow Money for Tuition",
+    "How a $2.5 Million Home Sale Leaves a Retiree Seeking $150,000 in Rental Income",
+    "Buying an SUV Could End a Car‑Insurance Rate Lock and Double Premiums",
+    "Super‑Rich Investment Trends for 2027: AI Picks and Private‑Credit Debate",
+    "Trump Claims U.S. Hit Cuban Drone Facility with Precision Strike",
+    "Iran Says Its Nuclear Work Is Stronger, Rejects More Inspections",
+    "Chinese Car Makers Challenge UK Designs, Sparking Auto Fight",
+    "AI speeds up cyberattacks, but hackers still use old tricks",
+    "AI reshapes South Korea’s jobs, schools, and pop culture",
+    "Santa Claus rally hopes meet chip export worries",
+    "Start a Small Side Hustle with Online Gigs",
+    "Open a Low‑Fee Investment Account with Student Discounts"
   ]
 }
