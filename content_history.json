@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the main reason for the recent increase in Amazon's stock price?",
     "What is the primary reason Warren Buffett points to the Vanguard 500 Index Fund as a smart investment choice?",
     "What is the potential impact of SpaceX's earnings on Tesla's stock price?",
     "What is the main reason for the increase in Uber's investment in robotaxi technology?",
@@ -29,10 +28,10 @@
     "Which sector was most directly affected by the MATCH Act?",
     "Which company announced a $70 billion investment plan for 2026 to deepen AI companies’ reliance on its chips?",
     "Which headline announced a six‑month extension of a trade truce between the United States and China?",
-    "Which headline warned that AI could outpace current security defenses?"
+    "Which headline warned that AI could outpace current security defenses?",
+    "Which recent headline indicated that Treasury yields moved higher while investors awaited a Federal Reserve report?"
   ],
   "words_of_day": [
-    "Liquidity",
     "Expense Ratio",
     "Valuation",
     "Diversification",
@@ -61,20 +60,10 @@
     "Yield curve",
     "run rate",
     "rare earth",
-    "recession"
+    "recession",
+    "liquidity"
   ],
   "story_titles": [
-    "IMF says Ukraine’s debt is unsustainable",
-    "Bitcoin rises after AI study eases quantum‑security worries",
-    "Late‑season tree sales show shoppers are cautious",
-    "OpenAI’s ‘wedding’ report warns against treating AI like a person",
-    "SpaceX recovers Starship booster and spacecraft in first test‑flight catch",
-    "Jim Cramer sees real earnings potential in SpaceX",
-    "Build Credit with a Small Loan from a Community Bank",
-    "Start a Micro‑Portfolio with Fractional Shares",
-    "Gold and Silver Set for Rare Bullish Pattern",
-    "Farm Bill Delays SNAP Cost Shift, Helping Grocery Stores",
-    "Capital One to Acquire Cars.com, Expanding Auto‑Finance Business",
     "OpenAI CEO Calls for Federal Limits on AI Intelligence",
     "Rosebank Oil Field Tests Balance Between Economy and Climate",
     "Late Christmas Tree Sales Signal Cautious Holiday Spending",
@@ -93,6 +82,17 @@
     "AI reshapes South Korea’s jobs, schools, and pop culture",
     "Santa Claus rally hopes meet chip export worries",
     "Start a Small Side Hustle with Online Gigs",
-    "Open a Low‑Fee Investment Account with Student Discounts"
+    "Open a Low‑Fee Investment Account with Student Discounts",
+    "Treasury Yields Rise While Markets Await Fed Minutes",
+    "Housing Prices Keep Climbing Even as Sales Slow",
+    "Nvidia Seen as a Surprise Pick for 2027",
+    "Trump Says U.S. Controls Hormuz Strait; Iran Questions Commitment",
+    "Trump Calls Fed the Nation’s Biggest Enemy and Urges Lower Rates",
+    "Six Charts Show How AI, Oil and Policy Shook 2026 Markets",
+    "NSA Warns Rogue AI Could Drain Bank Accounts",
+    "New U.S. Chip Export Rules Test Trade Truce with China",
+    "Singapore Charges Former Nvidia Customer Over $162 Million in Server Deal",
+    "How to Build a Teen Emergency Fund in Three Easy Steps",
+    "Open a Custodial Investment Account with Your First Job"
   ]
 }
