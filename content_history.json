@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the primary reason Warren Buffett points to the Vanguard 500 Index Fund as a smart investment choice?",
     "What is the potential impact of SpaceX's earnings on Tesla's stock price?",
     "What is the main reason for the increase in Uber's investment in robotaxi technology?",
     "What is the potential valuation of Amazon's stake in AI startup Anthropic?",
@@ -29,10 +28,10 @@
     "Which company announced a $70 billion investment plan for 2026 to deepen AI companies’ reliance on its chips?",
     "Which headline announced a six‑month extension of a trade truce between the United States and China?",
     "Which headline warned that AI could outpace current security defenses?",
-    "Which recent headline indicated that Treasury yields moved higher while investors awaited a Federal Reserve report?"
+    "Which recent headline indicated that Treasury yields moved higher while investors awaited a Federal Reserve report?",
+    "Which headline highlighted a technical market signal that could indicate future downside risk?"
   ],
   "words_of_day": [
-    "Expense Ratio",
     "Valuation",
     "Diversification",
     "IPO",
@@ -61,20 +60,10 @@
     "run rate",
     "rare earth",
     "recession",
-    "liquidity"
+    "liquidity",
+    "fiduciary"
   ],
   "story_titles": [
-    "OpenAI CEO Calls for Federal Limits on AI Intelligence",
-    "Rosebank Oil Field Tests Balance Between Economy and Climate",
-    "Late Christmas Tree Sales Signal Cautious Holiday Spending",
-    "OpenAI CEO Calls for Federal Agency to Limit AI Power",
-    "SpaceX Reports Unauthorized Ukrainian Drone Use on Starlink After Speed Limits",
-    "South Korea’s AI Boom Raises Chip Worker Pay, Draws Students to Tech Degrees, and Enters Pop Culture",
-    "How a Student Credit‑Builder Card Can Help You Build Credit Early",
-    "Start a 529 College Savings Plan to Grow Money for Tuition",
-    "How a $2.5 Million Home Sale Leaves a Retiree Seeking $150,000 in Rental Income",
-    "Buying an SUV Could End a Car‑Insurance Rate Lock and Double Premiums",
-    "Super‑Rich Investment Trends for 2027: AI Picks and Private‑Credit Debate",
     "Trump Claims U.S. Hit Cuban Drone Facility with Precision Strike",
     "Iran Says Its Nuclear Work Is Stronger, Rejects More Inspections",
     "Chinese Car Makers Challenge UK Designs, Sparking Auto Fight",
@@ -93,6 +82,17 @@
     "New U.S. Chip Export Rules Test Trade Truce with China",
     "Singapore Charges Former Nvidia Customer Over $162 Million in Server Deal",
     "How to Build a Teen Emergency Fund in Three Easy Steps",
-    "Open a Custodial Investment Account with Your First Job"
+    "Open a Custodial Investment Account with Your First Job",
+    "Retirees worry 401(k)s could run out – Why it matters for everyone",
+    "Treasury yields rise as investors await Fed minutes",
+    "2026 market turbulence: AI bets and oil shocks in six charts",
+    "U.S. patience with Cuba’s dictatorship is limited",
+    "Asian banks hit by cyberattacks that moved $20 million",
+    "Prediction markets grew fast in 2026; regulators look ahead",
+    "Top AI CEOs to Testify Before Democratic‑Led Congress",
+    "Google Says Hacker Stole Gemini AI Model Code",
+    "House Democrats Call Top AI CEOs to Testify in February",
+    "Create an Emergency Fund Using the 3‑Month Rule",
+    "Start Building Credit Early with a Student Credit Card"
   ]
 }
