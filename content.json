@@ -1,245 +1,245 @@
 {
   "breaking_news": {
-    "text": "U.S. stock indexes recorded their first “death cross” since April 2025, a technical signal that could foreshadow a market pullback.",
+    "text": "Oil prices jumped 6% after reports President Donald Trump is weighing major new strikes on Iran, sending Brent and WTI to their biggest annual gain in five years.",
     "source": {
-      "source": "MarketWatch",
-      "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-      "published": "2026-12-30T01:33:00+00:00"
+      "source": "CNBC",
+      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "published": "2026-12-31T10:34:24+00:00"
     }
   },
   "market_stories": [
     {
-      "title": "Retirees worry 401(k)s could run out – Why it matters for everyone",
-      "summary": "Many retirees fear their retirement savings may not last. Younger workers often spend as if paychecks never end. A 401(k) is a tax‑advantaged retirement account that grows tax‑deferred. Saving early and avoiding big withdrawals helps protect long‑term security.",
-      "fullContent": "<p>Retirees are warning that their 401(k) balances could run out before they are done working, and many younger workers treat each paycheck as if it will never end.</p><h4>What a 401(k) is</h4><p>A 401(k) is an employer‑sponsored retirement account. Workers set aside part of their salary before taxes are taken out. The money grows tax‑deferred, so it can compound over time.</p><div class='highlight'>Many retirees say they are very worried their 401(k) will not last.</div><h4>What This Means For You</h4><p>Even if you don’t have a job yet, opening a custodial Roth IRA or a simple savings account can help you start the habit of saving for the future.</p>",
+      "title": "Copper Prices Jump After Trump Tariff, Miners Win, Homebuilders Lose",
+      "summary": "Trump’s new tariff on imported copper pushed copper prices higher. Mining firms saw gains, while homebuilders faced higher costs.",
+      "fullContent": "<p>President Trump announced a tariff on imported copper. A tariff is a tax on goods from other countries. The tax makes foreign copper more expensive, so U.S. miners can charge more.</p><h4>Who Gains and Who Loses</h4><div class='highlight'>Copper miners rallied, while homebuilders slipped.</div><h4>Why It Matters to You</h4><p>Higher copper can raise the price of electronics and the cost of building a home. That could affect the price of a phone or a future house.</p>",
       "mins": "3 min read",
       "cat": "Markets",
       "catClass": "tag-market",
       "featured": true,
       "source": {
         "source": "MarketWatch",
-        "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-        "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-        "published": "2026-12-29T23:45:00+00:00"
+        "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
+        "url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+        "published": "2026-12-31T09:59:00+00:00"
       },
-      "permalink": "story/2026-12-30/retirees-worry-401-k-s-could-run-out-why-it-matters-for-ever.html"
+      "permalink": "story/2026-12-31/copper-prices-jump-after-trump-tariff-miners-win-homebuilder.html"
     },
     {
-      "title": "Treasury yields rise as investors await Fed minutes",
-      "summary": "U.S. Treasury yields ticked higher while markets waited for the Federal Reserve’s meeting notes. Higher yields can push up borrowing costs for mortgages and student loans. Knowing this helps you see how loan rates might change.",
-      "fullContent": "<p>U.S. Treasury yields inched up on Wednesday as traders considered the chance that the Federal Reserve could raise rates in the new year.</p><h4>Why yields matter</h4><p>A Treasury yield is the interest rate the government pays on its debt. When yields go up, existing bond prices fall, and new loans – like mortgages and student loans – often become more expensive.</p><div class='highlight'>The 10‑year Treasury yield rose slightly.</div><h4>What This Means For You</h4><p>If you plan to take out a student loan or a mortgage soon, watch Treasury yields because they influence the rates lenders will offer.</p>",
+      "title": "Cybersecurity Stocks Expected to Rise in 2027 After AI‑Driven Breaches",
+      "summary": "AI‑linked cyber attacks have raised concerns, and analysts say cybersecurity stocks could climb again in 2027.",
+      "fullContent": "<p>Recent cyber attacks that used artificial intelligence have alarmed businesses. When attacks increase, companies buy more security tools.</p><h4>What Are Cybersecurity Stocks?</h4><p>These are shares of firms that sell software to stop hackers. More threats mean higher demand for their products, which can lift stock prices.</p><div class='highlight'>Analysts expect the sector to soar again in 2027.</div><h4>Why It Matters to You</h4><p>Understanding this trend can help you think about future jobs or smart investing choices.</p>",
+      "mins": "3 min read",
+      "cat": "Markets",
+      "catClass": "tag-market",
+      "featured": false,
+      "source": {
+        "source": "MarketWatch",
+        "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+        "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+        "published": "2026-12-30T22:42:00+00:00"
+      },
+      "permalink": "story/2026-12-31/cybersecurity-stocks-expected-to-rise-in-2027-after-ai-drive.html"
+    },
+    {
+      "title": "Restaurant Bankruptcies Reach Record High in 2026",
+      "summary": "At least 790 restaurants filed for bankruptcy in 2026, the most ever recorded.",
+      "fullContent": "<p>In 2026, restaurant bankruptcies hit a new record, with at least 790 filings reported by BankruptcyData.</p><h4>What Drove the Wave?</h4><p>Rising food costs and higher wages squeezed profits. Many diners turned to cheaper meals or cooking at home.</p><div class='highlight'>The record number of filings signals stress in the industry.</div><h4>Why It Matters to You</h4><p>If you’re looking for a part‑time job in food service, competition may be tougher, and menu prices could rise.</p>",
       "mins": "3 min read",
       "cat": "Markets",
       "catClass": "tag-market",
       "featured": false,
       "source": {
         "source": "CNBC",
-        "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-        "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-        "published": "2026-12-30T10:15:02+00:00"
+        "title": "Restaurant bankruptcies hit record high in 2026",
+        "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+        "published": "2026-12-30T17:39:28+00:00"
       },
-      "permalink": "story/2026-12-30/treasury-yields-rise-as-investors-await-fed-minutes.html"
-    },
-    {
-      "title": "2026 market turbulence: AI bets and oil shocks in six charts",
-      "summary": "Six charts show how big bets on artificial intelligence and sudden oil supply shocks moved markets in 2026. The charts track sharp gains in AI stocks and a drop in oil prices after supply cuts. Understanding these moves shows how tech and energy trends can affect future jobs.",
-      "fullContent": "<p>A visual roundup of 2026 highlights how artificial‑intelligence investments and oil‑price shocks moved markets.</p><h4>Key chart takeaways</h4><p>One chart shows AI‑focused stocks climbing sharply, while another shows Brent crude falling after supply cuts were announced.</p><div class='highlight'>AI‑related equities added a huge amount of market value in 2026.</div><h4>What This Means For You</h4><p>If you’re interested in tech or energy careers, these shifts point to where new jobs may appear and which sectors might offer internships.</p>",
-      "mins": "3 min read",
-      "cat": "Markets",
-      "catClass": "tag-market",
-      "featured": false,
-      "source": {
-        "source": "CNBC Finance",
-        "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-        "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-        "published": "2026-12-28T17:31:11+00:00"
-      },
-      "permalink": "story/2026-12-30/2026-market-turbulence-ai-bets-and-oil-shocks-in-six-charts.html"
+      "permalink": "story/2026-12-31/restaurant-bankruptcies-reach-record-high-in-2026.html"
     }
   ],
   "world_stories": [
     {
-      "title": "U.S. patience with Cuba’s dictatorship is limited",
-      "summary": "A former U.S. president said the United States wants a free Cuba and that its patience with the current regime is not unlimited. He urged a quick transition to democracy.",
-      "fullContent": "<p>The former president told reporters that U.S. patience with Cuba’s dictatorship is not unlimited.</p><h4>What a dictatorship means</h4><p>A dictatorship is a rule where power is concentrated in one leader or a small group, and citizens cannot vote freely.</p><div class='highlight'>The former president said the change in Cuba should happen quickly.</div><h4>Why this matters to you</h4><p>U.S. policy can affect travel rules, visa requirements, and the price of Cuban products in American stores.</p>",
+      "title": "Pentagon says China practiced ways to block U.S. troops in a Taiwan clash",
+      "summary": "The Pentagon reports that China ran drills to practice blocking or seizing Taiwan while keeping U.S. forces out. The move shows rising tension in a key Asia‑Pacific area and could affect tech supplies and jobs.",
+      "fullContent": "<p>China held drills to practice keeping U.S. forces out of a possible Taiwan conflict, the Pentagon says.</p><h4>Why Taiwan matters</h4><p>Taiwan makes many of the world’s high‑tech chips used in phones and computers. A disruption could affect global supply.</p><div class='highlight'>China rehearsed blockades, strikes and seizure plans to stop U.S. troops.</div><h4>What this means for you</h4><p>Geopolitical tension can change the price of electronics and may affect future job opportunities in tech.</p>",
       "mins": "3 min read",
       "cat": "Economy",
       "catClass": "tag-world",
       "featured": false,
       "source": {
         "source": "CNBC",
-        "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-        "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-        "published": "2026-12-30T09:57:05+00:00"
+        "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+        "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+        "published": "2026-12-31T05:39:43+00:00"
       },
-      "permalink": "story/2026-12-30/u-s-patience-with-cuba-s-dictatorship-is-limited.html"
+      "permalink": "story/2026-12-31/pentagon-says-china-practiced-ways-to-block-u-s-troops-in-a.html"
     },
     {
-      "title": "Asian banks hit by cyberattacks that moved $20 million",
-      "summary": "Four cyberattacks on Asian banks caused about $20 million in unauthorized transfers. Customers may see tighter limits and longer wait times in 2027.",
-      "fullContent": "<p>Four separate cyberattacks on banks in Asia moved roughly $20 million without permission.</p><h4>How the attacks worked</h4><p>A cyberattack is an attempt to break into a computer system. Hackers used weak login checks to reach internal accounts and send money.</p><div class='highlight'>Customers could face tighter limits and longer transaction times in 2027.</div><h4>What this means for you</h4><p>When you use online banking, enable two‑factor authentication and check your statements often.</p>",
+      "title": "Fed minutes show officials expect more rate hikes",
+      "summary": "Minutes from the Fed’s Dec. 8‑9 meeting reveal that officials think more interest‑rate hikes are likely, with some open to larger moves. Higher rates can raise the cost of loans for students and families.",
+      "fullContent": "<p>The Fed released minutes from its Dec. 8‑9 meeting. The notes show officials expect more rate hikes and some are open to larger moves.</p><h4>What are interest rates?</h4><p>Interest rates are the cost of borrowing money. The Fed raises them to slow inflation. Higher rates make loans more expensive.</p><div class='highlight'>Fed officials see more rate hikes ahead.</div><h4>What this means for you</h4><p>Higher rates can raise the cost of student loans, car loans and credit‑card debt.</p>",
       "mins": "3 min read",
       "cat": "Economy",
       "catClass": "tag-world",
       "featured": false,
       "source": {
         "source": "CNBC",
-        "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-        "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-        "published": "2026-12-30T07:50:23+00:00"
+        "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+        "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+        "published": "2026-12-30T19:43:41+00:00"
       },
-      "permalink": "story/2026-12-30/asian-banks-hit-by-cyberattacks-that-moved-20-million.html"
+      "permalink": "story/2026-12-31/fed-minutes-show-officials-expect-more-rate-hikes.html"
     },
     {
-      "title": "Prediction markets grew fast in 2026; regulators look ahead",
-      "summary": "Prediction markets, where people bet on future events, expanded sharply in 2026, helped by sports betting. Courts and Congress are now debating how to regulate them.",
-      "fullContent": "<p>Prediction markets let participants place bets on outcomes such as sports games or elections.</p><h4>Growth in 2026</h4><p>The platforms saw strong growth last year, driven by interest in sports betting.</p><div class='highlight'>Lawmakers are debating whether to treat these platforms as gambling or as financial tools.</div><h4>What this means for you</h4><p>Understanding prediction markets can improve your analytical skills and may be useful in economics classes.</p>",
+      "title": "Calls the Fed the U.S.’s biggest enemy and urges lower rates",
+      "summary": "The former president said the Federal Reserve is the nation’s most dangerous enemy and asked it to cut rates. The comment reflects political debate, while the Fed’s decisions still shape loans, savings and prices.",
+      "fullContent": "<p>The former president said the Federal Reserve is the United States’ biggest and most dangerous enemy. He urged the Fed to lower rates.</p><h4>What the Fed does</h4><p>The Federal Reserve controls the money supply and sets the main interest rate. Its actions affect mortgages, savings and many other prices.</p><div class='highlight'>He described the Fed as the most dangerous enemy.</div><h4>What this means for you</h4><p>Political talk can move markets, but your finances should focus on saving and borrowing wisely.</p>",
       "mins": "3 min read",
       "cat": "Economy",
       "catClass": "tag-world",
       "featured": false,
       "source": {
         "source": "CNBC Finance",
-        "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-        "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
-        "published": "2026-12-29T14:51:07+00:00"
+        "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+        "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+        "published": "2026-12-28T14:33:25+00:00"
       },
-      "permalink": "story/2026-12-30/prediction-markets-grew-fast-in-2026-regulators-look-ahead.html"
+      "permalink": "story/2026-12-31/calls-the-fed-the-u-s-s-biggest-enemy-and-urges-lower-rates.html"
     }
   ],
   "personal_stories": [
     {
-      "title": "Create an Emergency Fund Using the 3‑Month Rule",
-      "summary": "An emergency fund is money set aside for surprise costs like a car repair or a medical bill. The 3‑Month Rule means you save enough to cover three months of basic living expenses in a liquid account (a savings account you can reach quickly). Follow simple steps to start automatic transfers and reach the goal within a year, giving you financial peace of mind.",
-      "fullContent": "<p>Unexpected costs can quickly throw a teen’s budget off track, but a small safety net helps keep things steady.</p><h4>Step‑by‑step guide</h4><ul><li>Add up your essential monthly costs such as phone, transport, and food.</li><li>Multiply that amount by three to set your target amount.</li><li>Open a high‑yield savings account (a savings account that earns a higher interest rate) and set up a recurring transfer from any allowance or part‑time earnings.</li><li>Check your progress each month and adjust the transfer if needed.</li></ul><div class='highlight'>Goal: Save enough to cover three months of essential expenses.</div><h4>Action Step</h4><p>This week, write down your monthly essential costs and schedule the first automatic transfer.</p>",
+      "title": "Earn Extra Money with a Simple Side Hustle in High School",
+      "summary": "A side hustle is a small job you do outside school to earn extra cash. Choose a skill you already have, like tutoring, graphic design, or making crafts. Set a realistic weekly goal and track what you earn. Saving part of the money helps you build good habits and can fund future goals such as college or a car.",
+      "fullContent": "<p>A side hustle is a small job you do outside school to earn extra cash and learn work skills.</p><h4>Choose a simple gig</h4><p>Pick something you enjoy, such as tutoring classmates, designing logos, or creating handmade jewelry.</p><ul><li>Limit your work time each week so school stays the priority.</li><li>Make a basic price list and share it on social media or school bulletin boards.</li><li>Record earnings and expenses in a simple spreadsheet.</li></ul><div class='highlight'>Save at least a portion of each paycheck for future goals.</div><h4>Action Step</h4><p>Write down one skill you could sell and post an offer on a platform like Instagram this week.</p>",
       "mins": "4 min read",
       "cat": "Personal Finance",
       "catClass": "tag-personal",
       "featured": false,
       "source": null,
-      "permalink": "story/2026-12-30/create-an-emergency-fund-using-the-3-month-rule.html"
+      "permalink": "story/2026-12-31/earn-extra-money-with-a-simple-side-hustle-in-high-school.html"
     },
     {
-      "title": "Start Building Credit Early with a Student Credit Card",
-      "summary": "A student credit card lets you begin a credit history while you’re still in school. Paying the full balance each month and keeping use below 30 % of the limit helps you build a strong credit score. A good score later can lower the interest rate on college loans or a car loan.",
-      "fullContent": "<p>A credit score shows how reliably you pay back borrowed money and it influences future loan rates.</p><h4>How to use a student card responsibly</h4><ul><li>Choose a card that reports your activity to the major credit bureaus.</li><li>Spend only on items you can afford to pay off right away.</li><li>Pay the full balance by the due date to avoid interest charges.</li><li>Keep the balance under 30 % of the credit limit.</li></ul><div class='highlight'>On‑time payments can raise your credit score over time.</div><h4>Action Step</h4><p>Research one student credit‑card offer and compare any fees before you apply next month.</p>",
+      "title": "Build a Strong Credit Score While You’re Still a Teen",
+      "summary": "A credit score is a three‑digit number that shows how reliably you pay back money. Lenders use it to decide loan costs. Teens can start building a good score by becoming an authorized user on a parent’s card or by paying off a small loan. Watching the score for free helps you avoid missed payments and saves money later.",
+      "fullContent": "<p>Understanding credit scores now can lower the cost of borrowing later.</p><h4>What is a credit score?</h4><p>A credit score is a three‑digit number, ranging from 300 to 850, that lenders use to judge risk. Higher scores usually mean lower interest rates, which are the extra charges on loans.</p><ul><li>Ask a parent to add you as an authorized user on their credit card. This lets the card’s history show up on your report.</li><li>Pay any balances in full each month to avoid interest charges.</li><li>Check your score for free on sites like Credit Karma.</li></ul><div class='highlight'>Aim for a score above 700 to qualify for the best rates.</div><h4>Action Step</h4><p>Talk to a parent this week about becoming an authorized user on their credit card.</p>",
       "mins": "4 min read",
       "cat": "Personal Finance",
       "catClass": "tag-personal",
       "featured": false,
       "source": null,
-      "permalink": "story/2026-12-30/start-building-credit-early-with-a-student-credit-card.html"
+      "permalink": "story/2026-12-31/build-a-strong-credit-score-while-you-re-still-a-teen.html"
     }
   ],
   "tech_stories": [
     {
-      "title": "Top AI CEOs to Testify Before Democratic‑Led Congress",
-      "summary": "The leaders of the biggest artificial‑intelligence (AI) companies will appear before a House committee in February. Lawmakers say safety rules could level the field for smaller firms and might also help big firms. Knowing this shows how policy can shape future tech jobs.",
-      "fullContent": "<p>The chair of the House Energy and Commerce Committee announced that CEOs from leading artificial‑intelligence (AI) companies will testify in the near future.</p><h4>Why safety rules matter</h4><p>Lawmakers want companies to document how they train models and to run risk checks. Those steps could raise costs for smaller startups. Some experts think the rules might also help big firms by making it harder for new rivals to compete.</p><div class='highlight'>The hearings aim to balance innovation with public safety.</div><h4>What This Means for You</h4><p>If you are interested in an AI career, watch the rules. They could shape hiring, research funding, and the kinds of projects companies can start.</p>",
-      "mins": "3 min read",
-      "cat": "Tech",
-      "catClass": "tag-tech",
-      "featured": false,
-      "source": {
-        "source": "MarketWatch",
-        "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-        "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-        "published": "2026-12-29T23:11:00+00:00"
-      },
-      "permalink": "story/2026-12-30/top-ai-ceos-to-testify-before-democratic-led-congress.html"
-    },
-    {
-      "title": "Google Says Hacker Stole Gemini AI Model Code",
-      "summary": "Google reported that a hacker used a stolen employee password to copy code from two Gemini AI models in a testing environment. The breach shows that even large tech firms can be vulnerable. Learning basic cybersecurity can protect future jobs.",
-      "fullContent": "<p>In a filing, Google said an unauthorized party accessed code for two Gemini AI models from a testing environment.</p><h4>How the breach happened</h4><p>The attacker used a compromised employee password to get past internal safeguards and download the source code.</p><div class='highlight'>Google confirmed the breach involved code from two Gemini models.</div><h4>What This Means for You</h4><p>Learning strong password habits and two‑factor authentication can make you valuable to tech teams.</p>",
+      "title": "Google says Gemini hack was material, but gives no details",
+      "summary": "Alphabet filed an SEC report saying the breach of its Gemini AI models was material – meaning it could affect investors – but it did not explain why. The notice shows that even top AI labs can face serious security problems.",
+      "fullContent": "<p>Google disclosed that a hack of its Gemini AI models was material, so it filed a report with the U.S. Securities and Exchange Commission (SEC).</p><h4>What does “material” mean?</h4><p>In finance, material information is any fact that could change an investor’s decision.</p><div class='highlight'>Google has not said why the Gemini breach is considered material.</div><h4>Why it matters to you</h4><p>Big tech can be vulnerable. Learning basic cybersecurity concepts can help protect your data and future career prospects.</p>",
       "mins": "3 min read",
       "cat": "Tech",
       "catClass": "tag-tech",
       "featured": false,
       "source": {
         "source": "CNBC",
-        "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-        "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-        "published": "2026-12-29T21:08:46+00:00"
+        "title": "Google says the Gemini hack was material. It hasn’t said why",
+        "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+        "published": "2026-12-30T18:24:15+00:00"
       },
-      "permalink": "story/2026-12-30/google-says-hacker-stole-gemini-ai-model-code.html"
+      "permalink": "story/2026-12-31/google-says-gemini-hack-was-material-but-gives-no-details.html"
     },
     {
-      "title": "House Democrats Call Top AI CEOs to Testify in February",
-      "summary": "Incoming House Energy and Commerce Chair Frank Pallone asked Elon Musk, Dario Amodei, Sam Altman, and Mark Zuckerberg to appear before his committee in February. Lawmakers want answers on data privacy, model transparency, and competition. The hearing could lead to new rules that affect AI development and jobs.",
-      "fullContent": "<p>Frank Pallone, the new chair of the House Energy and Commerce Committee, announced that CEOs of major AI firms—including Elon Musk, Dario Amodei, Sam Altman, and Mark Zuckerberg—will testify in February.</p><h4>Key issues on the agenda</h4><p>Lawmakers are asking about data privacy, how AI models are built, and whether big firms have an unfair edge over newcomers.</p><div class='highlight'>The hearing could result in legislation that changes AI research funding and product rules.</div><h4>What This Means for You</h4><p>Staying informed about AI policy helps you prepare for the skills future employers will need.</p>",
+      "title": "Crypto thefts hit record $9.1 billion in 2026",
+      "summary": "Crypto‑related hacks more than tripled last year, reaching a record $9.1 billion. Binance was linked to most of the loss, and the total exceeds any single hack on record.",
+      "fullContent": "<p>Crypto thefts jumped to $9.1 billion in 2026, more than three times the amount lost in previous years.</p><h4>Why do hacks happen?</h4><p>Weak security, phishing attacks, and vulnerable smart contracts can let thieves steal digital assets.</p><div class='highlight'>Binance was tied to the majority of the total losses.</div><h4>What this means for you</h4><p>If you explore crypto, use a hardware wallet and never share private keys.</p>",
       "mins": "3 min read",
       "cat": "Tech",
       "catClass": "tag-tech",
       "featured": false,
       "source": {
         "source": "CNBC Tech",
-        "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-        "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-        "published": "2026-12-29T21:53:43+00:00"
+        "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+        "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+        "published": "2026-12-31T03:26:20+00:00"
       },
-      "permalink": "story/2026-12-30/house-democrats-call-top-ai-ceos-to-testify-in-february.html"
+      "permalink": "story/2026-12-31/crypto-thefts-hit-record-9-1-billion-in-2026.html"
+    },
+    {
+      "title": "Snap to pay up to $500 million to settle child‑safety case",
+      "summary": "Snap agreed to a settlement of up to $500 million with 38 state attorneys general over concerns that its platform was used by minors without adequate safety measures.",
+      "fullContent": "<p>Snap reached a settlement of up to $500 million with a coalition of 38 state attorneys general over child‑social‑media safety concerns.</p><h4>What is a settlement?</h4><p>A settlement is an agreement to pay money to end a legal dispute without admitting wrongdoing.</p><div class='highlight'>Snap will fund new safety tools for younger users.</div><h4>Why it matters to you</h4><p>Expect stronger age‑verification steps and more content filters on the apps you use.</p>",
+      "mins": "3 min read",
+      "cat": "Tech",
+      "catClass": "tag-tech",
+      "featured": false,
+      "source": {
+        "source": "CNBC Tech",
+        "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+        "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+        "published": "2026-12-30T22:21:39+00:00"
+      },
+      "permalink": "story/2026-12-31/snap-to-pay-up-to-500-million-to-settle-child-safety-case.html"
     }
   ],
   "word_of_day": {
-    "word": "fiduciary",
+    "word": "hedge",
     "type": "noun",
-    "definition": "A fiduciary is a person or organization that must act in the best financial interest of another party, putting that party’s needs above their own.",
-    "example": "When a financial advisor recommends a low‑fee index fund, they are acting as a fiduciary for the client.",
+    "definition": "An investment made to reduce the risk of adverse price movements in an asset.",
+    "example": "Investors bought gold as a hedge against rising inflation after the oil price surge.",
     "tags": [
-      "trust",
-      "responsibility",
-      "finance"
+      "risk",
+      "investment",
+      "strategy"
     ]
   },
   "quiz": {
-    "question": "Which headline highlighted a technical market signal that could indicate future downside risk?",
+    "question": "Which headline reported a record‑high loss from crypto hacks in 2026?",
     "options": [
       {
-        "text": "A. Treasury yields edge higher ahead of Fed minutes",
+        "text": "A. Snap settles child‑safety lawsuit",
         "correct": false
       },
       {
-        "text": "B. Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+        "text": "B. Crypto hack losses more than tripled to $9.1 billion",
         "correct": true
       },
       {
-        "text": "C. AI CEOs to testify before new Democratic Congress",
+        "text": "C. Oil prices jump 6% on Trump’s Iran threat",
         "correct": false
       },
       {
-        "text": "D. Asian banks lose $20 million to cyberattacks",
+        "text": "D. Copper prices surge after tariff",
         "correct": false
       }
     ],
-    "explanation": "A ‘death cross’ occurs when a short‑term moving average falls below a long‑term one, a signal some analysts view as bearish."
+    "explanation": "The crypto‑hack story (H21) noted the $9.1 billion loss, the highest on record for 2026."
   },
   "explainer_strip": [
     {
-      "term": "Death cross",
-      "def": "A chart pattern where the 50‑day moving average drops below the 200‑day moving average, often seen as a warning sign for stocks."
+      "term": "Today's Context",
+      "def": "A major oil price jump followed news of possible U.S. strikes on Iran, pushing energy costs higher."
     },
     {
       "term": "Why It Matters",
-      "def": "If the market signals a pullback, it could affect future job prospects, internships, and the cost of borrowing for students."
+      "def": "Higher oil prices can raise the cost of gas, travel, and goods you buy, affecting your family budget."
     },
     {
       "term": "Key Number",
-      "def": "The S&P 500’s death‑cross appeared for the first time since April 2025."
+      "def": "Oil prices rose 6% after the report of potential strikes."
     },
     {
       "term": "Quick Tip",
-      "def": "Start a small, diversified savings habit now so you’re prepared for any market ups or downs."
+      "def": "Track fuel prices and consider biking or car‑pooling to save on transportation costs."
     }
   ],
-  "date": "December 30, 2026",
-  "date_iso": "2026-12-30",
-  "generated_at": "2026-12-30T11:01:11+00:00",
+  "date": "December 31, 2026",
+  "date_iso": "2026-12-31",
+  "generated_at": "2026-12-31T11:01:07+00:00",
   "model": "openai/gpt-oss-120b",
-  "headline_count": 22,
+  "headline_count": 24,
   "markets": {
-    "as_of": "2026-12-30T11:01:19+00:00",
+    "as_of": "2026-12-31T11:01:14+00:00",
     "market_status_at_snapshot": {
       "open": false,
       "label": "Pre-market"
@@ -250,11 +250,11 @@
         "label": "S&P 500 ETF",
         "group": "etf",
         "note": "SPY, an ETF that tracks the S&P 500 (not the index level)",
-        "price": 736.27,
-        "change": -2.31,
-        "change_pct": -0.31,
-        "prev_close": 738.58,
-        "quote_time": "2026-12-29T21:00:00+00:00",
+        "price": 729.61,
+        "change": -6.66,
+        "change_pct": -0.9,
+        "prev_close": 736.27,
+        "quote_time": "2026-12-30T21:00:00+00:00",
         "source": "Finnhub"
       },
       {
@@ -262,11 +262,11 @@
         "label": "Nasdaq-100 ETF",
         "group": "etf",
         "note": "QQQ, an ETF that tracks the Nasdaq-100",
-        "price": 674.72,
-        "change": -3.95,
-        "change_pct": -0.58,
-        "prev_close": 678.67,
-        "quote_time": "2026-12-29T21:00:00+00:00",
+        "price": 669.63,
+        "change": -5.09,
+        "change_pct": -0.75,
+        "prev_close": 674.72,
+        "quote_time": "2026-12-30T21:00:00+00:00",
         "source": "Finnhub"
       },
       {
@@ -274,11 +274,11 @@
         "label": "Dow ETF",
         "group": "etf",
         "note": "DIA, an ETF that tracks the Dow Jones Industrial Average",
-        "price": 503.8,
-        "change": -0.28,
-        "change_pct": -0.06,
-        "prev_close": 504.08,
-        "quote_time": "2026-12-29T21:00:00+00:00",
+        "price": 498.8,
+        "change": -5.0,
+        "change_pct": -0.99,
+        "prev_close": 503.8,
+        "quote_time": "2026-12-30T21:00:00+00:00",
         "source": "Finnhub"
       },
       {
@@ -286,11 +286,11 @@
         "label": "Gold ETF",
         "group": "etf",
         "note": "GLD, an ETF that holds gold",
-        "price": 324.24,
-        "change": -4.78,
-        "change_pct": -1.45,
-        "prev_close": 329.02,
-        "quote_time": "2026-12-29T21:00:00+00:00",
+        "price": 322.23,
+        "change": -2.01,
+        "change_pct": -0.62,
+        "prev_close": 324.24,
+        "quote_time": "2026-12-30T21:00:00+00:00",
         "source": "Finnhub"
       },
       {
@@ -298,21 +298,21 @@
         "label": "Oil ETF",
         "group": "etf",
         "note": "USO, an oil-futures ETF; tracks crude prices imperfectly",
-        "price": 133.13,
-        "change": -2.37,
-        "change_pct": -1.75,
-        "prev_close": 135.5,
-        "quote_time": "2026-12-29T21:00:00+00:00",
+        "price": 130.31,
+        "change": -2.82,
+        "change_pct": -2.12,
+        "prev_close": 133.13,
+        "quote_time": "2026-12-30T21:00:00+00:00",
         "source": "Finnhub"
       },
       {
         "symbol": "BTC",
         "label": "Bitcoin",
         "group": "crypto",
-        "price": 48780.0,
-        "change_pct": 1.02,
-        "change": 491.02,
-        "quote_time": "2026-12-30T10:59:53+00:00",
+        "price": 50859.0,
+        "change_pct": 4.17,
+        "change": 2037.82,
+        "quote_time": "2026-12-31T11:00:33+00:00",
         "source": "CoinGecko",
         "note": "Bitcoin price in USD; change is over the last 24 hours (crypto trades 24/7)"
       },
@@ -320,10 +320,10 @@
         "symbol": "ETH",
         "label": "Ethereum",
         "group": "crypto",
-        "price": 1578.72,
-        "change_pct": 1.99,
-        "change": 30.82,
-        "quote_time": "2026-12-30T11:00:08+00:00",
+        "price": 1631.87,
+        "change_pct": 3.28,
+        "change": 51.83,
+        "quote_time": "2026-12-31T11:00:33+00:00",
         "source": "CoinGecko",
         "note": "Ethereum price in USD; change is over the last 24 hours (crypto trades 24/7)"
       },
@@ -331,10 +331,10 @@
         "symbol": "EUR/USD",
         "label": "Euro in USD",
         "group": "fx",
-        "price": 1.0662,
-        "change": -0.0015,
-        "change_pct": -0.14,
-        "quote_time": "2026-12-29T16:00:00+01:00",
+        "price": 1.0597,
+        "change": -0.0065,
+        "change_pct": -0.61,
+        "quote_time": "2026-12-30T16:00:00+01:00",
         "source": "European Central Bank (via Frankfurter)",
         "note": "Official ECB reference rate, published once per business day"
       }
@@ -344,11 +344,11 @@
         "symbol": "NVDA",
         "label": "Nvidia",
         "group": "stock",
-        "price": 140.11,
-        "change": -1.74,
-        "change_pct": -1.23,
-        "prev_close": 141.85,
-        "quote_time": "2026-12-29T21:00:00+00:00",
+        "price": 136.67,
+        "change": -3.44,
+        "change_pct": -2.46,
+        "prev_close": 140.11,
+        "quote_time": "2026-12-30T21:00:00+00:00",
         "source": "Finnhub",
         "spark": [
           152.55,
@@ -371,18 +371,19 @@
           140.81,
           141.83,
           141.85,
-          140.11
+          140.11,
+          136.67
         ]
       },
       {
         "symbol": "AAPL",
         "label": "Apple",
         "group": "stock",
-        "price": 343.4,
-        "change": -0.36,
-        "change_pct": -0.1,
-        "prev_close": 343.76,
-        "quote_time": "2026-12-29T21:00:00+00:00",
+        "price": 339.98,
+        "change": -3.42,
+        "change_pct": -1.0,
+        "prev_close": 343.4,
+        "quote_time": "2026-12-30T21:00:00+00:00",
         "source": "Finnhub",
         "spark": [
           354.0,
@@ -405,18 +406,19 @@
           342.43,
           345.67,
           343.76,
-          343.4
+          343.4,
+          339.98
         ]
       },
       {
         "symbol": "MSFT",
         "label": "Microsoft",
         "group": "stock",
-        "price": 461.84,
-        "change": -1.89,
-        "change_pct": -0.41,
-        "prev_close": 463.73,
-        "quote_time": "2026-12-29T21:00:00+00:00",
+        "price": 462.17,
+        "change": 0.33,
+        "change_pct": 0.07,
+        "prev_close": 461.84,
+        "quote_time": "2026-12-30T21:00:00+00:00",
         "source": "Finnhub",
         "spark": [
           487.2,
@@ -439,18 +441,19 @@
           460.21,
           466.63,
           463.73,
-          461.84
+          461.84,
+          462.17
         ]
       },
       {
         "symbol": "TSLA",
         "label": "Tesla",
         "group": "stock",
-        "price": 384.24,
-        "change": -1.59,
-        "change_pct": -0.41,
-        "prev_close": 385.83,
-        "quote_time": "2026-12-29T21:00:00+00:00",
+        "price": 387.54,
+        "change": 3.3,
+        "change_pct": 0.86,
+        "prev_close": 384.24,
+        "quote_time": "2026-12-30T21:00:00+00:00",
         "source": "Finnhub",
         "spark": [
           413.73,
@@ -473,18 +476,19 @@
           394.02,
           393.52,
           385.83,
-          384.24
+          384.24,
+          387.54
         ]
       },
       {
         "symbol": "META",
         "label": "Meta",
         "group": "stock",
-        "price": 722.07,
-        "change": -7.04,
-        "change_pct": -0.97,
-        "prev_close": 729.11,
-        "quote_time": "2026-12-29T21:00:00+00:00",
+        "price": 705.19,
+        "change": -16.88,
+        "change_pct": -2.34,
+        "prev_close": 722.07,
+        "quote_time": "2026-12-30T21:00:00+00:00",
         "source": "Finnhub",
         "spark": [
           633.47,
@@ -507,18 +511,19 @@
           730.22,
           736.89,
           729.11,
-          722.07
+          722.07,
+          705.19
         ]
       },
       {
         "symbol": "AMZN",
         "label": "Amazon",
         "group": "stock",
-        "price": 273.99,
-        "change": -0.05,
-        "change_pct": -0.02,
-        "prev_close": 274.04,
-        "quote_time": "2026-12-29T21:00:00+00:00",
+        "price": 271.84,
+        "change": -2.15,
+        "change_pct": -0.78,
+        "prev_close": 273.99,
+        "quote_time": "2026-12-30T21:00:00+00:00",
         "source": "Finnhub",
         "spark": [
           258.74,
@@ -541,18 +546,19 @@
           273.24,
           274.21,
           274.04,
-          273.99
+          273.99,
+          271.84
         ]
       },
       {
         "symbol": "GOOGL",
         "label": "Alphabet",
         "group": "stock",
-        "price": 285.55,
-        "change": -4.61,
-        "change_pct": -1.59,
-        "prev_close": 290.16,
-        "quote_time": "2026-12-29T21:00:00+00:00",
+        "price": 282.05,
+        "change": -3.5,
+        "change_pct": -1.23,
+        "prev_close": 285.55,
+        "quote_time": "2026-12-30T21:00:00+00:00",
         "source": "Finnhub",
         "spark": [
           295.16,
@@ -575,19 +581,20 @@
           289.42,
           292.91,
           290.16,
-          285.55
+          285.55,
+          282.05
         ]
       }
     ],
     "errors": 0,
-    "email_html": "<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-collapse:collapse;border-top:2px solid #00a375;margin:16px 0;\"><tr><td colspan=\"3\" style=\"padding:10px 0 4px;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;color:#111111;\">Market Snapshot</td></tr><tr><td colspan=\"3\" style=\"padding:0 0 8px;font-family:Arial,sans-serif;font-size:12px;color:#777777;\">As of 3:01 AM PT, December 30. Stocks and ETFs show their latest regular-session price (before 9:30am ET that is the previous close); crypto is live at that moment. Index rows are ETFs that track the index, not the index itself.</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>S&P 500 ETF</strong> <span style=\"color:#777777;font-size:12px;\">SPY</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$736.27</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.31%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nasdaq-100 ETF</strong> <span style=\"color:#777777;font-size:12px;\">QQQ</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$674.72</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.58%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Dow ETF</strong> <span style=\"color:#777777;font-size:12px;\">DIA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$503.80</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.06%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Gold ETF</strong> <span style=\"color:#777777;font-size:12px;\">GLD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$324.24</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.45%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Oil ETF</strong> <span style=\"color:#777777;font-size:12px;\">USO</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$133.13</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.75%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Bitcoin</strong> <span style=\"color:#777777;font-size:12px;\">BTC</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$48,780</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.02%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Ethereum</strong> <span style=\"color:#777777;font-size:12px;\">ETH</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$1,578.72</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.99%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Euro in USD</strong> <span style=\"color:#777777;font-size:12px;\">EUR/USD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">1.0662</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.14%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nvidia</strong> <span style=\"color:#777777;font-size:12px;\">NVDA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$140.11</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.23%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Apple</strong> <span style=\"color:#777777;font-size:12px;\">AAPL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$343.40</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.10%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Microsoft</strong> <span style=\"color:#777777;font-size:12px;\">MSFT</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$461.84</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.41%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Tesla</strong> <span style=\"color:#777777;font-size:12px;\">TSLA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$384.24</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.41%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Meta</strong> <span style=\"color:#777777;font-size:12px;\">META</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$722.07</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.97%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Amazon</strong> <span style=\"color:#777777;font-size:12px;\">AMZN</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$273.99</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.02%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Alphabet</strong> <span style=\"color:#777777;font-size:12px;\">GOOGL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$285.55</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.59%</td></tr><tr><td colspan=\"3\" style=\"padding:10px 0 0;font-family:Arial,sans-serif;font-size:13px;\"><a href=\"https://thebullbrief.pages.dev/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#markets\" style=\"color:#00a375;\">See the latest numbers on the site &rarr;</a></td></tr></table>"
+    "email_html": "<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-collapse:collapse;border-top:2px solid #00a375;margin:16px 0;\"><tr><td colspan=\"3\" style=\"padding:10px 0 4px;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;color:#111111;\">Market Snapshot</td></tr><tr><td colspan=\"3\" style=\"padding:0 0 8px;font-family:Arial,sans-serif;font-size:12px;color:#777777;\">As of 3:01 AM PT, December 31. Stocks and ETFs show their latest regular-session price (before 9:30am ET that is the previous close); crypto is live at that moment. Index rows are ETFs that track the index, not the index itself.</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>S&P 500 ETF</strong> <span style=\"color:#777777;font-size:12px;\">SPY</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$729.61</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.90%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nasdaq-100 ETF</strong> <span style=\"color:#777777;font-size:12px;\">QQQ</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$669.63</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.75%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Dow ETF</strong> <span style=\"color:#777777;font-size:12px;\">DIA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$498.80</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.99%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Gold ETF</strong> <span style=\"color:#777777;font-size:12px;\">GLD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$322.23</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.62%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Oil ETF</strong> <span style=\"color:#777777;font-size:12px;\">USO</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$130.31</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.12%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Bitcoin</strong> <span style=\"color:#777777;font-size:12px;\">BTC</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$50,859</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+4.17%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Ethereum</strong> <span style=\"color:#777777;font-size:12px;\">ETH</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$1,631.87</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+3.28%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Euro in USD</strong> <span style=\"color:#777777;font-size:12px;\">EUR/USD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">1.0597</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.61%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nvidia</strong> <span style=\"color:#777777;font-size:12px;\">NVDA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$136.67</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.46%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Apple</strong> <span style=\"color:#777777;font-size:12px;\">AAPL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$339.98</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.00%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Microsoft</strong> <span style=\"color:#777777;font-size:12px;\">MSFT</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$462.17</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.07%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Tesla</strong> <span style=\"color:#777777;font-size:12px;\">TSLA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$387.54</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.86%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Meta</strong> <span style=\"color:#777777;font-size:12px;\">META</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$705.19</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.34%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Amazon</strong> <span style=\"color:#777777;font-size:12px;\">AMZN</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$271.84</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.78%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Alphabet</strong> <span style=\"color:#777777;font-size:12px;\">GOOGL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$282.05</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.23%</td></tr><tr><td colspan=\"3\" style=\"padding:10px 0 0;font-family:Arial,sans-serif;font-size:13px;\"><a href=\"https://thebullbrief.pages.dev/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#markets\" style=\"color:#00a375;\">See the latest numbers on the site &rarr;</a></td></tr></table>"
   },
   "grounding": {
-    "checked_at": "2026-12-30T11:01:11+00:00",
+    "checked_at": "2026-12-31T11:01:07+00:00",
     "unverified_count": 0,
     "unverified": [],
     "names": {
-      "fixed_stories": 2,
+      "fixed_stories": 1,
       "dropped_stories": 0,
       "unverified": []
     }
@@ -597,10 +604,10 @@
     "of": 11
   },
   "email": {
-    "subject": "Retirees worry 401(k)s could run out – Why it…",
-    "preheader": "Many retirees fear their retirement savings may not last. Younger workers often spend as if paychecks never…",
-    "market_html": "<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-collapse:collapse;border-top:2px solid #00a375;margin:16px 0;\"><tr><td colspan=\"3\" style=\"padding:10px 0 4px;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;color:#111111;\">Market Snapshot</td></tr><tr><td colspan=\"3\" style=\"padding:0 0 8px;font-family:Arial,sans-serif;font-size:12px;color:#777777;\">As of 3:01 AM PT, December 30. Stocks and ETFs show their latest regular-session price (before 9:30am ET that is the previous close); crypto is live at that moment. Index rows are ETFs that track the index, not the index itself.</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>S&P 500 ETF</strong> <span style=\"color:#777777;font-size:12px;\">SPY</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$736.27</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.31%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nasdaq-100 ETF</strong> <span style=\"color:#777777;font-size:12px;\">QQQ</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$674.72</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.58%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Dow ETF</strong> <span style=\"color:#777777;font-size:12px;\">DIA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$503.80</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.06%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Gold ETF</strong> <span style=\"color:#777777;font-size:12px;\">GLD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$324.24</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.45%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Oil ETF</strong> <span style=\"color:#777777;font-size:12px;\">USO</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$133.13</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.75%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Bitcoin</strong> <span style=\"color:#777777;font-size:12px;\">BTC</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$48,780</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.02%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Ethereum</strong> <span style=\"color:#777777;font-size:12px;\">ETH</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$1,578.72</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.99%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Euro in USD</strong> <span style=\"color:#777777;font-size:12px;\">EUR/USD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">1.0662</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.14%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nvidia</strong> <span style=\"color:#777777;font-size:12px;\">NVDA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$140.11</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.23%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Apple</strong> <span style=\"color:#777777;font-size:12px;\">AAPL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$343.40</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.10%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Microsoft</strong> <span style=\"color:#777777;font-size:12px;\">MSFT</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$461.84</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.41%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Tesla</strong> <span style=\"color:#777777;font-size:12px;\">TSLA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$384.24</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.41%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Meta</strong> <span style=\"color:#777777;font-size:12px;\">META</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$722.07</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.97%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Amazon</strong> <span style=\"color:#777777;font-size:12px;\">AMZN</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$273.99</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.02%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Alphabet</strong> <span style=\"color:#777777;font-size:12px;\">GOOGL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$285.55</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.59%</td></tr><tr><td colspan=\"3\" style=\"padding:10px 0 0;font-family:Arial,sans-serif;font-size:13px;\"><a href=\"https://thebullbrief.pages.dev/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#markets\" style=\"color:#00a375;\">See the latest numbers on the site &rarr;</a></td></tr></table>",
-    "html": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>The Bull Brief</title></head>\n<body style=\"margin:0;padding:0;background:#f4f5f7;\">\n<div style=\"display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;\">Many retirees fear their retirement savings may not last. Younger workers often spend as if paychecks never…&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f4f5f7;\">\n<tr><td align=\"center\" style=\"padding:20px 10px;\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:600px;width:100%;background:#ffffff;\">\n<tr><td style=\"background:#060912;padding:22px 28px;\">\n  <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:24px;font-weight:bold;color:#ffffff;\">The <span style=\"color:#00e5a0;\">Bull</span> Brief</div>\n  <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#8c96af;padding-top:4px;\">December 30, 2026 &middot; Finance for the next generation</div>\n</td></tr>\n<tr><td style=\"padding:8px 28px 24px;\">\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n    <tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Markets</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Retirees worry 401(k)s could run out – Why it matters for everyone</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Many retirees fear their retirement savings may not last. Younger workers often spend as if paychecks never end. A 401(k) is a tax‑advantaged retirement account that grows tax‑deferred. Saving early and avoiding big withdrawals helps protect long‑term security.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories\" style=\"color:#888888;\">MarketWatch</a></div></td></tr>\n    <tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Markets</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Treasury yields rise as investors await Fed minutes</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">U.S. Treasury yields ticked higher while markets waited for the Federal Reserve’s meeting notes. Higher yields can push up borrowing costs for mortgages and student loans. Knowing this helps you see how loan rates might change.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html\" style=\"color:#888888;\">CNBC</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Markets</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">2026 market turbulence: AI bets and oil shocks in six charts</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Six charts show how big bets on artificial intelligence and sudden oil supply shocks moved markets in 2026. The charts track sharp gains in AI stocks and a drop in oil prices after supply cuts. Understanding these moves shows how tech and energy trends can affect future jobs.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html\" style=\"color:#888888;\">CNBC Finance</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Economy</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">U.S. patience with Cuba’s dictatorship is limited</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">A former U.S. president said the United States wants a free Cuba and that its patience with the current regime is not unlimited. He urged a quick transition to democracy.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html\" style=\"color:#888888;\">CNBC</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Economy</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Asian banks hit by cyberattacks that moved $20 million</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Four cyberattacks on Asian banks caused about $20 million in unauthorized transfers. Customers may see tighter limits and longer wait times in 2027.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html\" style=\"color:#888888;\">CNBC</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Economy</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Prediction markets grew fast in 2026; regulators look ahead</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Prediction markets, where people bet on future events, expanded sharply in 2026, helped by sports betting. Courts and Congress are now debating how to regulate them.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html\" style=\"color:#888888;\">CNBC Finance</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Tech</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Top AI CEOs to Testify Before Democratic‑Led Congress</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">The leaders of the biggest artificial‑intelligence (AI) companies will appear before a House committee in February. Lawmakers say safety rules could level the field for smaller firms and might also help big firms. Knowing this shows how policy can shape future tech jobs.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories\" style=\"color:#888888;\">MarketWatch</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Tech</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Google Says Hacker Stole Gemini AI Model Code</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Google reported that a hacker used a stolen employee password to copy code from two Gemini AI models in a testing environment. The breach shows that even large tech firms can be vulnerable. Learning basic cybersecurity can protect future jobs.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html\" style=\"color:#888888;\">CNBC</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Tech</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">House Democrats Call Top AI CEOs to Testify in February</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Incoming House Energy and Commerce Chair Frank Pallone asked Elon Musk, Dario Amodei, Sam Altman, and Mark Zuckerberg to appear before his committee in February. Lawmakers want answers on data privacy, model transparency, and competition. The hearing could lead to new rules that affect AI development and jobs.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html\" style=\"color:#888888;\">CNBC Tech</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Personal Finance</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Create an Emergency Fund Using the 3‑Month Rule</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">An emergency fund is money set aside for surprise costs like a car repair or a medical bill. The 3‑Month Rule means you save enough to cover three months of basic living expenses in a liquid account (a savings account you can reach quickly). Follow simple steps to start automatic transfers and reach the goal within a year, giving you financial peace of mind.</div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Personal Finance</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Start Building Credit Early with a Student Credit Card</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">A student credit card lets you begin a credit history while you’re still in school. Paying the full balance each month and keeping use below 30 % of the limit helps you build a strong credit score. A good score later can lower the interest rate on college loans or a car loan.</div></td></tr>\n  </table>\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-top:18px;\">\n    <tr><td style=\"padding:18px;background:#f3fbf8;border-left:3px solid #00a375;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Word of the Day</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:#111111;padding:4px 0;\">fiduciary</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">A fiduciary is a person or organization that must act in the best financial interest of another party, putting that party’s needs above their own.</div></td></tr><tr><td style=\"padding:18px 0;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Daily Quiz</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#111111;padding:6px 0 10px;\">Which headline highlighted a technical market signal that could indicate future downside risk?</div><a href=\"https://thebullbrief.pages.dev/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#today\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#00a375;font-weight:bold;\">Answer it on the site &rarr;</a></td></tr>\n  </table>\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-collapse:collapse;border-top:2px solid #00a375;margin:16px 0;\"><tr><td colspan=\"3\" style=\"padding:10px 0 4px;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;color:#111111;\">Market Snapshot</td></tr><tr><td colspan=\"3\" style=\"padding:0 0 8px;font-family:Arial,sans-serif;font-size:12px;color:#777777;\">As of 3:01 AM PT, December 30. Stocks and ETFs show their latest regular-session price (before 9:30am ET that is the previous close); crypto is live at that moment. Index rows are ETFs that track the index, not the index itself.</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>S&P 500 ETF</strong> <span style=\"color:#777777;font-size:12px;\">SPY</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$736.27</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.31%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nasdaq-100 ETF</strong> <span style=\"color:#777777;font-size:12px;\">QQQ</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$674.72</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.58%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Dow ETF</strong> <span style=\"color:#777777;font-size:12px;\">DIA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$503.80</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.06%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Gold ETF</strong> <span style=\"color:#777777;font-size:12px;\">GLD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$324.24</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.45%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Oil ETF</strong> <span style=\"color:#777777;font-size:12px;\">USO</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$133.13</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.75%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Bitcoin</strong> <span style=\"color:#777777;font-size:12px;\">BTC</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$48,780</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.02%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Ethereum</strong> <span style=\"color:#777777;font-size:12px;\">ETH</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$1,578.72</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+1.99%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Euro in USD</strong> <span style=\"color:#777777;font-size:12px;\">EUR/USD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">1.0662</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.14%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nvidia</strong> <span style=\"color:#777777;font-size:12px;\">NVDA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$140.11</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.23%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Apple</strong> <span style=\"color:#777777;font-size:12px;\">AAPL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$343.40</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.10%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Microsoft</strong> <span style=\"color:#777777;font-size:12px;\">MSFT</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$461.84</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.41%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Tesla</strong> <span style=\"color:#777777;font-size:12px;\">TSLA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$384.24</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.41%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Meta</strong> <span style=\"color:#777777;font-size:12px;\">META</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$722.07</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.97%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Amazon</strong> <span style=\"color:#777777;font-size:12px;\">AMZN</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$273.99</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.02%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Alphabet</strong> <span style=\"color:#777777;font-size:12px;\">GOOGL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$285.55</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.59%</td></tr><tr><td colspan=\"3\" style=\"padding:10px 0 0;font-family:Arial,sans-serif;font-size:13px;\"><a href=\"https://thebullbrief.pages.dev/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#markets\" style=\"color:#00a375;\">See the latest numbers on the site &rarr;</a></td></tr></table>\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n    <tr><td align=\"center\" style=\"padding:18px 0 6px;\">\n      <a href=\"https://thebullbrief.pages.dev/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief\" style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#00a375;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;padding:12px 24px;\">Read the full brief &rarr;</a>\n    </td></tr>\n  </table>\n</td></tr>\n<tr><td style=\"padding:18px 28px;background:#fafafa;border-top:1px solid #eeeeee;\">\n  <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:18px;color:#888888;\">\n    Written by AI from that morning's real headlines, each linked to its source. Built by a high school student.\n    Not financial advice.<br>\n    <a href=\"{{ unsubscribe }}\" style=\"color:#888888;\">Unsubscribe</a>\n  </div>\n</td></tr>\n</table>\n</td></tr></table>\n</body></html>",
-    "text": "THE BULL BRIEF - December 30, 2026\n\nRETIREES WORRY 401(K)S COULD RUN OUT – WHY IT MATTERS FOR EVERYONE\nMany retirees fear their retirement savings may not last. Younger workers often spend as if paychecks never end. A 401(k) is a tax‑advantaged retirement account that grows tax‑deferred. Saving early and avoiding big withdrawals helps protect long‑term security.\nSource: MarketWatch https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories\n\nTREASURY YIELDS RISE AS INVESTORS AWAIT FED MINUTES\nU.S. Treasury yields ticked higher while markets waited for the Federal Reserve’s meeting notes. Higher yields can push up borrowing costs for mortgages and student loans. Knowing this helps you see how loan rates might change.\nSource: CNBC https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html\n\n2026 MARKET TURBULENCE: AI BETS AND OIL SHOCKS IN SIX CHARTS\nSix charts show how big bets on artificial intelligence and sudden oil supply shocks moved markets in 2026. The charts track sharp gains in AI stocks and a drop in oil prices after supply cuts. Understanding these moves shows how tech and energy trends can affect future jobs.\nSource: CNBC Finance https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html\n\nU.S. PATIENCE WITH CUBA’S DICTATORSHIP IS LIMITED\nA former U.S. president said the United States wants a free Cuba and that its patience with the current regime is not unlimited. He urged a quick transition to democracy.\nSource: CNBC https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html\n\nASIAN BANKS HIT BY CYBERATTACKS THAT MOVED $20 MILLION\nFour cyberattacks on Asian banks caused about $20 million in unauthorized transfers. Customers may see tighter limits and longer wait times in 2027.\nSource: CNBC https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html\n\nPREDICTION MARKETS GREW FAST IN 2026; REGULATORS LOOK AHEAD\nPrediction markets, where people bet on future events, expanded sharply in 2026, helped by sports betting. Courts and Congress are now debating how to regulate them.\nSource: CNBC Finance https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html\n\nTOP AI CEOS TO TESTIFY BEFORE DEMOCRATIC‑LED CONGRESS\nThe leaders of the biggest artificial‑intelligence (AI) companies will appear before a House committee in February. Lawmakers say safety rules could level the field for smaller firms and might also help big firms. Knowing this shows how policy can shape future tech jobs.\nSource: MarketWatch https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories\n\nGOOGLE SAYS HACKER STOLE GEMINI AI MODEL CODE\nGoogle reported that a hacker used a stolen employee password to copy code from two Gemini AI models in a testing environment. The breach shows that even large tech firms can be vulnerable. Learning basic cybersecurity can protect future jobs.\nSource: CNBC https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html\n\nHOUSE DEMOCRATS CALL TOP AI CEOS TO TESTIFY IN FEBRUARY\nIncoming House Energy and Commerce Chair Frank Pallone asked Elon Musk, Dario Amodei, Sam Altman, and Mark Zuckerberg to appear before his committee in February. Lawmakers want answers on data privacy, model transparency, and competition. The hearing could lead to new rules that affect AI development and jobs.\nSource: CNBC Tech https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html\n\nCREATE AN EMERGENCY FUND USING THE 3‑MONTH RULE\nAn emergency fund is money set aside for surprise costs like a car repair or a medical bill. The 3‑Month Rule means you save enough to cover three months of basic living expenses in a liquid account (a savings account you can reach quickly). Follow simple steps to start automatic transfers and reach the goal within a year, giving you financial peace of mind.\n\nSTART BUILDING CREDIT EARLY WITH A STUDENT CREDIT CARD\nA student credit card lets you begin a credit history while you’re still in school. Paying the full balance each month and keeping use below 30 % of the limit helps you build a strong credit score. A good score later can lower the interest rate on college loans or a car loan.\n\nWORD OF THE DAY: fiduciary\nA fiduciary is a person or organization that must act in the best financial interest of another party, putting that party’s needs above their own.\n\nMARKETS (as of 2026-12-30T11:01:19+00:00, ETFs shown for indexes)\n  SPY: 736.27 (-0.31%)\n  QQQ: 674.72 (-0.58%)\n  DIA: 503.8 (-0.06%)\n  GLD: 324.24 (-1.45%)\n  USO: 133.13 (-1.75%)\n  BTC: 48780.0 (+1.02%)\n  ETH: 1578.72 (+1.99%)\n  EUR/USD: 1.0662 (-0.14%)\n  NVDA: 140.11 (-1.23%)\n  AAPL: 343.4 (-0.10%)\n  MSFT: 461.84 (-0.41%)\n  TSLA: 384.24 (-0.41%)\n  META: 722.07 (-0.97%)\n  AMZN: 273.99 (-0.02%)\n  GOOGL: 285.55 (-1.59%)\n\nRead the full brief: https://thebullbrief.pages.dev/?utm_source=brevo&utm_medium=email&utm_campaign=daily-brief\n\nAI-written from real headlines. Not financial advice.\nUnsubscribe: {{ unsubscribe }}"
+    "subject": "Copper Prices Jump After Trump Tariff, Miners…",
+    "preheader": "Trump’s new tariff on imported copper pushed copper prices higher. Mining firms saw gains, while…",
+    "market_html": "<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-collapse:collapse;border-top:2px solid #00a375;margin:16px 0;\"><tr><td colspan=\"3\" style=\"padding:10px 0 4px;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;color:#111111;\">Market Snapshot</td></tr><tr><td colspan=\"3\" style=\"padding:0 0 8px;font-family:Arial,sans-serif;font-size:12px;color:#777777;\">As of 3:01 AM PT, December 31. Stocks and ETFs show their latest regular-session price (before 9:30am ET that is the previous close); crypto is live at that moment. Index rows are ETFs that track the index, not the index itself.</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>S&P 500 ETF</strong> <span style=\"color:#777777;font-size:12px;\">SPY</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$729.61</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.90%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nasdaq-100 ETF</strong> <span style=\"color:#777777;font-size:12px;\">QQQ</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$669.63</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.75%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Dow ETF</strong> <span style=\"color:#777777;font-size:12px;\">DIA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$498.80</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.99%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Gold ETF</strong> <span style=\"color:#777777;font-size:12px;\">GLD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$322.23</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.62%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Oil ETF</strong> <span style=\"color:#777777;font-size:12px;\">USO</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$130.31</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.12%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Bitcoin</strong> <span style=\"color:#777777;font-size:12px;\">BTC</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$50,859</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+4.17%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Ethereum</strong> <span style=\"color:#777777;font-size:12px;\">ETH</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$1,631.87</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+3.28%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Euro in USD</strong> <span style=\"color:#777777;font-size:12px;\">EUR/USD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">1.0597</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.61%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nvidia</strong> <span style=\"color:#777777;font-size:12px;\">NVDA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$136.67</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.46%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Apple</strong> <span style=\"color:#777777;font-size:12px;\">AAPL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$339.98</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.00%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Microsoft</strong> <span style=\"color:#777777;font-size:12px;\">MSFT</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$462.17</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.07%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Tesla</strong> <span style=\"color:#777777;font-size:12px;\">TSLA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$387.54</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.86%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Meta</strong> <span style=\"color:#777777;font-size:12px;\">META</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$705.19</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.34%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Amazon</strong> <span style=\"color:#777777;font-size:12px;\">AMZN</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$271.84</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.78%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Alphabet</strong> <span style=\"color:#777777;font-size:12px;\">GOOGL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$282.05</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.23%</td></tr><tr><td colspan=\"3\" style=\"padding:10px 0 0;font-family:Arial,sans-serif;font-size:13px;\"><a href=\"https://thebullbrief.pages.dev/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#markets\" style=\"color:#00a375;\">See the latest numbers on the site &rarr;</a></td></tr></table>",
+    "html": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>The Bull Brief</title></head>\n<body style=\"margin:0;padding:0;background:#f4f5f7;\">\n<div style=\"display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;\">Trump’s new tariff on imported copper pushed copper prices higher. Mining firms saw gains, while…&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#f4f5f7;\">\n<tr><td align=\"center\" style=\"padding:20px 10px;\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:600px;width:100%;background:#ffffff;\">\n<tr><td style=\"background:#060912;padding:22px 28px;\">\n  <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:24px;font-weight:bold;color:#ffffff;\">The <span style=\"color:#00e5a0;\">Bull</span> Brief</div>\n  <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#8c96af;padding-top:4px;\">December 31, 2026 &middot; Finance for the next generation</div>\n</td></tr>\n<tr><td style=\"padding:8px 28px 24px;\">\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n    <tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Markets</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Copper Prices Jump After Trump Tariff, Miners Win, Homebuilders Lose</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Trump’s new tariff on imported copper pushed copper prices higher. Mining firms saw gains, while homebuilders faced higher costs.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories\" style=\"color:#888888;\">MarketWatch</a></div></td></tr>\n    <tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Markets</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Cybersecurity Stocks Expected to Rise in 2027 After AI‑Driven Breaches</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">AI‑linked cyber attacks have raised concerns, and analysts say cybersecurity stocks could climb again in 2027.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories\" style=\"color:#888888;\">MarketWatch</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Markets</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Restaurant Bankruptcies Reach Record High in 2026</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">At least 790 restaurants filed for bankruptcy in 2026, the most ever recorded.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html\" style=\"color:#888888;\">CNBC</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Economy</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Pentagon says China practiced ways to block U.S. troops in a Taiwan clash</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">The Pentagon reports that China ran drills to practice blocking or seizing Taiwan while keeping U.S. forces out. The move shows rising tension in a key Asia‑Pacific area and could affect tech supplies and jobs.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html\" style=\"color:#888888;\">CNBC</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Economy</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Fed minutes show officials expect more rate hikes</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Minutes from the Fed’s Dec. 8‑9 meeting reveal that officials think more interest‑rate hikes are likely, with some open to larger moves. Higher rates can raise the cost of loans for students and families.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html\" style=\"color:#888888;\">CNBC</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Economy</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Calls the Fed the U.S.’s biggest enemy and urges lower rates</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">The former president said the Federal Reserve is the nation’s most dangerous enemy and asked it to cut rates. The comment reflects political debate, while the Fed’s decisions still shape loans, savings and prices.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html\" style=\"color:#888888;\">CNBC Finance</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Tech</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Google says Gemini hack was material, but gives no details</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Alphabet filed an SEC report saying the breach of its Gemini AI models was material – meaning it could affect investors – but it did not explain why. The notice shows that even top AI labs can face serious security problems.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html\" style=\"color:#888888;\">CNBC</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Tech</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Crypto thefts hit record $9.1 billion in 2026</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Crypto‑related hacks more than tripled last year, reaching a record $9.1 billion. Binance was linked to most of the loss, and the total exceeds any single hack on record.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html\" style=\"color:#888888;\">CNBC Tech</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Tech</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Snap to pay up to $500 million to settle child‑safety case</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">Snap agreed to a settlement of up to $500 million with 38 state attorneys general over concerns that its platform was used by minors without adequate safety measures.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888888;padding-top:4px;\">Source: <a href=\"https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html\" style=\"color:#888888;\">CNBC Tech</a></div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Personal Finance</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Earn Extra Money with a Simple Side Hustle in High School</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">A side hustle is a small job you do outside school to earn extra cash. Choose a skill you already have, like tutoring, graphic design, or making crafts. Set a realistic weekly goal and track what you earn. Saving part of the money helps you build good habits and can fund future goals such as college or a car.</div></td></tr><tr><td style=\"padding:14px 0;border-bottom:1px solid #eeeeee;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Personal Finance</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#111111;padding:4px 0 6px;\">Build a Strong Credit Score While You’re Still a Teen</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">A credit score is a three‑digit number that shows how reliably you pay back money. Lenders use it to decide loan costs. Teens can start building a good score by becoming an authorized user on a parent’s card or by paying off a small loan. Watching the score for free helps you avoid missed payments and saves money later.</div></td></tr>\n  </table>\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-top:18px;\">\n    <tr><td style=\"padding:18px;background:#f3fbf8;border-left:3px solid #00a375;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Word of the Day</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:#111111;padding:4px 0;\">hedge</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#333333;\">An investment made to reduce the risk of adverse price movements in an asset.</div></td></tr><tr><td style=\"padding:18px 0;\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#00a375;\">Daily Quiz</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#111111;padding:6px 0 10px;\">Which headline reported a record‑high loss from crypto hacks in 2026?</div><a href=\"https://thebullbrief.pages.dev/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#today\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#00a375;font-weight:bold;\">Answer it on the site &rarr;</a></td></tr>\n  </table>\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-collapse:collapse;border-top:2px solid #00a375;margin:16px 0;\"><tr><td colspan=\"3\" style=\"padding:10px 0 4px;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;color:#111111;\">Market Snapshot</td></tr><tr><td colspan=\"3\" style=\"padding:0 0 8px;font-family:Arial,sans-serif;font-size:12px;color:#777777;\">As of 3:01 AM PT, December 31. Stocks and ETFs show their latest regular-session price (before 9:30am ET that is the previous close); crypto is live at that moment. Index rows are ETFs that track the index, not the index itself.</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>S&P 500 ETF</strong> <span style=\"color:#777777;font-size:12px;\">SPY</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$729.61</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.90%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nasdaq-100 ETF</strong> <span style=\"color:#777777;font-size:12px;\">QQQ</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$669.63</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.75%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Dow ETF</strong> <span style=\"color:#777777;font-size:12px;\">DIA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$498.80</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.99%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Gold ETF</strong> <span style=\"color:#777777;font-size:12px;\">GLD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$322.23</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.62%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Oil ETF</strong> <span style=\"color:#777777;font-size:12px;\">USO</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$130.31</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.12%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Bitcoin</strong> <span style=\"color:#777777;font-size:12px;\">BTC</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$50,859</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+4.17%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Ethereum</strong> <span style=\"color:#777777;font-size:12px;\">ETH</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$1,631.87</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+3.28%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Euro in USD</strong> <span style=\"color:#777777;font-size:12px;\">EUR/USD</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">1.0597</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.61%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Nvidia</strong> <span style=\"color:#777777;font-size:12px;\">NVDA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$136.67</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.46%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Apple</strong> <span style=\"color:#777777;font-size:12px;\">AAPL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$339.98</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.00%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Microsoft</strong> <span style=\"color:#777777;font-size:12px;\">MSFT</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$462.17</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.07%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Tesla</strong> <span style=\"color:#777777;font-size:12px;\">TSLA</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$387.54</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#00a375;\">+0.86%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Meta</strong> <span style=\"color:#777777;font-size:12px;\">META</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$705.19</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-2.34%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Amazon</strong> <span style=\"color:#777777;font-size:12px;\">AMZN</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$271.84</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-0.78%</td></tr><tr><td style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\"><strong>Alphabet</strong> <span style=\"color:#777777;font-size:12px;\">GOOGL</span></td><td align=\"right\" style=\"padding:6px 0;font-family:Arial,sans-serif;font-size:14px;color:#111111;\">$282.05</td><td align=\"right\" style=\"padding:6px 0 6px 12px;font-family:Arial,sans-serif;font-size:14px;color:#d6335a;\">-1.23%</td></tr><tr><td colspan=\"3\" style=\"padding:10px 0 0;font-family:Arial,sans-serif;font-size:13px;\"><a href=\"https://thebullbrief.pages.dev/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief#markets\" style=\"color:#00a375;\">See the latest numbers on the site &rarr;</a></td></tr></table>\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n    <tr><td align=\"center\" style=\"padding:18px 0 6px;\">\n      <a href=\"https://thebullbrief.pages.dev/?utm_source=brevo&amp;utm_medium=email&amp;utm_campaign=daily-brief\" style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#00a375;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;padding:12px 24px;\">Read the full brief &rarr;</a>\n    </td></tr>\n  </table>\n</td></tr>\n<tr><td style=\"padding:18px 28px;background:#fafafa;border-top:1px solid #eeeeee;\">\n  <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:18px;color:#888888;\">\n    Written by AI from that morning's real headlines, each linked to its source. Built by a high school student.\n    Not financial advice.<br>\n    <a href=\"{{ unsubscribe }}\" style=\"color:#888888;\">Unsubscribe</a>\n  </div>\n</td></tr>\n</table>\n</td></tr></table>\n</body></html>",
+    "text": "THE BULL BRIEF - December 31, 2026\n\nCOPPER PRICES JUMP AFTER TRUMP TARIFF, MINERS WIN, HOMEBUILDERS LOSE\nTrump’s new tariff on imported copper pushed copper prices higher. Mining firms saw gains, while homebuilders faced higher costs.\nSource: MarketWatch https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories\n\nCYBERSECURITY STOCKS EXPECTED TO RISE IN 2027 AFTER AI‑DRIVEN BREACHES\nAI‑linked cyber attacks have raised concerns, and analysts say cybersecurity stocks could climb again in 2027.\nSource: MarketWatch https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories\n\nRESTAURANT BANKRUPTCIES REACH RECORD HIGH IN 2026\nAt least 790 restaurants filed for bankruptcy in 2026, the most ever recorded.\nSource: CNBC https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html\n\nPENTAGON SAYS CHINA PRACTICED WAYS TO BLOCK U.S. TROOPS IN A TAIWAN CLASH\nThe Pentagon reports that China ran drills to practice blocking or seizing Taiwan while keeping U.S. forces out. The move shows rising tension in a key Asia‑Pacific area and could affect tech supplies and jobs.\nSource: CNBC https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html\n\nFED MINUTES SHOW OFFICIALS EXPECT MORE RATE HIKES\nMinutes from the Fed’s Dec. 8‑9 meeting reveal that officials think more interest‑rate hikes are likely, with some open to larger moves. Higher rates can raise the cost of loans for students and families.\nSource: CNBC https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html\n\nCALLS THE FED THE U.S.’S BIGGEST ENEMY AND URGES LOWER RATES\nThe former president said the Federal Reserve is the nation’s most dangerous enemy and asked it to cut rates. The comment reflects political debate, while the Fed’s decisions still shape loans, savings and prices.\nSource: CNBC Finance https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html\n\nGOOGLE SAYS GEMINI HACK WAS MATERIAL, BUT GIVES NO DETAILS\nAlphabet filed an SEC report saying the breach of its Gemini AI models was material – meaning it could affect investors – but it did not explain why. The notice shows that even top AI labs can face serious security problems.\nSource: CNBC https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html\n\nCRYPTO THEFTS HIT RECORD $9.1 BILLION IN 2026\nCrypto‑related hacks more than tripled last year, reaching a record $9.1 billion. Binance was linked to most of the loss, and the total exceeds any single hack on record.\nSource: CNBC Tech https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html\n\nSNAP TO PAY UP TO $500 MILLION TO SETTLE CHILD‑SAFETY CASE\nSnap agreed to a settlement of up to $500 million with 38 state attorneys general over concerns that its platform was used by minors without adequate safety measures.\nSource: CNBC Tech https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html\n\nEARN EXTRA MONEY WITH A SIMPLE SIDE HUSTLE IN HIGH SCHOOL\nA side hustle is a small job you do outside school to earn extra cash. Choose a skill you already have, like tutoring, graphic design, or making crafts. Set a realistic weekly goal and track what you earn. Saving part of the money helps you build good habits and can fund future goals such as college or a car.\n\nBUILD A STRONG CREDIT SCORE WHILE YOU’RE STILL A TEEN\nA credit score is a three‑digit number that shows how reliably you pay back money. Lenders use it to decide loan costs. Teens can start building a good score by becoming an authorized user on a parent’s card or by paying off a small loan. Watching the score for free helps you avoid missed payments and saves money later.\n\nWORD OF THE DAY: hedge\nAn investment made to reduce the risk of adverse price movements in an asset.\n\nMARKETS (as of 2026-12-31T11:01:14+00:00, ETFs shown for indexes)\n  SPY: 729.61 (-0.90%)\n  QQQ: 669.63 (-0.75%)\n  DIA: 498.8 (-0.99%)\n  GLD: 322.23 (-0.62%)\n  USO: 130.31 (-2.12%)\n  BTC: 50859.0 (+4.17%)\n  ETH: 1631.87 (+3.28%)\n  EUR/USD: 1.0597 (-0.61%)\n  NVDA: 136.67 (-2.46%)\n  AAPL: 339.98 (-1.00%)\n  MSFT: 462.17 (+0.07%)\n  TSLA: 387.54 (+0.86%)\n  META: 705.19 (-2.34%)\n  AMZN: 271.84 (-0.78%)\n  GOOGL: 282.05 (-1.23%)\n\nRead the full brief: https://thebullbrief.pages.dev/?utm_source=brevo&utm_medium=email&utm_campaign=daily-brief\n\nAI-written from real headlines. Not financial advice.\nUnsubscribe: {{ unsubscribe }}"
   }
 }

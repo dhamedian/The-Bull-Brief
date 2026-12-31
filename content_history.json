@@ -1,6 +1,5 @@
 {
   "quiz_questions": [
-    "What is the potential impact of SpaceX's earnings on Tesla's stock price?",
     "What is the main reason for the increase in Uber's investment in robotaxi technology?",
     "What is the potential valuation of Amazon's stake in AI startup Anthropic?",
     "What is the main reason for the recent rally in US stocks and bonds, according to today's news?",
@@ -29,10 +28,10 @@
     "Which headline announced a six‑month extension of a trade truce between the United States and China?",
     "Which headline warned that AI could outpace current security defenses?",
     "Which recent headline indicated that Treasury yields moved higher while investors awaited a Federal Reserve report?",
-    "Which headline highlighted a technical market signal that could indicate future downside risk?"
+    "Which headline highlighted a technical market signal that could indicate future downside risk?",
+    "Which headline reported a record‑high loss from crypto hacks in 2026?"
   ],
   "words_of_day": [
-    "Valuation",
     "Diversification",
     "IPO",
     "Equity",
@@ -61,20 +60,10 @@
     "rare earth",
     "recession",
     "liquidity",
-    "fiduciary"
+    "fiduciary",
+    "hedge"
   ],
   "story_titles": [
-    "Trump Claims U.S. Hit Cuban Drone Facility with Precision Strike",
-    "Iran Says Its Nuclear Work Is Stronger, Rejects More Inspections",
-    "Chinese Car Makers Challenge UK Designs, Sparking Auto Fight",
-    "AI speeds up cyberattacks, but hackers still use old tricks",
-    "AI reshapes South Korea’s jobs, schools, and pop culture",
-    "Santa Claus rally hopes meet chip export worries",
-    "Start a Small Side Hustle with Online Gigs",
-    "Open a Low‑Fee Investment Account with Student Discounts",
-    "Treasury Yields Rise While Markets Await Fed Minutes",
-    "Housing Prices Keep Climbing Even as Sales Slow",
-    "Nvidia Seen as a Surprise Pick for 2027",
     "Trump Says U.S. Controls Hormuz Strait; Iran Questions Commitment",
     "Trump Calls Fed the Nation’s Biggest Enemy and Urges Lower Rates",
     "Six Charts Show How AI, Oil and Policy Shook 2026 Markets",
@@ -93,6 +82,17 @@
     "Google Says Hacker Stole Gemini AI Model Code",
     "House Democrats Call Top AI CEOs to Testify in February",
     "Create an Emergency Fund Using the 3‑Month Rule",
-    "Start Building Credit Early with a Student Credit Card"
+    "Start Building Credit Early with a Student Credit Card",
+    "Copper Prices Jump After Trump Tariff, Miners Win, Homebuilders Lose",
+    "Cybersecurity Stocks Expected to Rise in 2027 After AI‑Driven Breaches",
+    "Restaurant Bankruptcies Reach Record High in 2026",
+    "Pentagon says China practiced ways to block U.S. troops in a Taiwan clash",
+    "Fed minutes show officials expect more rate hikes",
+    "Calls the Fed the U.S.’s biggest enemy and urges lower rates",
+    "Google says Gemini hack was material, but gives no details",
+    "Crypto thefts hit record $9.1 billion in 2026",
+    "Snap to pay up to $500 million to settle child‑safety case",
+    "Earn Extra Money with a Simple Side Hustle in High School",
+    "Build a Strong Credit Score While You’re Still a Teen"
   ]
 }
